@@ -1,0 +1,90 @@
+[
+ {
+  "id": "beats-status-quo-revenue",
+  "text": "The pipeline earns at least \u20ac2,000 more per 1,000 sessions than merchant review (lower end of the interval).",
+  "check": "cmp.manual_review.revenue_per_1k.lo > 2000",
+  "holds": true,
+  "lhs": 5264.773377604213,
+  "rhs": 2000.0
+ },
+ {
+  "id": "beats-status-quo-satisfaction",
+  "text": "The pipeline satisfies at least 1.5 points more sessions than merchant review.",
+  "check": "cmp.manual_review.satisfied.lo >= 0.015",
+  "holds": true,
+  "lhs": 0.02074279513888888,
+  "rhs": 0.015
+ },
+ {
+  "id": "beats-no-synonyms",
+  "text": "The pipeline earns at least \u20ac5,000 more per 1,000 sessions than shipping no synonyms.",
+  "check": "cmp.no_synonyms.revenue_per_1k.lo > 5000",
+  "holds": true,
+  "lhs": 7820.544447916659,
+  "rhs": 5000.0
+ },
+ {
+  "id": "fewer-zero-results",
+  "text": "The pipeline cuts the zero-result rate by at least 3 points against no synonyms.",
+  "check": "cmp.no_synonyms.zero_results.hi <= -0.03",
+  "holds": true,
+  "lhs": -0.0669200723027969,
+  "rhs": -0.03
+ },
+ {
+  "id": "captures-oracle",
+  "text": "The pipeline reaches at least 80% of the revenue gain of shipping the true relations.",
+  "check": "captured.lo >= 0.8",
+  "holds": true,
+  "lhs": 0.8886066214062701,
+  "rhs": 0.8
+ },
+ {
+  "id": "no-wrong-rules",
+  "text": "Across all held-out stores the pipeline ships at most two rules that show shoppers what they did not ask for.",
+  "check": "design.platform.wrong <= 2",
+  "holds": false,
+  "lhs": 3.0,
+  "rhs": 2.0
+ },
+ {
+  "id": "status-quo-ships-wrong",
+  "text": "Merchant review ships at least 10 wrong rules across the stores.",
+  "check": "design.manual_review.wrong >= 10",
+  "holds": true,
+  "lhs": 19.0,
+  "rhs": 10.0
+ },
+ {
+  "id": "classifier-alone-ships-wrong",
+  "text": "The classifier without the replay gate ships at least 3 wrong rules across the stores.",
+  "check": "design.typed.wrong >= 3",
+  "holds": true,
+  "lhs": 14.0,
+  "rhs": 3.0
+ },
+ {
+  "id": "gate-costs-little",
+  "text": "The replay gate costs at most \u20ac1,500 per 1,000 sessions against the classifier alone.",
+  "check": "cmp.typed.revenue_per_1k.lo >= -1500",
+  "holds": true,
+  "lhs": -432.08572048627093,
+  "rhs": -1500.0
+ },
+ {
+  "id": "typing-matters",
+  "text": "Replaying the classifier's type earns more than replaying every pair as two-way.",
+  "check": "cmp.replay_two_way.revenue_per_1k.lo > 0",
+  "holds": true,
+  "lhs": 1644.4016892361462,
+  "rhs": 0.0
+ },
+ {
+  "id": "auto-accept-loses",
+  "text": "Auto-accepting suggestions by confidence earns less than shipping no synonyms.",
+  "check": "design.auto_confidence.revenue_per_1k.mean < design.no_synonyms.revenue_per_1k.mean",
+  "holds": true,
+  "lhs": 87362.02138888897,
+  "rhs": 89582.17340277787
+ }
+]

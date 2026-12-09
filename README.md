@@ -14,29 +14,29 @@ confident suggestion can still be a substitute ("nike / adidas") or a one-way pa
 that hides what the shopper asked for. This project measures what typing and replay-gating are worth,
 on simulated stores whose true synonyms are known.
 
-## Results on 12 dev stores
+## Results on 12 held-out stores
 
 | | Pipeline (type + replay gate) | Merchant reviews today's suggestions | No synonyms |
 |---|---:|---:|---:|
-| Revenue per 1,000 search sessions | **€100,727** | €91,210 | €91,432 |
-| Sessions that found what they wanted | **91.0%** | 87.6% | 86.5% |
-| Searches with no results | **6.3%** | 9.7% | 13.1% |
-| Wrong rules shipped, all stores | **0** | 30 | 0 |
+| Revenue per 1,000 search sessions | **€98,626** | €91,913 | €89,582 |
+| Sessions that found what they wanted | **91.4%** | 88.8% | 86.8% |
+| Searches with no results | **6.1%** | 9.5% | 13.8% |
+| Wrong rules shipped, all stores | **3** | 19 | 0 |
 | Merchant minutes a month | 0 | 22.5 | 0 |
 
-- Against the merchant reviewing today's suggestions, the pipeline adds **€9,517 (95% interval €7,849 to €11,332)** revenue
-  per 1,000 sessions (10.4%), and +3.4 points (95% interval +2.8 points to +3.9 points) in sessions that found it.
-- Against no synonyms: €9,295 (95% interval €7,599 to €10,828) per 1,000 sessions; searches with no results change by −6.8 points (95% interval −7.9 points to −5.8 points).
-- It reaches **100% (95% interval 91% to 110%)** of the gain an oracle with the store's true synonyms gets.
-- The classifier alone ships 9 wrong rules; the replay gate removes them for
-  €20 (95% interval −€704 to €752) revenue per 1,000 sessions. Irrelevant products in the top 3 change by +0.8 points.
-- Auto-accepting suggestions above a confidence threshold ships 174 wrong rules and earns
-  €86,609, less than no synonyms at all.
+- Against the merchant reviewing today's suggestions, the pipeline adds **€6,713 (95% interval €5,265 to €8,232)** revenue
+  per 1,000 sessions (7.3%), and +2.6 points (95% interval +2.1 points to +3.2 points) in sessions that found it.
+- Against no synonyms: €9,043 (95% interval €7,821 to €10,234) per 1,000 sessions; searches with no results change by −7.7 points (95% interval −8.7 points to −6.7 points).
+- It reaches **97% (95% interval 89% to 105%)** of the gain an oracle with the store's true synonyms gets.
+- The classifier alone ships 14 wrong rules; with the replay gate 3 remain, at a revenue
+  difference of €163 (95% interval −€432 to €840) per 1,000 sessions. Its share of irrelevant products in the top 3 differs from the classifier alone by +0.5 points.
+- Auto-accepting suggestions above a confidence threshold ships 172 wrong rules and earns
+  €87,362, less than no synonyms at all.
 - Typing matters: replaying every candidate as two-way instead of its predicted type costs
-  €1,927 (95% interval €1,141 to €3,173) per 1,000 sessions against the pipeline.
+  €2,225 (95% interval €1,644 to €2,850) per 1,000 sessions against the pipeline.
 
 - **Weak spot: one-way rules.** On the first store the classifier types the broad ⇒ specific pairs
-  correctly, and the classifier alone ships 8 one-way rules, but the replay rejects them: the
+  correctly, and the classifier alone ships 9 one-way rules, but the replay rejects them: the
   pipeline ships 0 of the oracle's 10, and falls back to alternative rules that rank after
   exact matches. Revenue barely moves, but these shoppers find specific products later than they could.
   Why the replay scores them negative is not yet diagnosed; it is the first thing to fix.
@@ -53,13 +53,13 @@ bootstrap intervals over stores; designs face the same shoppers, so differences 
 
 | Design | Revenue per 1,000 sessions | Sessions that found it | Searches with no results | Rules shipped per store | Right / acceptable / wrong | True pairs left out | Merchant minutes a month |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| No synonyms | €91,432 | 86.5% | 13.1% | 0.0 | 0 / 0 / 0 | 384 | 0.0 |
-| Merchant reviews suggestions (status quo) | €91,210 | 87.6% | 9.7% | 7.4 | 59 / 0 / 30 | 325 | 22.5 |
-| Auto-accept by confidence, two-way | €86,609 | 87.6% | 5.2% | 34.2 | 236 / 0 / 174 | 94 | 0.0 |
-| Typed by classifier, no replay | €100,706 | 91.0% | 6.7% | 31.1 | 359 / 5 / 9 | 11 | 0.0 |
-| Replay gate, always two-way | €98,800 | 90.1% | 7.7% | 15.1 | 176 / 0 / 5 | 208 | 0.0 |
-| **Pipeline: typed, replay-gated** | €100,727 | 91.0% | 6.3% | 26.2 | 177 / 137 / 0 | 74 | 0.0 |
-| Oracle (true relations) | €100,868 | 91.0% | 6.7% | 32.0 | 384 / 0 / 0 | 0 | 0.0 |
+| No synonyms | €89,582 | 86.8% | 13.8% | 0.0 | 0 / 0 / 0 | 384 | 0.0 |
+| Merchant reviews suggestions (status quo) | €91,913 | 88.8% | 9.5% | 7.9 | 76 / 0 / 19 | 307 | 22.5 |
+| Auto-accept by confidence, two-way | €87,362 | 88.8% | 5.3% | 34.3 | 240 / 0 / 172 | 92 | 0.0 |
+| Typed by classifier, no replay | €98,463 | 91.3% | 6.5% | 31.6 | 362 / 3 / 14 | 10 | 0.0 |
+| Replay gate, always two-way | €96,400 | 90.5% | 7.7% | 16.0 | 180 / 0 / 12 | 204 | 0.0 |
+| **Pipeline: typed, replay-gated** | €98,626 | 91.4% | 6.1% | 28.0 | 179 / 154 / 3 | 60 | 0.0 |
+| Oracle (true relations) | €99,096 | 91.5% | 6.7% | 32.0 | 384 / 0 / 0 | 0 | 0.0 |
 
 "Right" is the store's true relation. "Acceptable" helps without hiding anything (for example an
 alternative-correction rule between substitutes, which ranks after exact matches). "Wrong" shows the
@@ -69,9 +69,9 @@ shopper something they did not ask for in place of what they did.
 
 | Shoppers searching for | No synonyms | Merchant reviews suggestions (status quo) | Pipeline: typed, replay-gated | Oracle (true relations) |
 |---|---:|---:|---:|---:|
-| Same thing, different word (sofa / couch) | 82.9% | 86.7% | 90.8% | 90.9% |
-| Broad and specific (jacket / parka) | 92.4% | 92.4% | 93.6% | 93.9% |
-| Alternatives (nike / adidas) | 89.2% | 85.8% | 89.2% | 89.2% |
+| Same thing, different word (sofa / couch) | 83.2% | 87.7% | 91.2% | 91.3% |
+| Broad and specific (jacket / parka) | 92.5% | 92.4% | 93.7% | 93.9% |
+| Alternatives (nike / adidas) | 88.8% | 86.9% | 88.8% | 88.8% |
 
 ### Decisions on one store
 
@@ -82,28 +82,51 @@ classifier is sure are not synonyms are not replayed. The dashboard (`web/`) sho
 
 | Pair | True relation | Classifier's best guess | Rules replayed: gain (90% low end) | Shipped |
 |---|---|---|---|---|
-| wrangler / levis | alternatives | not a synonym (0.96) | not replayed | nothing |
-| adidas / nike | alternatives | not a synonym (1.00) | not replayed | nothing |
-| samsung / sony | alternatives | not a synonym (1.00) | not replayed | nothing |
-| king / queen | alternatives | not a synonym (0.99) | not replayed | nothing |
-| jug / pitcher | same thing | two-way (0.99) | two-way +10.75 (+8.97) | two-way |
-| couch / sofa | same thing | two-way (1.00) | two-way +7.58 (+6.41) | two-way |
-| zucchini / courgette | same thing | two-way (1.00) | two-way +2.45 (+1.96) | two-way |
-| eggplant / aubergine | same thing | two-way (1.00) | two-way +9.22 (+7.87) | two-way |
-| biscuit / bag | unrelated | not a synonym (1.00) | not replayed | nothing |
-| hoover / handbag | unrelated | not a synonym (1.00) | not replayed | nothing |
-| nike / fragrance | unrelated | not a synonym (0.96) | not replayed | nothing |
-| adidas / sofa | unrelated | not a synonym (1.00) | not replayed | nothing |
-| toy / puzzle | broad ⇒ specific (toy ⇒ puzzle) | one-way toy ⇒ puzzle (0.96) | one-way toy ⇒ puzzle −2.69 (−3.19); alternative +0.90 (+0.68) | alternative |
-| shoes / boots | broad ⇒ specific (shoes ⇒ boots) | one-way shoes ⇒ boots (1.00) | one-way shoes ⇒ boots −1.09 (−1.54); alternative +0.75 (+0.61) | alternative |
-| light / lamp | broad ⇒ specific (light ⇒ lamp) | one-way light ⇒ lamp (0.96) | one-way light ⇒ lamp +0.22 (−0.21); alternative +0.27 (+0.19) | nothing |
-| jewellery / necklace | broad ⇒ specific (jewellery ⇒ necklace) | one-way jewellery ⇒ necklace (0.96) | one-way jewellery ⇒ necklace −0.71 (−1.50); alternative +0.49 (+0.38) | nothing |
+| kobo / kindle | alternatives | not a synonym (0.88) | not replayed | nothing |
+| king / queen | alternatives | not a synonym (1.00) | not replayed | nothing |
+| puma / reebok | alternatives | not a synonym (0.99) | not replayed | nothing |
+| xbox / playstation | alternatives | not a synonym (1.00) | not replayed | nothing |
+| comforter / duvet | same thing | two-way (1.00) | two-way +43.82 (+37.42) | two-way |
+| sneakers / trainers | same thing | two-way (0.96) | two-way +2.41 (+1.96) | two-way |
+| eggplant / aubergine | same thing | two-way (0.89) | two-way +4.77 (+4.08) | two-way |
+| cabinet / cupboard | same thing | two-way (0.56) | two-way +1.82 (+1.42) | two-way |
+| reebok / trainers | unrelated | not a synonym (1.00) | not replayed | nothing |
+| puma / trainers | unrelated | not a synonym (1.00) | not replayed | nothing |
+| latte / pitcher | unrelated | not a synonym (0.88) | not replayed | nothing |
+| diaper / suede | unrelated | not a synonym (1.00) | not replayed | nothing |
+| bag / satchel | broad ⇒ specific (bag ⇒ satchel) | two-way (0.98) | two-way −1.89 (−4.82); alternative +2.73 (+2.42) | alternative |
+| phone / smartphone | broad ⇒ specific (phone ⇒ smartphone) | one-way phone ⇒ smartphone (1.00) | one-way phone ⇒ smartphone −0.23 (−0.54); alternative +0.53 (+0.43) | alternative |
+| pan / wok | broad ⇒ specific (pan ⇒ wok) | one-way pan ⇒ wok (0.98) | one-way pan ⇒ wok +0.10 (+0.01); alternative +0.43 (+0.32) | nothing |
+| speaker / soundbar | broad ⇒ specific (speaker ⇒ soundbar) | one-way speaker ⇒ soundbar (0.96) | one-way speaker ⇒ soundbar −1.37 (−2.58); alternative +1.21 (+1.03) | alternative |
 
 ### Pre-registered claims
 
-_The held-out run has not happened yet._
+**10 of 11 pre-registered claims hold on the held-out stores.**
 
+| | Claim | Check | Both sides, measured |
+|---|---|---|---:|
+| holds | The pipeline earns at least €2,000 more per 1,000 sessions than merchant review (lower end of the interval). | `cmp.manual_review.revenue_per_1k.lo > 2000` | 5265 > 2000 |
+| holds | The pipeline satisfies at least 1.5 points more sessions than merchant review. | `cmp.manual_review.satisfied.lo >= 0.015` | 0.02074 ≥ 0.015 |
+| holds | The pipeline earns at least €5,000 more per 1,000 sessions than shipping no synonyms. | `cmp.no_synonyms.revenue_per_1k.lo > 5000` | 7821 > 5000 |
+| holds | The pipeline cuts the zero-result rate by at least 3 points against no synonyms. | `cmp.no_synonyms.zero_results.hi <= -0.03` | -0.06692 ≤ -0.03 |
+| holds | The pipeline reaches at least 80% of the revenue gain of shipping the true relations. | `captured.lo >= 0.8` | 0.8886 ≥ 0.8 |
+| **fails** | Across all held-out stores the pipeline ships at most two rules that show shoppers what they did not ask for. | `design.platform.wrong <= 2` | 3 ≤ 2 |
+| holds | Merchant review ships at least 10 wrong rules across the stores. | `design.manual_review.wrong >= 10` | 19 ≥ 10 |
+| holds | The classifier without the replay gate ships at least 3 wrong rules across the stores. | `design.typed.wrong >= 3` | 14 ≥ 3 |
+| holds | The replay gate costs at most €1,500 per 1,000 sessions against the classifier alone. | `cmp.typed.revenue_per_1k.lo >= -1500` | -432.1 ≥ -1500 |
+| holds | Replaying the classifier's type earns more than replaying every pair as two-way. | `cmp.replay_two_way.revenue_per_1k.lo > 0` | 1644 > 0 |
+| holds | Auto-accepting suggestions by confidence earns less than shipping no synonyms. | `design.auto_confidence.revenue_per_1k.mean < design.no_synonyms.revenue_per_1k.mean` | 8.736e+04 < 8.958e+04 |
 
+What happened on the held-out run, including the failed claim, is recorded in
+[docs/HELDOUT_LOG.md](docs/HELDOUT_LOG.md). Nothing was changed after it.
+
+| | Dev | Held-out |
+|---|---:|---:|
+| Pipeline revenue per 1,000 sessions | €100,727 | €98,626 |
+| Merchant review revenue per 1,000 sessions | €91,210 | €91,913 |
+| Pipeline wrong rules, all stores | 0 | 3 |
+| Classifier alone, wrong rules | 9 | 14 |
+| Share of the oracle's gain reached | 100% | 97% |
 
 ## Dashboard
 

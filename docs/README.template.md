@@ -28,8 +28,8 @@ on simulated stores whose true synonyms are known.
   per 1,000 sessions ({{vs_status_quo_rev_pct}}), and {{vs_status_quo_sat}} in sessions that found it.
 - Against no synonyms: {{vs_none_rev}} per 1,000 sessions; searches with no results change by {{vs_none_zero}}.
 - It reaches **{{captured}}** of the gain an oracle with the store's true synonyms gets.
-- The classifier alone ships {{t_wrong}} wrong rules; the replay gate removes them for
-  {{vs_typed_rev}} revenue per 1,000 sessions. Irrelevant products in the top 3 change by {{vs_typed_irr}}.
+- The classifier alone ships {{t_wrong}} wrong rules; with the replay gate {{p_wrong}} remain, at a revenue
+  difference of {{vs_typed_rev}} per 1,000 sessions. Its share of irrelevant products in the top 3 differs from the classifier alone by {{vs_typed_irr}}.
 - Auto-accepting suggestions above a confidence threshold ships {{auto_wrong}} wrong rules and earns
   {{auto_rev}}, less than no synonyms at all.
 - Typing matters: replaying every candidate as two-way instead of its predicted type costs
@@ -73,6 +73,9 @@ classifier is sure are not synonyms are not replayed. The dashboard (`web/`) sho
 ### Pre-registered claims
 
 {{claims_table}}
+
+What happened on the held-out run, including the failed claim, is recorded in
+[docs/HELDOUT_LOG.md](docs/HELDOUT_LOG.md). Nothing was changed after it.
 
 {{dev_table}}
 
