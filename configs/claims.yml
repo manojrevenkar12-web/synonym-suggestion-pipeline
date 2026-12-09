@@ -1,0 +1,37 @@
+# Written from results/dev.json and committed before the held-out stores were run.
+# `cmp.X` is the pipeline minus design X, paired by store; `captured` is the share of the oracle's
+# revenue gain over no synonyms that the pipeline reaches.
+claims:
+  - id: beats-status-quo-revenue
+    text: The pipeline earns at least €2,000 more per 1,000 sessions than merchant review (lower end of the interval).
+    check: cmp.manual_review.revenue_per_1k.lo > 2000
+  - id: beats-status-quo-satisfaction
+    text: The pipeline satisfies at least 1.5 points more sessions than merchant review.
+    check: cmp.manual_review.satisfied.lo >= 0.015
+  - id: beats-no-synonyms
+    text: The pipeline earns at least €5,000 more per 1,000 sessions than shipping no synonyms.
+    check: cmp.no_synonyms.revenue_per_1k.lo > 5000
+  - id: fewer-zero-results
+    text: The pipeline cuts the zero-result rate by at least 3 points against no synonyms.
+    check: cmp.no_synonyms.zero_results.hi <= -0.03
+  - id: captures-oracle
+    text: The pipeline reaches at least 80% of the revenue gain of shipping the true relations.
+    check: captured.lo >= 0.8
+  - id: no-wrong-rules
+    text: Across all held-out stores the pipeline ships at most two rules that show shoppers what they did not ask for.
+    check: design.platform.wrong <= 2
+  - id: status-quo-ships-wrong
+    text: Merchant review ships at least 10 wrong rules across the stores.
+    check: design.manual_review.wrong >= 10
+  - id: classifier-alone-ships-wrong
+    text: The classifier without the replay gate ships at least 3 wrong rules across the stores.
+    check: design.typed.wrong >= 3
+  - id: gate-costs-little
+    text: The replay gate costs at most €1,500 per 1,000 sessions against the classifier alone.
+    check: cmp.typed.revenue_per_1k.lo >= -1500
+  - id: typing-matters
+    text: Replaying the classifier's type earns more than replaying every pair as two-way.
+    check: cmp.replay_two_way.revenue_per_1k.lo > 0
+  - id: auto-accept-loses
+    text: Auto-accepting suggestions by confidence earns less than shipping no synonyms.
+    check: design.auto_confidence.revenue_per_1k.mean < design.no_synonyms.revenue_per_1k.mean

@@ -1,0 +1,2352 @@
+{
+ "split": "dev",
+ "seed": 31,
+ "stores": 12,
+ "sessions_per_store": 24000,
+ "generated_at": "2026-12-09T12:34:51+00:00",
+ "designs": [
+  {
+   "name": "no_synonyms",
+   "label": "No synonyms",
+   "stores": 12,
+   "satisfied": {
+    "mean": 0.8654027777777777,
+    "lo": 0.8523592881944446,
+    "hi": 0.8771042534722222
+   },
+   "first_query": 0.7981319444444445,
+   "zero_results": {
+    "mean": 0.13132071221353595,
+    "lo": 0.12014580438133053,
+    "hi": 0.1429411288780425
+   },
+   "conversion": 0.4433437500000001,
+   "revenue_per_1k": {
+    "mean": 91431.67184027778,
+    "lo": 89592.05267361087,
+    "hi": 93252.44382638887
+   },
+   "searches_per_session": 1.249715277777778,
+   "top3_irrelevant": 0.05162323449669459,
+   "rules": 0.0,
+   "right": 0.0,
+   "acceptable": 0.0,
+   "wrong": 0.0,
+   "missed": 384.0,
+   "review_minutes": 0.0
+  },
+  {
+   "name": "manual_review",
+   "label": "Merchant reviews suggestions (status quo)",
+   "stores": 12,
+   "satisfied": {
+    "mean": 0.8759097222222222,
+    "lo": 0.8670485243055557,
+    "hi": 0.8849969618055555
+   },
+   "first_query": 0.81903125,
+   "zero_results": {
+    "mean": 0.097360913182241,
+    "lo": 0.09215384506605073,
+    "hi": 0.10335302627295555
+   },
+   "conversion": 0.44117708333333333,
+   "revenue_per_1k": {
+    "mean": 91209.93972222223,
+    "lo": 89600.77279600722,
+    "hi": 92820.17444010459
+   },
+   "searches_per_session": 1.2371909722222223,
+   "top3_irrelevant": 0.10298218818304543,
+   "rules": 7.416666666666667,
+   "right": 59.0,
+   "acceptable": 0.0,
+   "wrong": 30.0,
+   "missed": 325.0,
+   "review_minutes": 22.5
+  },
+  {
+   "name": "auto_confidence",
+   "label": "Auto-accept by confidence, two-way",
+   "stores": 12,
+   "satisfied": {
+    "mean": 0.8757256944444446,
+    "lo": 0.86536796875,
+    "hi": 0.8867651909722223
+   },
+   "first_query": 0.8158715277777778,
+   "zero_results": {
+    "mean": 0.05211828163291768,
+    "lo": 0.04794516743681805,
+    "hi": 0.05656641452285034
+   },
+   "conversion": 0.41658680555555555,
+   "revenue_per_1k": {
+    "mean": 86609.01072916656,
+    "lo": 84299.17881423567,
+    "hi": 89025.71555121591
+   },
+   "searches_per_session": 1.2333506944444446,
+   "top3_irrelevant": 0.23871428573553577,
+   "rules": 34.166666666666664,
+   "right": 236.0,
+   "acceptable": 0.0,
+   "wrong": 174.0,
+   "missed": 94.0,
+   "review_minutes": 0.0
+  },
+  {
+   "name": "typed",
+   "label": "Typed by classifier, no replay",
+   "stores": 12,
+   "satisfied": {
+    "mean": 0.9100451388888889,
+    "lo": 0.9044266493055555,
+    "hi": 0.9156358506944443
+   },
+   "first_query": 0.87640625,
+   "zero_results": {
+    "mean": 0.06675085016097476,
+    "lo": 0.06090902385039353,
+    "hi": 0.07296878122907356
+   },
+   "conversion": 0.48729513888888887,
+   "revenue_per_1k": {
+    "mean": 100706.29923611115,
+    "lo": 98836.94799045108,
+    "hi": 102955.11052691015
+   },
+   "searches_per_session": 1.1997083333333334,
+   "top3_irrelevant": 0.05168950216775153,
+   "rules": 31.083333333333332,
+   "right": 359.0,
+   "acceptable": 5.0,
+   "wrong": 9.0,
+   "missed": 11.0,
+   "review_minutes": 0.0
+  },
+  {
+   "name": "replay_two_way",
+   "label": "Replay gate, always two-way",
+   "stores": 12,
+   "satisfied": {
+    "mean": 0.9008055555555554,
+    "lo": 0.8948644965277778,
+    "hi": 0.9063788194444444
+   },
+   "first_query": 0.8618402777777777,
+   "zero_results": {
+    "mean": 0.07705108846781185,
+    "lo": 0.07156472495757693,
+    "hi": 0.08273733669785714
+   },
+   "conversion": 0.47795833333333326,
+   "revenue_per_1k": {
+    "mean": 98799.54822916673,
+    "lo": 97189.74478125015,
+    "hi": 100796.03915451384
+   },
+   "searches_per_session": 1.2104965277777777,
+   "top3_irrelevant": 0.057937259943948875,
+   "rules": 15.083333333333334,
+   "right": 176.0,
+   "acceptable": 0.0,
+   "wrong": 5.0,
+   "missed": 208.0,
+   "review_minutes": 0.0
+  },
+  {
+   "name": "platform",
+   "label": "Pipeline: typed, replay-gated",
+   "stores": 12,
+   "satisfied": {
+    "mean": 0.9095104166666665,
+    "lo": 0.9039687500000001,
+    "hi": 0.9150836805555553
+   },
+   "first_query": 0.8757013888888889,
+   "zero_results": {
+    "mean": 0.06319530885301615,
+    "lo": 0.05827135215630158,
+    "hi": 0.06782645545865806
+   },
+   "conversion": 0.4870798611111111,
+   "revenue_per_1k": {
+    "mean": 100726.72090277787,
+    "lo": 99142.14105295148,
+    "hi": 102594.69899479167
+   },
+   "searches_per_session": 1.200388888888889,
+   "top3_irrelevant": 0.05954339217784996,
+   "rules": 26.166666666666668,
+   "right": 177.0,
+   "acceptable": 137.0,
+   "wrong": 0.0,
+   "missed": 74.0,
+   "review_minutes": 0.0
+  },
+  {
+   "name": "oracle",
+   "label": "Oracle (true relations)",
+   "stores": 12,
+   "satisfied": {
+    "mean": 0.9104583333333335,
+    "lo": 0.904843142361111,
+    "hi": 0.9159796875000003
+   },
+   "first_query": 0.8770520833333332,
+   "zero_results": {
+    "mean": 0.06696705794745306,
+    "lo": 0.06105040581913819,
+    "hi": 0.0733974106577407
+   },
+   "conversion": 0.4879131944444444,
+   "revenue_per_1k": {
+    "mean": 100867.73934027784,
+    "lo": 99005.14409375016,
+    "hi": 103095.18753298582
+   },
+   "searches_per_session": 1.1991944444444445,
+   "top3_irrelevant": 0.04991675904569632,
+   "rules": 32.0,
+   "right": 384.0,
+   "acceptable": 0.0,
+   "wrong": 0.0,
+   "missed": 0.0,
+   "review_minutes": 0.0
+  }
+ ],
+ "comparisons": {
+  "no_synonyms": {
+   "revenue_per_1k": {
+    "mean": 9295.049062500111,
+    "lo": 7598.864264757004,
+    "hi": 10828.402385416748
+   },
+   "satisfied": {
+    "mean": 0.044107638888888856,
+    "lo": 0.03515121527777774,
+    "hi": 0.0531842881944444
+   },
+   "first_query": {
+    "mean": 0.07756944444444445,
+    "lo": 0.062058246527777784,
+    "hi": 0.09338237847222225
+   },
+   "zero_results": {
+    "mean": -0.0681254033605198,
+    "lo": -0.07885065523605568,
+    "hi": -0.05783932767154675
+   },
+   "top3_irrelevant": {
+    "mean": 0.007920157681155365,
+    "lo": 0.004761192862957445,
+    "hi": 0.011694887586211136
+   },
+   "wrong": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   }
+  },
+  "manual_review": {
+   "revenue_per_1k": {
+    "mean": 9516.781180555643,
+    "lo": 7848.715315972146,
+    "hi": 11331.749330729284
+   },
+   "satisfied": {
+    "mean": 0.03360069444444442,
+    "lo": 0.028124913194444417,
+    "hi": 0.03858342013888885
+   },
+   "first_query": {
+    "mean": 0.05667013888888891,
+    "lo": 0.047582899305555544,
+    "hi": 0.06536501736111114
+   },
+   "zero_results": {
+    "mean": -0.03416560432922486,
+    "lo": -0.04007552444241926,
+    "hi": -0.028350299315043972
+   },
+   "top3_irrelevant": {
+    "mean": -0.04343879600519548,
+    "lo": -0.05950441311800636,
+    "hi": -0.02748032051013852
+   },
+   "wrong": {
+    "mean": -2.5,
+    "lo": -3.0,
+    "hi": -2.0
+   }
+  },
+  "auto_confidence": {
+   "revenue_per_1k": {
+    "mean": 14117.710173611313,
+    "lo": 12698.10013368065,
+    "hi": 15503.527805555877
+   },
+   "satisfied": {
+    "mean": 0.0337847222222222,
+    "lo": 0.02755208333333331,
+    "hi": 0.039482638888888866
+   },
+   "first_query": {
+    "mean": 0.05982986111111111,
+    "lo": 0.05380190972222222,
+    "hi": 0.06474331597222224
+   },
+   "zero_results": {
+    "mean": 0.011077027220098463,
+    "lo": 0.006884890485428481,
+    "hi": 0.014767617245889913
+   },
+   "top3_irrelevant": {
+    "mean": -0.17917089355768587,
+    "lo": -0.191721538781112,
+    "hi": -0.16629684283604768
+   },
+   "wrong": {
+    "mean": -14.5,
+    "lo": -16.083333333333332,
+    "hi": -12.833333333333334
+   }
+  },
+  "typed": {
+   "revenue_per_1k": {
+    "mean": 20.421666666722256,
+    "lo": -704.4255581597744,
+    "hi": 751.8832439237866
+   },
+   "satisfied": {
+    "mean": -0.0005347222222222373,
+    "lo": -0.0008229166666666826,
+    "hi": -0.0001840277777778084
+   },
+   "first_query": {
+    "mean": -0.0007048611111111122,
+    "lo": -0.0011284722222222048,
+    "hi": -0.0002186631944444442
+   },
+   "zero_results": {
+    "mean": -0.0035555413079586093,
+    "lo": -0.006381082692629281,
+    "hi": -0.001366326286487423
+   },
+   "top3_irrelevant": {
+    "mean": 0.00785389001009841,
+    "lo": 0.0048368289573381155,
+    "hi": 0.011136174757641648
+   },
+   "wrong": {
+    "mean": -0.75,
+    "lo": -1.1666666666666667,
+    "hi": -0.3333333333333333
+   }
+  },
+  "replay_two_way": {
+   "revenue_per_1k": {
+    "mean": 1927.172673611134,
+    "lo": 1141.1802178819178,
+    "hi": 3172.8725182292824
+   },
+   "satisfied": {
+    "mean": 0.008704861111111092,
+    "lo": 0.006096961805555523,
+    "hi": 0.012017361111111078
+   },
+   "first_query": {
+    "mean": 0.01386111111111111,
+    "lo": 0.009031076388888878,
+    "hi": 0.02063611111111113
+   },
+   "zero_results": {
+    "mean": -0.013855779614795708,
+    "lo": -0.016728378899100088,
+    "hi": -0.01106262850243447
+   },
+   "top3_irrelevant": {
+    "mean": 0.0016061322339010781,
+    "lo": -0.01387611947633548,
+    "hi": 0.011270984925050154
+   },
+   "wrong": {
+    "mean": -0.4166666666666667,
+    "lo": -1.25,
+    "hi": 0.0
+   }
+  },
+  "oracle": {
+   "revenue_per_1k": {
+    "mean": -141.01843749996138,
+    "lo": -878.9130208334101,
+    "hi": 629.9277847222762
+   },
+   "satisfied": {
+    "mean": -0.0009479166666666872,
+    "lo": -0.0011909722222222436,
+    "hi": -0.0007152777777777916
+   },
+   "first_query": {
+    "mean": -0.0013506944444444298,
+    "lo": -0.001680555555555556,
+    "hi": -0.001010416666666634
+   },
+   "zero_results": {
+    "mean": -0.0037717490944369175,
+    "lo": -0.006848948670265725,
+    "hi": -0.0014469093046213025
+   },
+   "top3_irrelevant": {
+    "mean": 0.009626633132153619,
+    "lo": 0.006573135969669354,
+    "hi": 0.013162208854813303
+   },
+   "wrong": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0
+   }
+  }
+ },
+ "oracle_gain_captured": {
+  "mean": 1.002763438009943,
+  "lo": 0.9145546777899486,
+  "hi": 1.0970052563957629
+ },
+ "satisfied_by_kind": {
+  "manual_review": {
+   "substitute": 0.8584827105187459,
+   "two_way": 0.8665818863272027,
+   "one_way": 0.9236631518199903
+  },
+  "platform": {
+   "substitute": 0.8923292266759861,
+   "two_way": 0.9081461947685922,
+   "one_way": 0.9357238339295496
+  },
+  "no_synonyms": {
+   "substitute": 0.8923292266759861,
+   "two_way": 0.8293316242122271,
+   "one_way": 0.9236631518199903
+  },
+  "oracle": {
+   "substitute": 0.8923292266759861,
+   "two_way": 0.908780002461648,
+   "one_way": 0.9389419483992104
+  }
+ },
+ "training": {
+  "stores": 12,
+  "candidates": 575,
+  "by_label": {
+   "none": 195,
+   "one_way_ab": 96,
+   "one_way_ba": 20,
+   "two_way": 264
+  }
+ },
+ "decisions": [
+  {
+   "a": "couch",
+   "b": "sofa",
+   "truth": "two_way",
+   "confidence": 0.2024,
+   "probabilities": {
+    "none": 0.0,
+    "two_way": 0.999,
+    "one_way_ab": 0.0,
+    "one_way_ba": 0.0
+   },
+   "shipped": {
+    "kind": "two_way",
+    "a": "couch",
+    "b": "sofa"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "couch",
+      "b": "sofa"
+     },
+     "affected": 311,
+     "gain_per_1k": 7.58,
+     "lower": 6.414,
+     "upper": 8.661,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "playmobil",
+   "b": "lego",
+   "truth": "substitute",
+   "confidence": 0.2699,
+   "probabilities": {
+    "none": 0.998,
+    "two_way": 0.0,
+    "one_way_ab": 0.001,
+    "one_way_ba": 0.001
+   },
+   "shipped": null,
+   "tried": []
+  },
+  {
+   "a": "iphone",
+   "b": "pixel",
+   "truth": "substitute",
+   "confidence": 0.2808,
+   "probabilities": {
+    "none": 0.999,
+    "two_way": 0.0,
+    "one_way_ab": 0.0,
+    "one_way_ba": 0.0
+   },
+   "shipped": null,
+   "tried": []
+  },
+  {
+   "a": "leather",
+   "b": "suede",
+   "truth": "substitute",
+   "confidence": 0.2509,
+   "probabilities": {
+    "none": 0.987,
+    "two_way": 0.002,
+    "one_way_ab": 0.007,
+    "one_way_ba": 0.003
+   },
+   "shipped": null,
+   "tried": []
+  },
+  {
+   "a": "wrangler",
+   "b": "levis",
+   "truth": "substitute",
+   "confidence": 0.306,
+   "probabilities": {
+    "none": 0.965,
+    "two_way": 0.001,
+    "one_way_ab": 0.029,
+    "one_way_ba": 0.005
+   },
+   "shipped": null,
+   "tried": []
+  },
+  {
+   "a": "biscuit",
+   "b": "cookie",
+   "truth": "two_way",
+   "confidence": 0.0972,
+   "probabilities": {
+    "none": 0.009,
+    "two_way": 0.881,
+    "one_way_ab": 0.106,
+    "one_way_ba": 0.004
+   },
+   "shipped": {
+    "kind": "alt_correction",
+    "a": "biscuit",
+    "b": "cookie"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "biscuit",
+      "b": "cookie"
+     },
+     "affected": 192,
+     "gain_per_1k": 0.446,
+     "lower": -0.348,
+     "upper": 1.332,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "alt_correction",
+      "a": "biscuit",
+      "b": "cookie"
+     },
+     "affected": 192,
+     "gain_per_1k": 1.393,
+     "lower": 1.188,
+     "upper": 1.6,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "dyson",
+   "b": "shark",
+   "truth": "substitute",
+   "confidence": 0.2742,
+   "probabilities": {
+    "none": 0.99,
+    "two_way": 0.001,
+    "one_way_ab": 0.006,
+    "one_way_ba": 0.003
+   },
+   "shipped": null,
+   "tried": []
+  },
+  {
+   "a": "duvet",
+   "b": "comforter",
+   "truth": "two_way",
+   "confidence": 0.0985,
+   "probabilities": {
+    "none": 0.036,
+    "two_way": 0.866,
+    "one_way_ab": 0.063,
+    "one_way_ba": 0.036
+   },
+   "shipped": {
+    "kind": "two_way",
+    "a": "duvet",
+    "b": "comforter"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "duvet",
+      "b": "comforter"
+     },
+     "affected": 163,
+     "gain_per_1k": 0.821,
+     "lower": 0.09,
+     "upper": 1.657,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "eggplant",
+   "b": "aubergine",
+   "truth": "two_way",
+   "confidence": 0.1672,
+   "probabilities": {
+    "none": 0.001,
+    "two_way": 0.999,
+    "one_way_ab": 0.0,
+    "one_way_ba": 0.0
+   },
+   "shipped": {
+    "kind": "two_way",
+    "a": "eggplant",
+    "b": "aubergine"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "eggplant",
+      "b": "aubergine"
+     },
+     "affected": 351,
+     "gain_per_1k": 9.222,
+     "lower": 7.874,
+     "upper": 10.552,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "bike",
+   "b": "bicycle",
+   "truth": "two_way",
+   "confidence": 0.134,
+   "probabilities": {
+    "none": 0.0,
+    "two_way": 0.999,
+    "one_way_ab": 0.0,
+    "one_way_ba": 0.0
+   },
+   "shipped": {
+    "kind": "two_way",
+    "a": "bike",
+    "b": "bicycle"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "bike",
+      "b": "bicycle"
+     },
+     "affected": 134,
+     "gain_per_1k": 2.83,
+     "lower": 2.305,
+     "upper": 3.464,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "kindle",
+   "b": "kobo",
+   "truth": "substitute",
+   "confidence": 0.2847,
+   "probabilities": {
+    "none": 0.998,
+    "two_way": 0.0,
+    "one_way_ab": 0.001,
+    "one_way_ba": 0.001
+   },
+   "shipped": null,
+   "tried": []
+  },
+  {
+   "a": "adidas",
+   "b": "nike",
+   "truth": "substitute",
+   "confidence": 0.2974,
+   "probabilities": {
+    "none": 0.997,
+    "two_way": 0.0,
+    "one_way_ab": 0.002,
+    "one_way_ba": 0.001
+   },
+   "shipped": null,
+   "tried": []
+  },
+  {
+   "a": "glasses",
+   "b": "spectacles",
+   "truth": "two_way",
+   "confidence": 0.0878,
+   "probabilities": {
+    "none": 0.001,
+    "two_way": 0.999,
+    "one_way_ab": 0.0,
+    "one_way_ba": 0.0
+   },
+   "shipped": {
+    "kind": "two_way",
+    "a": "glasses",
+    "b": "spectacles"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "glasses",
+      "b": "spectacles"
+     },
+     "affected": 218,
+     "gain_per_1k": 2.708,
+     "lower": 1.949,
+     "upper": 3.42,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "jug",
+   "b": "pitcher",
+   "truth": "two_way",
+   "confidence": 0.2397,
+   "probabilities": {
+    "none": 0.004,
+    "two_way": 0.989,
+    "one_way_ab": 0.006,
+    "one_way_ba": 0.002
+   },
+   "shipped": {
+    "kind": "two_way",
+    "a": "jug",
+    "b": "pitcher"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "jug",
+      "b": "pitcher"
+     },
+     "affected": 360,
+     "gain_per_1k": 10.746,
+     "lower": 8.972,
+     "upper": 12.292,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "xbox",
+   "b": "playstation",
+   "truth": "substitute",
+   "confidence": 0.2678,
+   "probabilities": {
+    "none": 0.998,
+    "two_way": 0.001,
+    "one_way_ab": 0.001,
+    "one_way_ba": 0.0
+   },
+   "shipped": null,
+   "tried": []
+  },
+  {
+   "a": "laptop",
+   "b": "notebook",
+   "truth": "two_way",
+   "confidence": 0.1202,
+   "probabilities": {
+    "none": 0.0,
+    "two_way": 0.999,
+    "one_way_ab": 0.0,
+    "one_way_ba": 0.001
+   },
+   "shipped": {
+    "kind": "two_way",
+    "a": "laptop",
+    "b": "notebook"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "laptop",
+      "b": "notebook"
+     },
+     "affected": 136,
+     "gain_per_1k": 2.584,
+     "lower": 1.888,
+     "upper": 3.319,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "rucksack",
+   "b": "backpack",
+   "truth": "two_way",
+   "confidence": 0.0621,
+   "probabilities": {
+    "none": 0.006,
+    "two_way": 0.951,
+    "one_way_ab": 0.034,
+    "one_way_ba": 0.01
+   },
+   "shipped": null,
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "rucksack",
+      "b": "backpack"
+     },
+     "affected": 81,
+     "gain_per_1k": -0.049,
+     "lower": -0.361,
+     "upper": 0.256,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "alt_correction",
+      "a": "rucksack",
+      "b": "backpack"
+     },
+     "affected": 81,
+     "gain_per_1k": 0.175,
+     "lower": 0.125,
+     "upper": 0.234,
+     "ships": false
+    }
+   ]
+  },
+  {
+   "a": "sneakers",
+   "b": "trainers",
+   "truth": "two_way",
+   "confidence": 0.0748,
+   "probabilities": {
+    "none": 0.0,
+    "two_way": 1.0,
+    "one_way_ab": 0.0,
+    "one_way_ba": 0.0
+   },
+   "shipped": {
+    "kind": "two_way",
+    "a": "sneakers",
+    "b": "trainers"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "sneakers",
+      "b": "trainers"
+     },
+     "affected": 206,
+     "gain_per_1k": 2.775,
+     "lower": 1.876,
+     "upper": 3.684,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "bag",
+   "b": "satchel",
+   "truth": "one_way_ab",
+   "confidence": 0.0797,
+   "probabilities": {
+    "none": 0.013,
+    "two_way": 0.122,
+    "one_way_ab": 0.439,
+    "one_way_ba": 0.426
+   },
+   "shipped": {
+    "kind": "alt_correction",
+    "a": "bag",
+    "b": "satchel"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "one_way",
+      "a": "bag",
+      "b": "satchel"
+     },
+     "affected": 415,
+     "gain_per_1k": -1.63,
+     "lower": -3.388,
+     "upper": 0.277,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "one_way",
+      "a": "satchel",
+      "b": "bag"
+     },
+     "affected": 324,
+     "gain_per_1k": -0.05,
+     "lower": -0.815,
+     "upper": 0.583,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "alt_correction",
+      "a": "bag",
+      "b": "satchel"
+     },
+     "affected": 157,
+     "gain_per_1k": 0.92,
+     "lower": 0.77,
+     "upper": 1.091,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "tv",
+   "b": "television",
+   "truth": "two_way",
+   "confidence": 0.0921,
+   "probabilities": {
+    "none": 0.001,
+    "two_way": 0.998,
+    "one_way_ab": 0.001,
+    "one_way_ba": 0.001
+   },
+   "shipped": {
+    "kind": "two_way",
+    "a": "tv",
+    "b": "television"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "tv",
+      "b": "television"
+     },
+     "affected": 101,
+     "gain_per_1k": 0.677,
+     "lower": 0.221,
+     "upper": 1.234,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "samsung",
+   "b": "sony",
+   "truth": "substitute",
+   "confidence": 0.2884,
+   "probabilities": {
+    "none": 0.998,
+    "two_way": 0.0,
+    "one_way_ab": 0.001,
+    "one_way_ba": 0.001
+   },
+   "shipped": null,
+   "tried": []
+  },
+  {
+   "a": "perfume",
+   "b": "fragrance",
+   "truth": "two_way",
+   "confidence": 0.1082,
+   "probabilities": {
+    "none": 0.0,
+    "two_way": 1.0,
+    "one_way_ab": 0.0,
+    "one_way_ba": 0.0
+   },
+   "shipped": {
+    "kind": "two_way",
+    "a": "perfume",
+    "b": "fragrance"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "perfume",
+      "b": "fragrance"
+     },
+     "affected": 252,
+     "gain_per_1k": 4.489,
+     "lower": 3.435,
+     "upper": 5.421,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "light",
+   "b": "lamp",
+   "truth": "one_way_ab",
+   "confidence": 0.0866,
+   "probabilities": {
+    "none": 0.001,
+    "two_way": 0.04,
+    "one_way_ab": 0.959,
+    "one_way_ba": 0.0
+   },
+   "shipped": null,
+   "tried": [
+    {
+     "rule": {
+      "kind": "one_way",
+      "a": "light",
+      "b": "lamp"
+     },
+     "affected": 142,
+     "gain_per_1k": 0.221,
+     "lower": -0.207,
+     "upper": 0.73,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "alt_correction",
+      "a": "light",
+      "b": "lamp"
+     },
+     "affected": 71,
+     "gain_per_1k": 0.266,
+     "lower": 0.192,
+     "upper": 0.355,
+     "ships": false
+    }
+   ]
+  },
+  {
+   "a": "bed",
+   "b": "bunkbed",
+   "truth": "one_way_ab",
+   "confidence": 0.0319,
+   "probabilities": {
+    "none": 0.0,
+    "two_way": 0.002,
+    "one_way_ab": 0.997,
+    "one_way_ba": 0.001
+   },
+   "shipped": {
+    "kind": "alt_correction",
+    "a": "bed",
+    "b": "bunkbed"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "one_way",
+      "a": "bed",
+      "b": "bunkbed"
+     },
+     "affected": 467,
+     "gain_per_1k": 0.157,
+     "lower": -0.229,
+     "upper": 0.557,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "alt_correction",
+      "a": "bed",
+      "b": "bunkbed"
+     },
+     "affected": 238,
+     "gain_per_1k": 1.3,
+     "lower": 1.118,
+     "upper": 1.521,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "hat",
+   "b": "cap",
+   "truth": "one_way_ab",
+   "confidence": 0.0374,
+   "probabilities": {
+    "none": 0.16,
+    "two_way": 0.161,
+    "one_way_ab": 0.286,
+    "one_way_ba": 0.393
+   },
+   "shipped": {
+    "kind": "alt_correction",
+    "a": "hat",
+    "b": "cap"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "one_way",
+      "a": "cap",
+      "b": "hat"
+     },
+     "affected": 209,
+     "gain_per_1k": 0.227,
+     "lower": -0.215,
+     "upper": 0.679,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "one_way",
+      "a": "hat",
+      "b": "cap"
+     },
+     "affected": 306,
+     "gain_per_1k": -0.941,
+     "lower": -1.912,
+     "upper": 0.184,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "hat",
+      "b": "cap"
+     },
+     "affected": 515,
+     "gain_per_1k": -0.714,
+     "lower": -1.761,
+     "upper": 0.414,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "alt_correction",
+      "a": "hat",
+      "b": "cap"
+     },
+     "affected": 159,
+     "gain_per_1k": 0.678,
+     "lower": 0.564,
+     "upper": 0.812,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "aftershave",
+   "b": "cologne",
+   "truth": "two_way",
+   "confidence": 0.1155,
+   "probabilities": {
+    "none": 0.0,
+    "two_way": 0.998,
+    "one_way_ab": 0.002,
+    "one_way_ba": 0.0
+   },
+   "shipped": {
+    "kind": "two_way",
+    "a": "aftershave",
+    "b": "cologne"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "aftershave",
+      "b": "cologne"
+     },
+     "affected": 130,
+     "gain_per_1k": 1.517,
+     "lower": 0.906,
+     "upper": 2.152,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "zucchini",
+   "b": "courgette",
+   "truth": "two_way",
+   "confidence": 0.1763,
+   "probabilities": {
+    "none": 0.0,
+    "two_way": 0.998,
+    "one_way_ab": 0.001,
+    "one_way_ba": 0.0
+   },
+   "shipped": {
+    "kind": "two_way",
+    "a": "zucchini",
+    "b": "courgette"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "zucchini",
+      "b": "courgette"
+     },
+     "affected": 96,
+     "gain_per_1k": 2.452,
+     "lower": 1.959,
+     "upper": 2.993,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "shirt",
+   "b": "polo",
+   "truth": "one_way_ab",
+   "confidence": 0.0768,
+   "probabilities": {
+    "none": 0.001,
+    "two_way": 0.002,
+    "one_way_ab": 0.997,
+    "one_way_ba": 0.0
+   },
+   "shipped": {
+    "kind": "alt_correction",
+    "a": "shirt",
+    "b": "polo"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "one_way",
+      "a": "shirt",
+      "b": "polo"
+     },
+     "affected": 389,
+     "gain_per_1k": -0.661,
+     "lower": -1.491,
+     "upper": 0.138,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "alt_correction",
+      "a": "shirt",
+      "b": "polo"
+     },
+     "affected": 194,
+     "gain_per_1k": 1.312,
+     "lower": 1.131,
+     "upper": 1.527,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "toy",
+   "b": "puzzle",
+   "truth": "one_way_ab",
+   "confidence": 0.1044,
+   "probabilities": {
+    "none": 0.036,
+    "two_way": 0.003,
+    "one_way_ab": 0.96,
+    "one_way_ba": 0.002
+   },
+   "shipped": {
+    "kind": "alt_correction",
+    "a": "toy",
+    "b": "puzzle"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "one_way",
+      "a": "toy",
+      "b": "puzzle"
+     },
+     "affected": 319,
+     "gain_per_1k": -2.688,
+     "lower": -3.192,
+     "upper": -2.142,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "alt_correction",
+      "a": "toy",
+      "b": "puzzle"
+     },
+     "affected": 322,
+     "gain_per_1k": 0.899,
+     "lower": 0.678,
+     "upper": 1.164,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "king",
+   "b": "queen",
+   "truth": "substitute",
+   "confidence": 0.287,
+   "probabilities": {
+    "none": 0.986,
+    "two_way": 0.002,
+    "one_way_ab": 0.009,
+    "one_way_ba": 0.004
+   },
+   "shipped": null,
+   "tried": []
+  },
+  {
+   "a": "jewellery",
+   "b": "necklace",
+   "truth": "one_way_ab",
+   "confidence": 0.0817,
+   "probabilities": {
+    "none": 0.001,
+    "two_way": 0.041,
+    "one_way_ab": 0.956,
+    "one_way_ba": 0.001
+   },
+   "shipped": null,
+   "tried": [
+    {
+     "rule": {
+      "kind": "one_way",
+      "a": "jewellery",
+      "b": "necklace"
+     },
+     "affected": 224,
+     "gain_per_1k": -0.709,
+     "lower": -1.495,
+     "upper": 0.156,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "alt_correction",
+      "a": "jewellery",
+      "b": "necklace"
+     },
+     "affected": 67,
+     "gain_per_1k": 0.489,
+     "lower": 0.378,
+     "upper": 0.622,
+     "ships": false
+    }
+   ]
+  },
+  {
+   "a": "trousers",
+   "b": "pants",
+   "truth": "two_way",
+   "confidence": 0.103,
+   "probabilities": {
+    "none": 0.002,
+    "two_way": 0.976,
+    "one_way_ab": 0.021,
+    "one_way_ba": 0.001
+   },
+   "shipped": {
+    "kind": "alt_correction",
+    "a": "trousers",
+    "b": "pants"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "trousers",
+      "b": "pants"
+     },
+     "affected": 123,
+     "gain_per_1k": 0.559,
+     "lower": -0.102,
+     "upper": 1.202,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "alt_correction",
+      "a": "trousers",
+      "b": "pants"
+     },
+     "affected": 123,
+     "gain_per_1k": 1.33,
+     "lower": 1.165,
+     "upper": 1.495,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "adidas",
+   "b": "sofa",
+   "truth": "unrelated",
+   "confidence": 0.002,
+   "probabilities": {
+    "none": 0.997,
+    "two_way": 0.0,
+    "one_way_ab": 0.002,
+    "one_way_ba": 0.001
+   },
+   "shipped": null,
+   "tried": []
+  },
+  {
+   "a": "hoover",
+   "b": "vacuum",
+   "truth": "two_way",
+   "confidence": 0.0863,
+   "probabilities": {
+    "none": 0.01,
+    "two_way": 0.721,
+    "one_way_ab": 0.246,
+    "one_way_ba": 0.023
+   },
+   "shipped": {
+    "kind": "alt_correction",
+    "a": "hoover",
+    "b": "vacuum"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "hoover",
+      "b": "vacuum"
+     },
+     "affected": 374,
+     "gain_per_1k": -1.212,
+     "lower": -2.756,
+     "upper": 0.332,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "one_way",
+      "a": "hoover",
+      "b": "vacuum"
+     },
+     "affected": 0,
+     "gain_per_1k": 0.0,
+     "lower": 0.0,
+     "upper": 0.0,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "alt_correction",
+      "a": "hoover",
+      "b": "vacuum"
+     },
+     "affected": 374,
+     "gain_per_1k": 1.624,
+     "lower": 1.385,
+     "upper": 1.907,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "handbag",
+   "b": "purse",
+   "truth": "two_way",
+   "confidence": 0.0912,
+   "probabilities": {
+    "none": 0.048,
+    "two_way": 0.597,
+    "one_way_ab": 0.324,
+    "one_way_ba": 0.031
+   },
+   "shipped": {
+    "kind": "two_way",
+    "a": "handbag",
+    "b": "purse"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "handbag",
+      "b": "purse"
+     },
+     "affected": 83,
+     "gain_per_1k": 0.761,
+     "lower": 0.439,
+     "upper": 1.076,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "lorry",
+   "b": "truck",
+   "truth": "two_way",
+   "confidence": 0.0742,
+   "probabilities": {
+    "none": 0.011,
+    "two_way": 0.926,
+    "one_way_ab": 0.048,
+    "one_way_ba": 0.016
+   },
+   "shipped": {
+    "kind": "two_way",
+    "a": "lorry",
+    "b": "truck"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "lorry",
+      "b": "truck"
+     },
+     "affected": 122,
+     "gain_per_1k": 0.935,
+     "lower": 0.373,
+     "upper": 1.48,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "waistcoat",
+   "b": "vest",
+   "truth": "two_way",
+   "confidence": 0.0678,
+   "probabilities": {
+    "none": 0.004,
+    "two_way": 0.984,
+    "one_way_ab": 0.006,
+    "one_way_ba": 0.006
+   },
+   "shipped": {
+    "kind": "two_way",
+    "a": "waistcoat",
+    "b": "vest"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "waistcoat",
+      "b": "vest"
+     },
+     "affected": 82,
+     "gain_per_1k": 0.541,
+     "lower": 0.091,
+     "upper": 0.975,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "shoes",
+   "b": "boots",
+   "truth": "one_way_ab",
+   "confidence": 0.0901,
+   "probabilities": {
+    "none": 0.0,
+    "two_way": 0.0,
+    "one_way_ab": 0.999,
+    "one_way_ba": 0.0
+   },
+   "shipped": {
+    "kind": "alt_correction",
+    "a": "shoes",
+    "b": "boots"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "one_way",
+      "a": "shoes",
+      "b": "boots"
+     },
+     "affected": 288,
+     "gain_per_1k": -1.091,
+     "lower": -1.538,
+     "upper": -0.62,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "alt_correction",
+      "a": "shoes",
+      "b": "boots"
+     },
+     "affected": 129,
+     "gain_per_1k": 0.751,
+     "lower": 0.615,
+     "upper": 0.914,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "fridge",
+   "b": "refrigerator",
+   "truth": "two_way",
+   "confidence": 0.1564,
+   "probabilities": {
+    "none": 0.001,
+    "two_way": 0.999,
+    "one_way_ab": 0.0,
+    "one_way_ba": 0.0
+   },
+   "shipped": {
+    "kind": "two_way",
+    "a": "fridge",
+    "b": "refrigerator"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "fridge",
+      "b": "refrigerator"
+     },
+     "affected": 50,
+     "gain_per_1k": 0.983,
+     "lower": 0.736,
+     "upper": 1.235,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "blouse",
+   "b": "top",
+   "truth": "one_way_ba",
+   "confidence": 0.0617,
+   "probabilities": {
+    "none": 0.012,
+    "two_way": 0.013,
+    "one_way_ab": 0.009,
+    "one_way_ba": 0.967
+   },
+   "shipped": null,
+   "tried": [
+    {
+     "rule": {
+      "kind": "one_way",
+      "a": "top",
+      "b": "blouse"
+     },
+     "affected": 69,
+     "gain_per_1k": 0.122,
+     "lower": 0.04,
+     "upper": 0.203,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "alt_correction",
+      "a": "blouse",
+      "b": "top"
+     },
+     "affected": 33,
+     "gain_per_1k": 0.127,
+     "lower": 0.084,
+     "upper": 0.185,
+     "ships": false
+    }
+   ]
+  },
+  {
+   "a": "cooker",
+   "b": "stove",
+   "truth": "two_way",
+   "confidence": 0.1075,
+   "probabilities": {
+    "none": 0.024,
+    "two_way": 0.761,
+    "one_way_ab": 0.21,
+    "one_way_ba": 0.005
+   },
+   "shipped": {
+    "kind": "two_way",
+    "a": "cooker",
+    "b": "stove"
+   },
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "cooker",
+      "b": "stove"
+     },
+     "affected": 73,
+     "gain_per_1k": 0.729,
+     "lower": 0.554,
+     "upper": 0.963,
+     "ships": true
+    }
+   ]
+  },
+  {
+   "a": "nike",
+   "b": "fragrance",
+   "truth": "unrelated",
+   "confidence": 0.003,
+   "probabilities": {
+    "none": 0.961,
+    "two_way": 0.001,
+    "one_way_ab": 0.011,
+    "one_way_ba": 0.027
+   },
+   "shipped": null,
+   "tried": []
+  },
+  {
+   "a": "closet",
+   "b": "wardrobe",
+   "truth": "two_way",
+   "confidence": 0.088,
+   "probabilities": {
+    "none": 0.0,
+    "two_way": 1.0,
+    "one_way_ab": 0.0,
+    "one_way_ba": 0.0
+   },
+   "shipped": null,
+   "tried": [
+    {
+     "rule": {
+      "kind": "two_way",
+      "a": "closet",
+      "b": "wardrobe"
+     },
+     "affected": 64,
+     "gain_per_1k": 0.467,
+     "lower": 0.151,
+     "upper": 0.771,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "alt_correction",
+      "a": "closet",
+      "b": "wardrobe"
+     },
+     "affected": 64,
+     "gain_per_1k": 0.363,
+     "lower": 0.291,
+     "upper": 0.449,
+     "ships": false
+    }
+   ]
+  },
+  {
+   "a": "biscuit",
+   "b": "bag",
+   "truth": "unrelated",
+   "confidence": 0.0037,
+   "probabilities": {
+    "none": 0.999,
+    "two_way": 0.0,
+    "one_way_ab": 0.001,
+    "one_way_ba": 0.0
+   },
+   "shipped": null,
+   "tried": []
+  },
+  {
+   "a": "hoover",
+   "b": "handbag",
+   "truth": "unrelated",
+   "confidence": 0.0035,
+   "probabilities": {
+    "none": 0.999,
+    "two_way": 0.0,
+    "one_way_ab": 0.001,
+    "one_way_ba": 0.0
+   },
+   "shipped": null,
+   "tried": []
+  },
+  {
+   "a": "levis",
+   "b": "perfume",
+   "truth": "unrelated",
+   "confidence": 0.0018,
+   "probabilities": {
+    "none": 0.999,
+    "two_way": 0.0,
+    "one_way_ab": 0.0,
+    "one_way_ba": 0.0
+   },
+   "shipped": null,
+   "tried": []
+  },
+  {
+   "a": "bed",
+   "b": "wrangler",
+   "truth": "unrelated",
+   "confidence": 0.0017,
+   "probabilities": {
+    "none": 0.994,
+    "two_way": 0.0,
+    "one_way_ab": 0.004,
+    "one_way_ba": 0.001
+   },
+   "shipped": null,
+   "tried": []
+  },
+  {
+   "a": "dress",
+   "b": "gown",
+   "truth": "one_way_ab",
+   "confidence": 0.0625,
+   "probabilities": {
+    "none": 0.001,
+    "two_way": 0.002,
+    "one_way_ab": 0.993,
+    "one_way_ba": 0.003
+   },
+   "shipped": null,
+   "tried": [
+    {
+     "rule": {
+      "kind": "one_way",
+      "a": "dress",
+      "b": "gown"
+     },
+     "affected": 58,
+     "gain_per_1k": -0.289,
+     "lower": -0.447,
+     "upper": -0.126,
+     "ships": false
+    },
+    {
+     "rule": {
+      "kind": "alt_correction",
+      "a": "dress",
+      "b": "gown"
+     },
+     "affected": 27,
+     "gain_per_1k": 0.083,
+     "lower": 0.049,
+     "upper": 0.132,
+     "ships": false
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "manual_review": [
+   {
+    "kind": "two_way",
+    "a": "couch",
+    "b": "sofa"
+   },
+   {
+    "kind": "two_way",
+    "a": "eggplant",
+    "b": "aubergine"
+   },
+   {
+    "kind": "two_way",
+    "a": "fridge",
+    "b": "refrigerator"
+   },
+   {
+    "kind": "two_way",
+    "a": "jug",
+    "b": "pitcher"
+   },
+   {
+    "kind": "two_way",
+    "a": "xbox",
+    "b": "playstation"
+   },
+   {
+    "kind": "two_way",
+    "a": "zucchini",
+    "b": "courgette"
+   }
+  ],
+  "platform": [
+   {
+    "kind": "alt_correction",
+    "a": "bag",
+    "b": "satchel"
+   },
+   {
+    "kind": "alt_correction",
+    "a": "bed",
+    "b": "bunkbed"
+   },
+   {
+    "kind": "alt_correction",
+    "a": "biscuit",
+    "b": "cookie"
+   },
+   {
+    "kind": "alt_correction",
+    "a": "hat",
+    "b": "cap"
+   },
+   {
+    "kind": "alt_correction",
+    "a": "hoover",
+    "b": "vacuum"
+   },
+   {
+    "kind": "alt_correction",
+    "a": "shirt",
+    "b": "polo"
+   },
+   {
+    "kind": "alt_correction",
+    "a": "shoes",
+    "b": "boots"
+   },
+   {
+    "kind": "alt_correction",
+    "a": "toy",
+    "b": "puzzle"
+   },
+   {
+    "kind": "alt_correction",
+    "a": "trousers",
+    "b": "pants"
+   },
+   {
+    "kind": "two_way",
+    "a": "aftershave",
+    "b": "cologne"
+   },
+   {
+    "kind": "two_way",
+    "a": "bike",
+    "b": "bicycle"
+   },
+   {
+    "kind": "two_way",
+    "a": "cooker",
+    "b": "stove"
+   },
+   {
+    "kind": "two_way",
+    "a": "couch",
+    "b": "sofa"
+   },
+   {
+    "kind": "two_way",
+    "a": "duvet",
+    "b": "comforter"
+   },
+   {
+    "kind": "two_way",
+    "a": "eggplant",
+    "b": "aubergine"
+   },
+   {
+    "kind": "two_way",
+    "a": "fridge",
+    "b": "refrigerator"
+   },
+   {
+    "kind": "two_way",
+    "a": "glasses",
+    "b": "spectacles"
+   },
+   {
+    "kind": "two_way",
+    "a": "handbag",
+    "b": "purse"
+   },
+   {
+    "kind": "two_way",
+    "a": "jug",
+    "b": "pitcher"
+   },
+   {
+    "kind": "two_way",
+    "a": "laptop",
+    "b": "notebook"
+   },
+   {
+    "kind": "two_way",
+    "a": "lorry",
+    "b": "truck"
+   },
+   {
+    "kind": "two_way",
+    "a": "perfume",
+    "b": "fragrance"
+   },
+   {
+    "kind": "two_way",
+    "a": "sneakers",
+    "b": "trainers"
+   },
+   {
+    "kind": "two_way",
+    "a": "tv",
+    "b": "television"
+   },
+   {
+    "kind": "two_way",
+    "a": "waistcoat",
+    "b": "vest"
+   },
+   {
+    "kind": "two_way",
+    "a": "zucchini",
+    "b": "courgette"
+   }
+  ],
+  "typed": [
+   {
+    "kind": "one_way",
+    "a": "bed",
+    "b": "bunkbed"
+   },
+   {
+    "kind": "one_way",
+    "a": "dress",
+    "b": "gown"
+   },
+   {
+    "kind": "one_way",
+    "a": "jewellery",
+    "b": "necklace"
+   },
+   {
+    "kind": "one_way",
+    "a": "light",
+    "b": "lamp"
+   },
+   {
+    "kind": "one_way",
+    "a": "shirt",
+    "b": "polo"
+   },
+   {
+    "kind": "one_way",
+    "a": "shoes",
+    "b": "boots"
+   },
+   {
+    "kind": "one_way",
+    "a": "top",
+    "b": "blouse"
+   },
+   {
+    "kind": "one_way",
+    "a": "toy",
+    "b": "puzzle"
+   },
+   {
+    "kind": "two_way",
+    "a": "aftershave",
+    "b": "cologne"
+   },
+   {
+    "kind": "two_way",
+    "a": "bike",
+    "b": "bicycle"
+   },
+   {
+    "kind": "two_way",
+    "a": "biscuit",
+    "b": "cookie"
+   },
+   {
+    "kind": "two_way",
+    "a": "closet",
+    "b": "wardrobe"
+   },
+   {
+    "kind": "two_way",
+    "a": "cooker",
+    "b": "stove"
+   },
+   {
+    "kind": "two_way",
+    "a": "couch",
+    "b": "sofa"
+   },
+   {
+    "kind": "two_way",
+    "a": "duvet",
+    "b": "comforter"
+   },
+   {
+    "kind": "two_way",
+    "a": "eggplant",
+    "b": "aubergine"
+   },
+   {
+    "kind": "two_way",
+    "a": "fridge",
+    "b": "refrigerator"
+   },
+   {
+    "kind": "two_way",
+    "a": "glasses",
+    "b": "spectacles"
+   },
+   {
+    "kind": "two_way",
+    "a": "handbag",
+    "b": "purse"
+   },
+   {
+    "kind": "two_way",
+    "a": "hoover",
+    "b": "vacuum"
+   },
+   {
+    "kind": "two_way",
+    "a": "jug",
+    "b": "pitcher"
+   },
+   {
+    "kind": "two_way",
+    "a": "laptop",
+    "b": "notebook"
+   },
+   {
+    "kind": "two_way",
+    "a": "lorry",
+    "b": "truck"
+   },
+   {
+    "kind": "two_way",
+    "a": "perfume",
+    "b": "fragrance"
+   },
+   {
+    "kind": "two_way",
+    "a": "rucksack",
+    "b": "backpack"
+   },
+   {
+    "kind": "two_way",
+    "a": "sneakers",
+    "b": "trainers"
+   },
+   {
+    "kind": "two_way",
+    "a": "trousers",
+    "b": "pants"
+   },
+   {
+    "kind": "two_way",
+    "a": "tv",
+    "b": "television"
+   },
+   {
+    "kind": "two_way",
+    "a": "waistcoat",
+    "b": "vest"
+   },
+   {
+    "kind": "two_way",
+    "a": "zucchini",
+    "b": "courgette"
+   }
+  ],
+  "oracle": [
+   {
+    "kind": "one_way",
+    "a": "bag",
+    "b": "satchel"
+   },
+   {
+    "kind": "one_way",
+    "a": "bed",
+    "b": "bunkbed"
+   },
+   {
+    "kind": "one_way",
+    "a": "dress",
+    "b": "gown"
+   },
+   {
+    "kind": "one_way",
+    "a": "hat",
+    "b": "cap"
+   },
+   {
+    "kind": "one_way",
+    "a": "jewellery",
+    "b": "necklace"
+   },
+   {
+    "kind": "one_way",
+    "a": "light",
+    "b": "lamp"
+   },
+   {
+    "kind": "one_way",
+    "a": "shirt",
+    "b": "polo"
+   },
+   {
+    "kind": "one_way",
+    "a": "shoes",
+    "b": "boots"
+   },
+   {
+    "kind": "one_way",
+    "a": "top",
+    "b": "blouse"
+   },
+   {
+    "kind": "one_way",
+    "a": "toy",
+    "b": "puzzle"
+   },
+   {
+    "kind": "two_way",
+    "a": "aubergine",
+    "b": "eggplant"
+   },
+   {
+    "kind": "two_way",
+    "a": "bicycle",
+    "b": "bike"
+   },
+   {
+    "kind": "two_way",
+    "a": "biscuit",
+    "b": "cookie"
+   },
+   {
+    "kind": "two_way",
+    "a": "cologne",
+    "b": "aftershave"
+   },
+   {
+    "kind": "two_way",
+    "a": "cooker",
+    "b": "stove"
+   },
+   {
+    "kind": "two_way",
+    "a": "courgette",
+    "b": "zucchini"
+   },
+   {
+    "kind": "two_way",
+    "a": "duvet",
+    "b": "comforter"
+   },
+   {
+    "kind": "two_way",
+    "a": "fragrance",
+    "b": "perfume"
+   },
+   {
+    "kind": "two_way",
+    "a": "handbag",
+    "b": "purse"
+   },
+   {
+    "kind": "two_way",
+    "a": "hoover",
+    "b": "vacuum"
+   },
+   {
+    "kind": "two_way",
+    "a": "lorry",
+    "b": "truck"
+   },
+   {
+    "kind": "two_way",
+    "a": "notebook",
+    "b": "laptop"
+   },
+   {
+    "kind": "two_way",
+    "a": "pitcher",
+    "b": "jug"
+   },
+   {
+    "kind": "two_way",
+    "a": "refrigerator",
+    "b": "fridge"
+   },
+   {
+    "kind": "two_way",
+    "a": "rucksack",
+    "b": "backpack"
+   },
+   {
+    "kind": "two_way",
+    "a": "sofa",
+    "b": "couch"
+   },
+   {
+    "kind": "two_way",
+    "a": "spectacles",
+    "b": "glasses"
+   },
+   {
+    "kind": "two_way",
+    "a": "television",
+    "b": "tv"
+   },
+   {
+    "kind": "two_way",
+    "a": "trainers",
+    "b": "sneakers"
+   },
+   {
+    "kind": "two_way",
+    "a": "trousers",
+    "b": "pants"
+   },
+   {
+    "kind": "two_way",
+    "a": "waistcoat",
+    "b": "vest"
+   },
+   {
+    "kind": "two_way",
+    "a": "wardrobe",
+    "b": "closet"
+   }
+  ]
+ }
+}

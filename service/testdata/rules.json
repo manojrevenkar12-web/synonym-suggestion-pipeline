@@ -1,0 +1,135 @@
+{
+ "store": "dev-0",
+ "rules": [
+  {
+   "kind": "alt_correction",
+   "a": "bag",
+   "b": "satchel"
+  },
+  {
+   "kind": "alt_correction",
+   "a": "bed",
+   "b": "bunkbed"
+  },
+  {
+   "kind": "alt_correction",
+   "a": "biscuit",
+   "b": "cookie"
+  },
+  {
+   "kind": "alt_correction",
+   "a": "hat",
+   "b": "cap"
+  },
+  {
+   "kind": "alt_correction",
+   "a": "hoover",
+   "b": "vacuum"
+  },
+  {
+   "kind": "alt_correction",
+   "a": "shirt",
+   "b": "polo"
+  },
+  {
+   "kind": "alt_correction",
+   "a": "shoes",
+   "b": "boots"
+  },
+  {
+   "kind": "alt_correction",
+   "a": "toy",
+   "b": "puzzle"
+  },
+  {
+   "kind": "alt_correction",
+   "a": "trousers",
+   "b": "pants"
+  },
+  {
+   "kind": "two_way",
+   "a": "aftershave",
+   "b": "cologne"
+  },
+  {
+   "kind": "two_way",
+   "a": "bike",
+   "b": "bicycle"
+  },
+  {
+   "kind": "two_way",
+   "a": "cooker",
+   "b": "stove"
+  },
+  {
+   "kind": "two_way",
+   "a": "couch",
+   "b": "sofa"
+  },
+  {
+   "kind": "two_way",
+   "a": "duvet",
+   "b": "comforter"
+  },
+  {
+   "kind": "two_way",
+   "a": "eggplant",
+   "b": "aubergine"
+  },
+  {
+   "kind": "two_way",
+   "a": "fridge",
+   "b": "refrigerator"
+  },
+  {
+   "kind": "two_way",
+   "a": "glasses",
+   "b": "spectacles"
+  },
+  {
+   "kind": "two_way",
+   "a": "handbag",
+   "b": "purse"
+  },
+  {
+   "kind": "two_way",
+   "a": "jug",
+   "b": "pitcher"
+  },
+  {
+   "kind": "two_way",
+   "a": "laptop",
+   "b": "notebook"
+  },
+  {
+   "kind": "two_way",
+   "a": "lorry",
+   "b": "truck"
+  },
+  {
+   "kind": "two_way",
+   "a": "perfume",
+   "b": "fragrance"
+  },
+  {
+   "kind": "two_way",
+   "a": "sneakers",
+   "b": "trainers"
+  },
+  {
+   "kind": "two_way",
+   "a": "tv",
+   "b": "television"
+  },
+  {
+   "kind": "two_way",
+   "a": "waistcoat",
+   "b": "vest"
+  },
+  {
+   "kind": "two_way",
+   "a": "zucchini",
+   "b": "courgette"
+  }
+ ]
+}

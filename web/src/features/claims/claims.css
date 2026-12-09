@@ -1,0 +1,4 @@
+.claims { list-style: none; margin: var(--space-5) 0 0; padding: 0; columns: 2 420px; column-gap: var(--space-7); }
+.claims li { display: grid; grid-template-columns: 10px 1fr auto; gap: var(--space-3); align-items: baseline; padding: var(--space-2) 0; border-bottom: 1px solid var(--rule); break-inside: avoid; font-size: var(--size-1); }
+.claim-mark { width: 8px; height: 8px; border-radius: 50%; background: var(--pipeline); }
+.claims li.fails .claim-mark { background: var(--alarm); }

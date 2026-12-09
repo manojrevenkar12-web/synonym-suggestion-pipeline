@@ -1,0 +1,20 @@
+.designs { margin-top: var(--space-5); background: var(--surface); border-radius: var(--radius-m); padding: var(--space-2) 0; }
+.designs-head, .designs-row { display: grid; grid-template-columns: minmax(150px, 1.3fr) 3fr 90px 130px; gap: var(--space-4); align-items: center; padding: var(--space-2) var(--space-5); }
+.designs-head { color: var(--muted); font-size: var(--size-1); }
+.designs-scale { display: flex; justify-content: space-between; }
+.designs-row { border-top: 1px solid var(--rule); min-height: 44px; cursor: default; }
+.designs-row:hover, .designs-row:focus-visible { background: var(--bg); }
+.designs-label { font-weight: 500; }
+.designs-row.pipeline .designs-label { font-weight: 600; }
+.designs-track { position: relative; height: 28px; }
+.whisker { position: absolute; top: 13px; height: 2px; border-radius: 2px; background: var(--other); }
+.dot { position: absolute; top: 8px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--other); box-shadow: 0 0 0 2px var(--surface); }
+.value { position: absolute; top: 4px; font-size: var(--size-1); color: var(--muted); white-space: nowrap; }
+.pipeline .whisker, .pipeline .dot { background: var(--pipeline); }
+.status-quo .whisker, .status-quo .dot { background: var(--status-quo); }
+.pipeline .value, .status-quo .value { color: var(--ink); }
+.num.bad { color: var(--alarm); font-weight: 600; }
+@media (max-width: 640px) {
+  .designs-head, .designs-row { grid-template-columns: 1fr 70px; }
+  .designs-scale, .designs-track, .designs-head span:last-child, .designs-row > span:last-of-type { display: none; }
+}

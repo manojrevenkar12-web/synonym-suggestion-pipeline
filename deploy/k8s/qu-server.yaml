@@ -1,0 +1,69 @@
+# Query-expansion service. The synonym set comes from a ConfigMap; updating it and calling
+# POST /v1/reload (or rolling the pods) swaps the set without dropping requests.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: qu-synonyms
+data:
+  rules.json: |
+    {"store": "replace-with-ssp-export", "rules": []}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: qu-server
+  labels: {app: qu-server}
+spec:
+  replicas: 3
+  selector:
+    matchLabels: {app: qu-server}
+  strategy:
+    rollingUpdate: {maxUnavailable: 0, maxSurge: 1}
+  template:
+    metadata:
+      labels: {app: qu-server}
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "8080"
+    spec:
+      securityContext: {runAsNonRoot: true, seccompProfile: {type: RuntimeDefault}}
+      containers:
+        - name: qu-server
+          image: ghcr.io/manojrevenkar12-web/qu-server:latest
+          args: ["-rules", "/synonyms/rules.json", "-catalog", ""]
+          ports: [{containerPort: 8080, name: http}]
+          resources:
+            requests: {cpu: 100m, memory: 64Mi}
+            limits: {memory: 256Mi}
+          readinessProbe:
+            httpGet: {path: /healthz, port: http}
+            periodSeconds: 5
+          livenessProbe:
+            httpGet: {path: /healthz, port: http}
+            periodSeconds: 20
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: ["ALL"]}
+          volumeMounts:
+            - {name: synonyms, mountPath: /synonyms, readOnly: true}
+      volumes:
+        - name: synonyms
+          configMap: {name: qu-synonyms}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: qu-server
+spec:
+  selector: {app: qu-server}
+  ports: [{port: 80, targetPort: http, name: http}]
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: qu-server
+spec:
+  minAvailable: 2
+  selector:
+    matchLabels: {app: qu-server}

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+results/dev-sample.json
+results/claims-dev.json
+web/node_modules/
+web/dist/
+service/qu-server
+scratch/
+.env

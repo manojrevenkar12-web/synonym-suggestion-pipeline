@@ -1,0 +1,32 @@
+.ledger-filter { margin-top: var(--space-5); flex-wrap: wrap; border-radius: var(--radius-m); }
+.ledger-filter .count { color: var(--muted); margin-left: 2px; }
+.ledger-filter button.on .count { color: var(--other); }
+.ledger { margin-top: var(--space-4); background: var(--surface); border-radius: var(--radius-m); padding: var(--space-2) 0; }
+.ledger ul { list-style: none; margin: 0; padding: 0; }
+.ledger-head, .ledger-row { display: grid; grid-template-columns: minmax(170px, 1.3fr) minmax(150px, 1fr) 3fr 96px; gap: var(--space-5); align-items: center; padding: var(--space-2) var(--space-5); }
+.ledger-head { color: var(--muted); font-size: var(--size-1); }
+.ledger-axis { position: relative; height: 1.2em; }
+.ledger-axis span { position: absolute; transform: translateX(-50%); }
+.ledger-row { border-top: 1px solid var(--rule); min-height: 46px; }
+.ledger-row:hover, .ledger-row:focus-visible { background: var(--bg); }
+.pair { display: flex; gap: var(--space-3); align-items: flex-start; font-weight: 500; }
+.pair .truth { display: block; font-weight: 400; font-size: var(--size-1); color: var(--muted); }
+.swatch { flex: none; width: 10px; height: 10px; margin-top: 6px; border-radius: 2px; background: var(--c); }
+.guess { font-size: var(--size-1); color: var(--ink-2); }
+.track { position: relative; height: 24px; }
+.zero { position: absolute; top: -6px; bottom: -6px; width: 1px; background: var(--ink); opacity: 0.35; }
+.interval { position: absolute; top: 10px; height: 4px; border-radius: 4px; background: var(--c); opacity: 0.55; }
+.mean { position: absolute; top: 6px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--surface); border: 2px solid var(--c); }
+.mean.filled { background: var(--c); box-shadow: 0 0 0 2px var(--surface); }
+.off-scale { position: absolute; left: 0; top: -10px; font-size: var(--size-1); color: var(--muted); }
+.not-replayed { position: absolute; left: 0; top: 2px; font-size: var(--size-1); color: var(--muted); }
+.shipped { font-size: var(--size-1); color: var(--muted); }
+.shipped.yes { color: var(--ink); font-weight: 600; }
+.truth-two_way { --c: var(--truth-two-way); }
+.truth-one_way { --c: var(--truth-one-way); }
+.truth-substitute { --c: var(--truth-substitute); }
+.truth-unrelated { --c: var(--truth-unrelated); }
+@media (max-width: 720px) {
+  .ledger-head, .ledger-row { grid-template-columns: 1fr 2fr 70px; }
+  .guess, .ledger-head span:nth-child(2) { display: none; }
+}

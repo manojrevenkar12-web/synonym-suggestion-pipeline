@@ -1,0 +1,2132 @@
+{
+"rules": [
+{
+"kind": "alt_correction",
+"a": "adidas",
+"b": "nike"
+},
+{
+"kind": "alt_correction",
+"a": "dyson",
+"b": "shark"
+},
+{
+"kind": "alt_correction",
+"a": "iphone",
+"b": "pixel"
+},
+{
+"kind": "alt_correction",
+"a": "kindle",
+"b": "kobo"
+},
+{
+"kind": "alt_correction",
+"a": "playmobil",
+"b": "lego"
+},
+{
+"kind": "alt_correction",
+"a": "queen",
+"b": "king"
+},
+{
+"kind": "alt_correction",
+"a": "sony",
+"b": "samsung"
+},
+{
+"kind": "alt_correction",
+"a": "suede",
+"b": "leather"
+},
+{
+"kind": "alt_correction",
+"a": "wrangler",
+"b": "levis"
+},
+{
+"kind": "alt_correction",
+"a": "xbox",
+"b": "playstation"
+},
+{
+"kind": "one_way",
+"a": "bag",
+"b": "satchel"
+},
+{
+"kind": "one_way",
+"a": "bed",
+"b": "bunkbed"
+},
+{
+"kind": "one_way",
+"a": "dress",
+"b": "gown"
+},
+{
+"kind": "one_way",
+"a": "hat",
+"b": "cap"
+},
+{
+"kind": "one_way",
+"a": "jewellery",
+"b": "necklace"
+},
+{
+"kind": "one_way",
+"a": "light",
+"b": "lamp"
+},
+{
+"kind": "one_way",
+"a": "shirt",
+"b": "polo"
+},
+{
+"kind": "one_way",
+"a": "shoes",
+"b": "boots"
+},
+{
+"kind": "one_way",
+"a": "top",
+"b": "blouse"
+},
+{
+"kind": "one_way",
+"a": "toy",
+"b": "puzzle"
+},
+{
+"kind": "two_way",
+"a": "aubergine",
+"b": "eggplant"
+},
+{
+"kind": "two_way",
+"a": "bicycle",
+"b": "bike"
+},
+{
+"kind": "two_way",
+"a": "biscuit",
+"b": "cookie"
+},
+{
+"kind": "two_way",
+"a": "cologne",
+"b": "aftershave"
+},
+{
+"kind": "two_way",
+"a": "cooker",
+"b": "stove"
+},
+{
+"kind": "two_way",
+"a": "courgette",
+"b": "zucchini"
+},
+{
+"kind": "two_way",
+"a": "duvet",
+"b": "comforter"
+},
+{
+"kind": "two_way",
+"a": "fragrance",
+"b": "perfume"
+},
+{
+"kind": "two_way",
+"a": "handbag",
+"b": "purse"
+},
+{
+"kind": "two_way",
+"a": "hoover",
+"b": "vacuum"
+},
+{
+"kind": "two_way",
+"a": "lorry",
+"b": "truck"
+},
+{
+"kind": "two_way",
+"a": "notebook",
+"b": "laptop"
+},
+{
+"kind": "two_way",
+"a": "pitcher",
+"b": "jug"
+},
+{
+"kind": "two_way",
+"a": "refrigerator",
+"b": "fridge"
+},
+{
+"kind": "two_way",
+"a": "rucksack",
+"b": "backpack"
+},
+{
+"kind": "two_way",
+"a": "sofa",
+"b": "couch"
+},
+{
+"kind": "two_way",
+"a": "spectacles",
+"b": "glasses"
+},
+{
+"kind": "two_way",
+"a": "television",
+"b": "tv"
+},
+{
+"kind": "two_way",
+"a": "trainers",
+"b": "sneakers"
+},
+{
+"kind": "two_way",
+"a": "trousers",
+"b": "pants"
+},
+{
+"kind": "two_way",
+"a": "waistcoat",
+"b": "vest"
+},
+{
+"kind": "two_way",
+"a": "wardrobe",
+"b": "closet"
+}
+],
+"vectors": [
+{
+"query": "trainers",
+"results": [
+25,
+10,
+15,
+8,
+23,
+7,
+5,
+14,
+3,
+9
+]
+},
+{
+"query": "beige trainers",
+"results": [
+7,
+16
+]
+},
+{
+"query": "sneakers",
+"results": [
+25,
+10,
+15,
+8,
+23,
+7,
+5,
+14,
+3,
+9
+]
+},
+{
+"query": "beige sneakers",
+"results": [
+7,
+16
+]
+},
+{
+"query": "fragrance",
+"results": [
+26,
+44,
+31,
+27,
+30,
+38,
+34,
+32,
+46,
+36
+]
+},
+{
+"query": "black fragrance",
+"results": [
+42,
+47,
+39
+]
+},
+{
+"query": "perfume",
+"results": [
+26,
+44,
+31,
+27,
+30,
+38,
+34,
+32,
+46,
+36
+]
+},
+{
+"query": "black perfume",
+"results": [
+42,
+47,
+39
+]
+},
+{
+"query": "rucksack",
+"results": [
+65,
+53,
+52,
+49,
+51,
+58,
+67,
+66,
+60,
+63
+]
+},
+{
+"query": "blue rucksack",
+"results": [
+58,
+67,
+57
+]
+},
+{
+"query": "backpack",
+"results": [
+65,
+53,
+52,
+49,
+51,
+58,
+67,
+66,
+60,
+63
+]
+},
+{
+"query": "blue backpack",
+"results": [
+58,
+67,
+57
+]
+},
+{
+"query": "spectacles",
+"results": [
+72,
+96,
+78,
+68,
+81,
+93,
+94,
+71,
+70,
+76
+]
+},
+{
+"query": "brown spectacles",
+"results": [
+93,
+71,
+91,
+86,
+84,
+90,
+77
+]
+},
+{
+"query": "glasses",
+"results": [
+72,
+96,
+78,
+68,
+81,
+93,
+94,
+71,
+70,
+76
+]
+},
+{
+"query": "brown glasses",
+"results": [
+93,
+71,
+91,
+86,
+84,
+90,
+77
+]
+},
+{
+"query": "cooker",
+"results": [
+97,
+110,
+111,
+112,
+103,
+108,
+104,
+106,
+102,
+109
+]
+},
+{
+"query": "green cooker",
+"results": [
+97,
+111
+]
+},
+{
+"query": "stove",
+"results": [
+97,
+110,
+111,
+112,
+103,
+108,
+104,
+106,
+102,
+109
+]
+},
+{
+"query": "green stove",
+"results": [
+97,
+111
+]
+},
+{
+"query": "pitcher",
+"results": [
+115,
+122,
+113,
+119,
+120,
+121,
+116,
+117,
+114,
+118
+]
+},
+{
+"query": "grey pitcher",
+"results": [
+116,
+117,
+114,
+118
+]
+},
+{
+"query": "jug",
+"results": [
+115,
+122,
+113,
+119,
+120,
+121,
+116,
+117,
+114,
+118
+]
+},
+{
+"query": "grey jug",
+"results": [
+116,
+117,
+114,
+118
+]
+},
+{
+"query": "aubergine",
+"results": [
+124,
+131,
+130,
+126,
+123,
+127,
+132,
+128,
+125,
+133
+]
+},
+{
+"query": "navy aubergine",
+"results": [
+128,
+133
+]
+},
+{
+"query": "eggplant",
+"results": [
+124,
+131,
+130,
+126,
+123,
+127,
+132,
+128,
+125,
+133
+]
+},
+{
+"query": "navy eggplant",
+"results": [
+128,
+133
+]
+},
+{
+"query": "sofa",
+"results": [
+135,
+137,
+134,
+138,
+140,
+136,
+139,
+141,
+142,
+143
+]
+},
+{
+"query": "pink sofa",
+"results": [
+137
+]
+},
+{
+"query": "couch",
+"results": [
+135,
+137,
+134,
+138,
+140,
+136,
+139,
+141,
+142,
+143
+]
+},
+{
+"query": "pink couch",
+"results": [
+137
+]
+},
+{
+"query": "refrigerator",
+"results": [
+151,
+146,
+148,
+145,
+150,
+152,
+153,
+144,
+147,
+149
+]
+},
+{
+"query": "red refrigerator",
+"results": [
+153
+]
+},
+{
+"query": "fridge",
+"results": [
+151,
+146,
+148,
+145,
+150,
+152,
+153,
+144,
+147,
+149
+]
+},
+{
+"query": "red fridge",
+"results": [
+153
+]
+},
+{
+"query": "wardrobe",
+"results": [
+172,
+168,
+166,
+173,
+174,
+170,
+162,
+161,
+155,
+176
+]
+},
+{
+"query": "white wardrobe",
+"results": [
+172,
+174
+]
+},
+{
+"query": "closet",
+"results": [
+172,
+168,
+166,
+173,
+174,
+170,
+162,
+161,
+155,
+176
+]
+},
+{
+"query": "white closet",
+"results": [
+172,
+174
+]
+},
+{
+"query": "television",
+"results": [
+179,
+180,
+178,
+192,
+181,
+182,
+194,
+177,
+197,
+185
+]
+},
+{
+"query": "beige television",
+"results": [
+185,
+183,
+187
+]
+},
+{
+"query": "tv",
+"results": [
+179,
+180,
+178,
+192,
+181,
+182,
+194,
+177,
+197,
+185
+]
+},
+{
+"query": "beige tv",
+"results": [
+185,
+183,
+187
+]
+},
+{
+"query": "waistcoat",
+"results": [
+202,
+205,
+208,
+212,
+214,
+199,
+210,
+203,
+220,
+222
+]
+},
+{
+"query": "black waistcoat",
+"results": [
+205,
+203,
+213
+]
+},
+{
+"query": "vest",
+"results": [
+202,
+205,
+208,
+212,
+214,
+199,
+210,
+203,
+220,
+222
+]
+},
+{
+"query": "black vest",
+"results": [
+205,
+203,
+213
+]
+},
+{
+"query": "biscuit",
+"results": [
+229,
+236,
+225,
+224,
+230,
+231,
+232,
+227,
+235,
+233
+]
+},
+{
+"query": "blue biscuit",
+"results": [
+235
+]
+},
+{
+"query": "cookie",
+"results": [
+229,
+236,
+225,
+224,
+230,
+231,
+232,
+227,
+235,
+233
+]
+},
+{
+"query": "blue cookie",
+"results": [
+235
+]
+},
+{
+"query": "courgette",
+"results": [
+256,
+257,
+246,
+250,
+254,
+240,
+245,
+242,
+243,
+248
+]
+},
+{
+"query": "brown courgette",
+"results": [
+254,
+240,
+243,
+262,
+251
+]
+},
+{
+"query": "zucchini",
+"results": [
+256,
+257,
+246,
+250,
+254,
+240,
+245,
+242,
+243,
+248
+]
+},
+{
+"query": "brown zucchini",
+"results": [
+254,
+240,
+243,
+262,
+251
+]
+},
+{
+"query": "lorry",
+"results": [
+275,
+279,
+267,
+266,
+263,
+280,
+272,
+289,
+269,
+270
+]
+},
+{
+"query": "green lorry",
+"results": [
+287,
+282,
+268,
+278
+]
+},
+{
+"query": "truck",
+"results": [
+275,
+279,
+267,
+266,
+263,
+280,
+272,
+289,
+269,
+270
+]
+},
+{
+"query": "green truck",
+"results": [
+287,
+282,
+268,
+278
+]
+},
+{
+"query": "handbag",
+"results": [
+294,
+301,
+304,
+299,
+302,
+298,
+305,
+296,
+293,
+291
+]
+},
+{
+"query": "grey handbag",
+"results": [
+301,
+296,
+291
+]
+},
+{
+"query": "purse",
+"results": [
+294,
+301,
+304,
+299,
+302,
+298,
+305,
+296,
+293,
+291
+]
+},
+{
+"query": "grey purse",
+"results": [
+301,
+296,
+291
+]
+},
+{
+"query": "bicycle",
+"results": [
+315,
+319,
+309,
+310,
+327,
+311,
+321,
+328,
+325,
+322
+]
+},
+{
+"query": "navy bicycle",
+"results": [
+313
+]
+},
+{
+"query": "bike",
+"results": [
+315,
+319,
+309,
+310,
+327,
+311,
+321,
+328,
+325,
+322
+]
+},
+{
+"query": "navy bike",
+"results": [
+313
+]
+},
+{
+"query": "cologne",
+"results": [
+337,
+330,
+341,
+331,
+346,
+347,
+344,
+342,
+338,
+343
+]
+},
+{
+"query": "pink cologne",
+"results": [
+342,
+329
+]
+},
+{
+"query": "aftershave",
+"results": [
+337,
+330,
+341,
+331,
+346,
+347,
+344,
+342,
+338,
+343
+]
+},
+{
+"query": "pink aftershave",
+"results": [
+342,
+329
+]
+},
+{
+"query": "duvet",
+"results": [
+364,
+356,
+379,
+372,
+377,
+367,
+374,
+355,
+366,
+368
+]
+},
+{
+"query": "red duvet",
+"results": [
+367,
+374,
+368,
+361,
+353,
+373
+]
+},
+{
+"query": "comforter",
+"results": [
+364,
+356,
+379,
+372,
+377,
+367,
+374,
+355,
+366,
+368
+]
+},
+{
+"query": "red comforter",
+"results": [
+367,
+374,
+368,
+361,
+353,
+373
+]
+},
+{
+"query": "trousers",
+"results": [
+391,
+383,
+385,
+388,
+384,
+394,
+397,
+393,
+396,
+398
+]
+},
+{
+"query": "white trousers",
+"results": []
+},
+{
+"query": "pants",
+"results": [
+391,
+383,
+385,
+388,
+384,
+394,
+397,
+393,
+396,
+398
+]
+},
+{
+"query": "white pants",
+"results": []
+},
+{
+"query": "hoover",
+"results": [
+399,
+418,
+415,
+416,
+408,
+405,
+403,
+400,
+414,
+409
+]
+},
+{
+"query": "beige hoover",
+"results": [
+399,
+402
+]
+},
+{
+"query": "vacuum",
+"results": [
+399,
+418,
+415,
+416,
+408,
+405,
+403,
+400,
+414,
+409
+]
+},
+{
+"query": "beige vacuum",
+"results": [
+399,
+402
+]
+},
+{
+"query": "notebook",
+"results": [
+428,
+423,
+426,
+422,
+425,
+429,
+424,
+430,
+427,
+420
+]
+},
+{
+"query": "black notebook",
+"results": [
+425
+]
+},
+{
+"query": "laptop",
+"results": [
+428,
+423,
+426,
+422,
+425,
+429,
+424,
+430,
+427,
+420
+]
+},
+{
+"query": "black laptop",
+"results": [
+425
+]
+},
+{
+"query": "shirt",
+"results": [
+444,
+461,
+440,
+450,
+457,
+459,
+441,
+442,
+454,
+433
+]
+},
+{
+"query": "blue shirt",
+"results": [
+460,
+452
+]
+},
+{
+"query": "polo",
+"results": [
+444,
+461,
+450,
+457,
+459,
+442,
+454,
+460,
+446,
+452
+]
+},
+{
+"query": "blue polo",
+"results": [
+460,
+452
+]
+},
+{
+"query": "jewellery",
+"results": [
+462,
+479,
+472,
+467,
+485,
+464,
+477,
+470,
+486,
+463
+]
+},
+{
+"query": "brown jewellery",
+"results": [
+476,
+473
+]
+},
+{
+"query": "necklace",
+"results": [
+479,
+472,
+485,
+477,
+486,
+476,
+481,
+482,
+475,
+488
+]
+},
+{
+"query": "brown necklace",
+"results": [
+476,
+473
+]
+},
+{
+"query": "dress",
+"results": [
+525,
+496,
+510,
+513,
+507,
+503,
+490,
+504,
+506,
+523
+]
+},
+{
+"query": "green dress",
+"results": [
+523
+]
+},
+{
+"query": "gown",
+"results": [
+525,
+523,
+522,
+518,
+517,
+521,
+520,
+524,
+516,
+519
+]
+},
+{
+"query": "green gown",
+"results": [
+523
+]
+},
+{
+"query": "light",
+"results": [
+532,
+543,
+553,
+535,
+533,
+531,
+552,
+538,
+530,
+549
+]
+},
+{
+"query": "grey light",
+"results": [
+535,
+539
+]
+},
+{
+"query": "lamp",
+"results": [
+543,
+553,
+552,
+538,
+549,
+550,
+547,
+540,
+551,
+555
+]
+},
+{
+"query": "grey lamp",
+"results": [
+539
+]
+},
+{
+"query": "bed",
+"results": [
+584,
+577,
+558,
+605,
+586,
+603,
+560,
+556,
+568,
+602
+]
+},
+{
+"query": "navy bed",
+"results": [
+577,
+563,
+597,
+587
+]
+},
+{
+"query": "bunkbed",
+"results": [
+584,
+605,
+586,
+603,
+602,
+592,
+606,
+601,
+595,
+597
+]
+},
+{
+"query": "navy bunkbed",
+"results": [
+597,
+587
+]
+},
+{
+"query": "bag",
+"results": [
+634,
+627,
+635,
+622,
+619,
+615,
+610,
+621,
+625,
+612
+]
+},
+{
+"query": "pink bag",
+"results": [
+613,
+630,
+626
+]
+},
+{
+"query": "satchel",
+"results": [
+634,
+627,
+635,
+625,
+636,
+624,
+632,
+630,
+628,
+633
+]
+},
+{
+"query": "pink satchel",
+"results": [
+630,
+626
+]
+},
+{
+"query": "shoes",
+"results": [
+649,
+652,
+644,
+664,
+640,
+656,
+663,
+671,
+651,
+639
+]
+},
+{
+"query": "red shoes",
+"results": []
+},
+{
+"query": "boots",
+"results": [
+664,
+663,
+671,
+665,
+666,
+668,
+662,
+670,
+672,
+673
+]
+},
+{
+"query": "red boots",
+"results": []
+},
+{
+"query": "hat",
+"results": [
+702,
+703,
+696,
+719,
+718,
+726,
+675,
+690,
+727,
+693
+]
+},
+{
+"query": "white hat",
+"results": [
+706,
+683,
+729,
+689
+]
+},
+{
+"query": "cap",
+"results": [
+702,
+703,
+719,
+718,
+726,
+727,
+708,
+713,
+725,
+705
+]
+},
+{
+"query": "white cap",
+"results": [
+706,
+729
+]
+},
+{
+"query": "top",
+"results": [
+750,
+757,
+739,
+763,
+734,
+760,
+733,
+767,
+762,
+751
+]
+},
+{
+"query": "beige top",
+"results": [
+763,
+768,
+759
+]
+},
+{
+"query": "blouse",
+"results": [
+763,
+760,
+767,
+762,
+771,
+772,
+768,
+769,
+765,
+773
+]
+},
+{
+"query": "beige blouse",
+"results": [
+763,
+768,
+759
+]
+},
+{
+"query": "toy",
+"results": [
+795,
+788,
+785,
+810,
+807,
+792,
+791,
+776,
+809,
+783
+]
+},
+{
+"query": "black toy",
+"results": [
+779,
+790,
+806,
+804
+]
+},
+{
+"query": "puzzle",
+"results": [
+810,
+807,
+809,
+806,
+808,
+811,
+804,
+805
+]
+},
+{
+"query": "black puzzle",
+"results": [
+806,
+804
+]
+},
+{
+"query": "suede",
+"results": [
+820,
+831,
+826,
+835,
+814,
+830,
+816,
+828,
+821,
+819
+]
+},
+{
+"query": "blue suede",
+"results": [
+816,
+825,
+856
+]
+},
+{
+"query": "leather",
+"results": [
+851,
+857,
+855,
+846,
+844,
+858,
+847,
+842,
+850,
+849
+]
+},
+{
+"query": "blue leather",
+"results": [
+856,
+816,
+825
+]
+},
+{
+"query": "adidas",
+"results": [
+868,
+863,
+864,
+871,
+865,
+860,
+861,
+862,
+870,
+869
+]
+},
+{
+"query": "brown adidas",
+"results": [
+870
+]
+},
+{
+"query": "nike",
+"results": [
+889,
+888,
+876,
+879,
+877,
+875,
+893,
+891,
+881,
+878
+]
+},
+{
+"query": "brown nike",
+"results": [
+870
+]
+},
+{
+"query": "playmobil",
+"results": [
+904,
+916,
+915,
+906,
+917,
+895,
+897,
+899,
+903,
+901
+]
+},
+{
+"query": "green playmobil",
+"results": [
+903,
+905,
+907,
+914,
+918,
+919,
+929
+]
+},
+{
+"query": "lego",
+"results": [
+926,
+928,
+923,
+922,
+931,
+936,
+924,
+927,
+930,
+929
+]
+},
+{
+"query": "green lego",
+"results": [
+929,
+903,
+905,
+907,
+914,
+918,
+919
+]
+},
+{
+"query": "xbox",
+"results": [
+946,
+940,
+952,
+941,
+943,
+939,
+947,
+938,
+944,
+950
+]
+},
+{
+"query": "grey xbox",
+"results": [
+949,
+945,
+961
+]
+},
+{
+"query": "playstation",
+"results": [
+981,
+957,
+971,
+970,
+960,
+956,
+953,
+972,
+966,
+961
+]
+},
+{
+"query": "grey playstation",
+"results": [
+961,
+949,
+945
+]
+},
+{
+"query": "queen",
+"results": [
+988,
+991,
+987,
+984,
+986,
+982,
+989,
+983,
+990,
+985
+]
+},
+{
+"query": "navy queen",
+"results": [
+982,
+1002,
+999,
+997
+]
+},
+{
+"query": "king",
+"results": [
+1002,
+995,
+999,
+1009,
+1005,
+1003,
+997,
+1007,
+1008,
+992
+]
+},
+{
+"query": "navy king",
+"results": [
+1002,
+999,
+997,
+982
+]
+},
+{
+"query": "dyson",
+"results": [
+1019,
+1023,
+1017,
+1029,
+1018,
+1020,
+1016,
+1015,
+1014,
+1030
+]
+},
+{
+"query": "pink dyson",
+"results": [
+1020,
+1034,
+1051
+]
+},
+{
+"query": "shark",
+"results": [
+1054,
+1052,
+1034,
+1053,
+1051,
+1040,
+1045,
+1041,
+1035,
+1058
+]
+},
+{
+"query": "pink shark",
+"results": [
+1034,
+1051,
+1020
+]
+},
+{
+"query": "wrangler",
+"results": [
+1065,
+1060,
+1062,
+1068,
+1063,
+1067,
+1069,
+1061,
+1066,
+1059
+]
+},
+{
+"query": "red wrangler",
+"results": [
+1068,
+1061,
+1064,
+1082
+]
+},
+{
+"query": "levis",
+"results": [
+1076,
+1075,
+1073,
+1079,
+1082,
+1080,
+1078,
+1074,
+1072,
+1081
+]
+},
+{
+"query": "red levis",
+"results": [
+1082,
+1068,
+1061,
+1064
+]
+},
+{
+"query": "sony",
+"results": [
+1086,
+1087,
+1097,
+1099,
+1088,
+1091,
+1093,
+1092,
+1085,
+1096
+]
+},
+{
+"query": "white sony",
+"results": [
+1122,
+1114,
+1100,
+1109
+]
+},
+{
+"query": "samsung",
+"results": [
+1107,
+1118,
+1104,
+1119,
+1102,
+1101,
+1113,
+1112,
+1122,
+1114
+]
+},
+{
+"query": "white samsung",
+"results": [
+1122,
+1114,
+1100,
+1109
+]
+},
+{
+"query": "kindle",
+"results": [
+1128,
+1127,
+1124,
+1134,
+1132,
+1133,
+1129,
+1131,
+1125,
+1135
+]
+},
+{
+"query": "beige kindle",
+"results": [
+1127,
+1129
+]
+},
+{
+"query": "kobo",
+"results": [
+1144,
+1153,
+1157,
+1147,
+1138,
+1139,
+1142,
+1151,
+1150,
+1145
+]
+},
+{
+"query": "beige kobo",
+"results": [
+1127,
+1129
+]
+},
+{
+"query": "iphone",
+"results": [
+1165,
+1166,
+1170,
+1162,
+1159,
+1160,
+1169,
+1168,
+1161,
+1167
+]
+},
+{
+"query": "black iphone",
+"results": [
+1166,
+1168,
+1158,
+1176,
+1189
+]
+},
+{
+"query": "pixel",
+"results": [
+1173,
+1174,
+1194,
+1179,
+1182,
+1192,
+1195,
+1172,
+1190,
+1176
+]
+},
+{
+"query": "black pixel",
+"results": [
+1176,
+1189,
+1166,
+1168,
+1158
+]
+},
+{
+"query": "",
+"results": []
+},
+{
+"query": "zzznothing",
+"results": []
+},
+{
+"query": "trainers fragrance",
+"results": []
+}
+]
+}

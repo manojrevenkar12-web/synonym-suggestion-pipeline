@@ -1,0 +1,132 @@
+# The simulated stores. The pipeline never reads this file: it sees the catalog (titles), search
+# logs (queries, shown results, clicks, purchases) and its own past decisions, nothing else.
+
+# Word pairs a store can draw from. Which relation a pair really has is the truth the designs are
+# scored against; the pipeline only ever sees how shoppers behave around the words.
+relations:
+  two_way:   # the same thing; a store's catalog uses one word, many shoppers type the other
+    - [sofa, couch]
+    - [tshirt, tee]
+    - [trainers, sneakers]
+    - [jumper, sweater]
+    - [trousers, pants]
+    - [mobile, cellphone]
+    - [notebook, laptop]
+    - [television, tv]
+    - [refrigerator, fridge]
+    - [rucksack, backpack]
+    - [torch, flashlight]
+    - [tap, faucet]
+    - [pushchair, stroller]
+    - [nappy, diaper]
+    - [biscuit, cookie]
+    - [sweets, candy]
+    - [aubergine, eggplant]
+    - [courgette, zucchini]
+    - [coriander, cilantro]
+    - [sweatshirt, hoodie]
+    - [earphones, earbuds]
+    - [hoover, vacuum]
+    - [duvet, comforter]
+    - [handbag, purse]
+    - [spectacles, glasses]
+    - [shades, sunglasses]
+    - [bicycle, bike]
+    - [rug, carpet]
+    - [wardrobe, closet]
+    - [toque, beanie]
+    - [waistcoat, vest]
+    - [fragrance, perfume]
+    - [cologne, aftershave]
+    - [cooker, stove]
+    - [hob, cooktop]
+    - [pitcher, jug]
+    - [cupboard, cabinet]
+    - [swimsuit, swimwear]
+    - [lorry, truck]
+    - [billfold, wallet]
+  one_way:   # [broad, specific]: a search for the broad word should also show the specific one
+    - [shoes, boots]
+    - [jacket, parka]
+    - [bag, satchel]
+    - [phone, smartphone]
+    - [table, desk]
+    - [chair, stool]
+    - [light, lamp]
+    - [top, blouse]
+    - [coat, trenchcoat]
+    - [watch, smartwatch]
+    - [speaker, soundbar]
+    - [toy, puzzle]
+    - [bed, bunkbed]
+    - [knife, cleaver]
+    - [pan, wok]
+    - [jewellery, necklace]
+    - [dress, gown]
+    - [hat, cap]
+    - [shirt, polo]
+    - [sofa, loveseat]
+  substitute:  # alternatives shoppers compare; treating them as synonyms hides what was asked for
+    - [nike, adidas]
+    - [iphone, pixel]
+    - [coke, pepsi]
+    - [playstation, xbox]
+    - [canon, nikon]
+    - [samsung, sony]
+    - [kindle, kobo]
+    - [puma, reebok]
+    - [levis, wrangler]
+    - [dyson, shark]
+    - [nespresso, keurig]
+    - [lego, playmobil]
+    - [tea, coffee]
+    - [butter, margarine]
+    - [gold, silver]
+    - [cotton, linen]
+    - [leather, suede]
+    - [rolex, omega]
+    - [espresso, latte]
+    - [king, queen]
+
+per_store:
+  two_way: 22
+  one_way: 10
+  substitute: 10
+
+catalog:
+  products_per_term: [8, 30]
+  colours: [black, white, red, blue, green, grey, beige, navy, pink, brown]
+  extras: [classic, premium, slim, compact, vintage, modern, soft, deluxe, eco, mini, essential, everyday]
+  broad_word_in_specific_title: 0.3   # "parka" products sometimes also say "jacket"
+  other_word_in_title: [0.0, 0.35]    # per two-way pair: share of products whose title also uses the shoppers' word
+  price: [12, 400]
+
+# Stores differ: each draws these from the range, so a model trained on some stores meets new habits.
+store_variation:
+  catalog_word_share: [0.35, 0.75]
+  rewrite_when_unhappy: [0.35, 0.7]
+  comparison_rewrite: [0.08, 0.3]
+
+shoppers:
+  catalog_word_share: 0.5        # for a two-way pair, the share of shoppers who type the catalog's word
+  specific_intent_share: 0.4     # for a one-way pair, the share who want the specific item
+  modifier_rate: 0.3             # queries with a colour in front
+  rewrite_when_unhappy: 0.55     # no click on anything relevant: try another word (else leave)
+  comparison_rewrite: 0.18       # after a substitute search, look at the alternative too
+  random_rewrite: 0.03           # change of mind to an unrelated word
+  rewrite_seconds: [3, 40]
+  examine_decay: 0.75            # P(examine rank r) = decay ** (r - 1)
+  click_relevant: 0.65
+  click_irrelevant: 0.04
+  purchase_after_relevant_click: 0.22
+
+engine:
+  page_size: 10
+
+traffic:
+  learn_sessions: 24000          # logs the pipeline learns from (one month)
+  eval_sessions: 24000           # fresh traffic the shipped synonyms are measured on
+
+splits:
+  dev: {seed: 31, stores: 12}
+  heldout: {seed: 977, stores: 12}

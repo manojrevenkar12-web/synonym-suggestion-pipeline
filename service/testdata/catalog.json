@@ -1,0 +1,12105 @@
+{
+"page_size": 10,
+"products": [
+{
+"id": 0,
+"title": "mini pink trainers",
+"tokens": [
+"mini",
+"pink",
+"trainers"
+],
+"popularity": 1.226061
+},
+{
+"id": 1,
+"title": "vintage brown trainers",
+"tokens": [
+"brown",
+"trainers",
+"vintage"
+],
+"popularity": 0.319945
+},
+{
+"id": 2,
+"title": "essential navy trainers",
+"tokens": [
+"essential",
+"navy",
+"trainers"
+],
+"popularity": 0.632005
+},
+{
+"id": 3,
+"title": "vintage black trainers",
+"tokens": [
+"black",
+"trainers",
+"vintage"
+],
+"popularity": 1.302783
+},
+{
+"id": 4,
+"title": "everyday grey trainers",
+"tokens": [
+"everyday",
+"grey",
+"trainers"
+],
+"popularity": 0.261583
+},
+{
+"id": 5,
+"title": "slim red trainers",
+"tokens": [
+"red",
+"slim",
+"trainers"
+],
+"popularity": 1.446453
+},
+{
+"id": 6,
+"title": "classic white sneakers trainers",
+"tokens": [
+"classic",
+"sneakers",
+"trainers",
+"white"
+],
+"popularity": 0.748047
+},
+{
+"id": 7,
+"title": "vintage beige trainers",
+"tokens": [
+"beige",
+"trainers",
+"vintage"
+],
+"popularity": 1.480309
+},
+{
+"id": 8,
+"title": "eco navy trainers",
+"tokens": [
+"eco",
+"navy",
+"trainers"
+],
+"popularity": 2.006437
+},
+{
+"id": 9,
+"title": "eco white trainers",
+"tokens": [
+"eco",
+"trainers",
+"white"
+],
+"popularity": 1.250343
+},
+{
+"id": 10,
+"title": "premium white trainers",
+"tokens": [
+"premium",
+"trainers",
+"white"
+],
+"popularity": 2.878665
+},
+{
+"id": 11,
+"title": "essential blue trainers",
+"tokens": [
+"blue",
+"essential",
+"trainers"
+],
+"popularity": 0.392234
+},
+{
+"id": 12,
+"title": "mini grey trainers",
+"tokens": [
+"grey",
+"mini",
+"trainers"
+],
+"popularity": 0.721818
+},
+{
+"id": 13,
+"title": "everyday white trainers",
+"tokens": [
+"everyday",
+"trainers",
+"white"
+],
+"popularity": 0.487223
+},
+{
+"id": 14,
+"title": "soft red trainers",
+"tokens": [
+"red",
+"soft",
+"trainers"
+],
+"popularity": 1.388133
+},
+{
+"id": 15,
+"title": "compact white trainers",
+"tokens": [
+"compact",
+"trainers",
+"white"
+],
+"popularity": 2.404744
+},
+{
+"id": 16,
+"title": "mini beige trainers",
+"tokens": [
+"beige",
+"mini",
+"trainers"
+],
+"popularity": 0.411438
+},
+{
+"id": 17,
+"title": "slim black trainers",
+"tokens": [
+"black",
+"slim",
+"trainers"
+],
+"popularity": 0.445626
+},
+{
+"id": 18,
+"title": "premium red trainers",
+"tokens": [
+"premium",
+"red",
+"trainers"
+],
+"popularity": 0.780971
+},
+{
+"id": 19,
+"title": "slim blue trainers",
+"tokens": [
+"blue",
+"slim",
+"trainers"
+],
+"popularity": 1.059712
+},
+{
+"id": 20,
+"title": "everyday green trainers",
+"tokens": [
+"everyday",
+"green",
+"trainers"
+],
+"popularity": 1.12513
+},
+{
+"id": 21,
+"title": "premium navy sneakers trainers",
+"tokens": [
+"navy",
+"premium",
+"sneakers",
+"trainers"
+],
+"popularity": 0.087919
+},
+{
+"id": 22,
+"title": "premium grey sneakers trainers",
+"tokens": [
+"grey",
+"premium",
+"sneakers",
+"trainers"
+],
+"popularity": 0.259825
+},
+{
+"id": 23,
+"title": "eco green sneakers trainers",
+"tokens": [
+"eco",
+"green",
+"sneakers",
+"trainers"
+],
+"popularity": 1.921332
+},
+{
+"id": 24,
+"title": "vintage blue trainers",
+"tokens": [
+"blue",
+"trainers",
+"vintage"
+],
+"popularity": 0.596921
+},
+{
+"id": 25,
+"title": "compact brown trainers",
+"tokens": [
+"brown",
+"compact",
+"trainers"
+],
+"popularity": 6.725183
+},
+{
+"id": 26,
+"title": "compact beige perfume fragrance",
+"tokens": [
+"beige",
+"compact",
+"fragrance",
+"perfume"
+],
+"popularity": 6.708993
+},
+{
+"id": 27,
+"title": "eco pink fragrance",
+"tokens": [
+"eco",
+"fragrance",
+"pink"
+],
+"popularity": 2.848265
+},
+{
+"id": 28,
+"title": "essential green fragrance",
+"tokens": [
+"essential",
+"fragrance",
+"green"
+],
+"popularity": 0.596837
+},
+{
+"id": 29,
+"title": "mini green fragrance",
+"tokens": [
+"fragrance",
+"green",
+"mini"
+],
+"popularity": 0.46101
+},
+{
+"id": 30,
+"title": "deluxe navy fragrance",
+"tokens": [
+"deluxe",
+"fragrance",
+"navy"
+],
+"popularity": 2.397185
+},
+{
+"id": 31,
+"title": "soft pink fragrance",
+"tokens": [
+"fragrance",
+"pink",
+"soft"
+],
+"popularity": 3.503967
+},
+{
+"id": 32,
+"title": "eco navy fragrance",
+"tokens": [
+"eco",
+"fragrance",
+"navy"
+],
+"popularity": 1.951483
+},
+{
+"id": 33,
+"title": "deluxe navy fragrance",
+"tokens": [
+"deluxe",
+"fragrance",
+"navy"
+],
+"popularity": 0.634555
+},
+{
+"id": 34,
+"title": "essential red fragrance",
+"tokens": [
+"essential",
+"fragrance",
+"red"
+],
+"popularity": 2.067883
+},
+{
+"id": 35,
+"title": "everyday beige fragrance",
+"tokens": [
+"beige",
+"everyday",
+"fragrance"
+],
+"popularity": 0.553613
+},
+{
+"id": 36,
+"title": "slim white fragrance",
+"tokens": [
+"fragrance",
+"slim",
+"white"
+],
+"popularity": 1.204243
+},
+{
+"id": 37,
+"title": "soft white fragrance",
+"tokens": [
+"fragrance",
+"soft",
+"white"
+],
+"popularity": 0.185882
+},
+{
+"id": 38,
+"title": "modern white fragrance",
+"tokens": [
+"fragrance",
+"modern",
+"white"
+],
+"popularity": 2.103411
+},
+{
+"id": 39,
+"title": "essential black fragrance",
+"tokens": [
+"black",
+"essential",
+"fragrance"
+],
+"popularity": 0.253962
+},
+{
+"id": 40,
+"title": "eco blue fragrance",
+"tokens": [
+"blue",
+"eco",
+"fragrance"
+],
+"popularity": 0.862174
+},
+{
+"id": 41,
+"title": "eco navy fragrance",
+"tokens": [
+"eco",
+"fragrance",
+"navy"
+],
+"popularity": 0.930201
+},
+{
+"id": 42,
+"title": "compact black perfume fragrance",
+"tokens": [
+"black",
+"compact",
+"fragrance",
+"perfume"
+],
+"popularity": 0.734096
+},
+{
+"id": 43,
+"title": "vintage blue perfume fragrance",
+"tokens": [
+"blue",
+"fragrance",
+"perfume",
+"vintage"
+],
+"popularity": 0.638035
+},
+{
+"id": 44,
+"title": "deluxe blue fragrance",
+"tokens": [
+"blue",
+"deluxe",
+"fragrance"
+],
+"popularity": 5.717641
+},
+{
+"id": 45,
+"title": "premium navy fragrance",
+"tokens": [
+"fragrance",
+"navy",
+"premium"
+],
+"popularity": 1.167976
+},
+{
+"id": 46,
+"title": "essential beige fragrance",
+"tokens": [
+"beige",
+"essential",
+"fragrance"
+],
+"popularity": 1.429525
+},
+{
+"id": 47,
+"title": "classic black fragrance",
+"tokens": [
+"black",
+"classic",
+"fragrance"
+],
+"popularity": 0.394486
+},
+{
+"id": 48,
+"title": "slim beige fragrance",
+"tokens": [
+"beige",
+"fragrance",
+"slim"
+],
+"popularity": 0.523769
+},
+{
+"id": 49,
+"title": "classic pink rucksack",
+"tokens": [
+"classic",
+"pink",
+"rucksack"
+],
+"popularity": 2.664325
+},
+{
+"id": 50,
+"title": "eco red rucksack",
+"tokens": [
+"eco",
+"red",
+"rucksack"
+],
+"popularity": 0.853898
+},
+{
+"id": 51,
+"title": "eco red rucksack",
+"tokens": [
+"eco",
+"red",
+"rucksack"
+],
+"popularity": 2.239989
+},
+{
+"id": 52,
+"title": "premium black backpack rucksack",
+"tokens": [
+"backpack",
+"black",
+"premium",
+"rucksack"
+],
+"popularity": 3.323851
+},
+{
+"id": 53,
+"title": "eco navy rucksack",
+"tokens": [
+"eco",
+"navy",
+"rucksack"
+],
+"popularity": 4.027568
+},
+{
+"id": 54,
+"title": "compact brown backpack rucksack",
+"tokens": [
+"backpack",
+"brown",
+"compact",
+"rucksack"
+],
+"popularity": 0.801913
+},
+{
+"id": 55,
+"title": "everyday beige backpack rucksack",
+"tokens": [
+"backpack",
+"beige",
+"everyday",
+"rucksack"
+],
+"popularity": 0.655158
+},
+{
+"id": 56,
+"title": "premium red rucksack",
+"tokens": [
+"premium",
+"red",
+"rucksack"
+],
+"popularity": 0.609814
+},
+{
+"id": 57,
+"title": "classic blue backpack rucksack",
+"tokens": [
+"backpack",
+"blue",
+"classic",
+"rucksack"
+],
+"popularity": 0.61664
+},
+{
+"id": 58,
+"title": "soft blue rucksack",
+"tokens": [
+"blue",
+"rucksack",
+"soft"
+],
+"popularity": 1.918068
+},
+{
+"id": 59,
+"title": "classic brown backpack rucksack",
+"tokens": [
+"backpack",
+"brown",
+"classic",
+"rucksack"
+],
+"popularity": 0.585157
+},
+{
+"id": 60,
+"title": "vintage white backpack rucksack",
+"tokens": [
+"backpack",
+"rucksack",
+"vintage",
+"white"
+],
+"popularity": 1.528272
+},
+{
+"id": 61,
+"title": "classic green backpack rucksack",
+"tokens": [
+"backpack",
+"classic",
+"green",
+"rucksack"
+],
+"popularity": 1.125747
+},
+{
+"id": 62,
+"title": "eco black rucksack",
+"tokens": [
+"black",
+"eco",
+"rucksack"
+],
+"popularity": 0.413483
+},
+{
+"id": 63,
+"title": "everyday grey rucksack",
+"tokens": [
+"everyday",
+"grey",
+"rucksack"
+],
+"popularity": 1.390336
+},
+{
+"id": 64,
+"title": "deluxe grey rucksack",
+"tokens": [
+"deluxe",
+"grey",
+"rucksack"
+],
+"popularity": 0.724037
+},
+{
+"id": 65,
+"title": "eco pink backpack rucksack",
+"tokens": [
+"backpack",
+"eco",
+"pink",
+"rucksack"
+],
+"popularity": 5.615506
+},
+{
+"id": 66,
+"title": "premium green rucksack",
+"tokens": [
+"green",
+"premium",
+"rucksack"
+],
+"popularity": 1.638296
+},
+{
+"id": 67,
+"title": "modern blue backpack rucksack",
+"tokens": [
+"backpack",
+"blue",
+"modern",
+"rucksack"
+],
+"popularity": 1.758557
+},
+{
+"id": 68,
+"title": "premium blue glasses spectacles",
+"tokens": [
+"blue",
+"glasses",
+"premium",
+"spectacles"
+],
+"popularity": 4.534403
+},
+{
+"id": 69,
+"title": "premium red spectacles",
+"tokens": [
+"premium",
+"red",
+"spectacles"
+],
+"popularity": 1.176067
+},
+{
+"id": 70,
+"title": "premium black spectacles",
+"tokens": [
+"black",
+"premium",
+"spectacles"
+],
+"popularity": 1.866747
+},
+{
+"id": 71,
+"title": "vintage brown spectacles",
+"tokens": [
+"brown",
+"spectacles",
+"vintage"
+],
+"popularity": 1.877266
+},
+{
+"id": 72,
+"title": "modern grey glasses spectacles",
+"tokens": [
+"glasses",
+"grey",
+"modern",
+"spectacles"
+],
+"popularity": 6.502358
+},
+{
+"id": 73,
+"title": "soft red spectacles",
+"tokens": [
+"red",
+"soft",
+"spectacles"
+],
+"popularity": 0.26241
+},
+{
+"id": 74,
+"title": "classic red spectacles",
+"tokens": [
+"classic",
+"red",
+"spectacles"
+],
+"popularity": 0.493538
+},
+{
+"id": 75,
+"title": "modern black glasses spectacles",
+"tokens": [
+"black",
+"glasses",
+"modern",
+"spectacles"
+],
+"popularity": 0.308469
+},
+{
+"id": 76,
+"title": "modern blue spectacles",
+"tokens": [
+"blue",
+"modern",
+"spectacles"
+],
+"popularity": 1.419321
+},
+{
+"id": 77,
+"title": "slim brown spectacles",
+"tokens": [
+"brown",
+"slim",
+"spectacles"
+],
+"popularity": 0.209407
+},
+{
+"id": 78,
+"title": "compact grey spectacles",
+"tokens": [
+"compact",
+"grey",
+"spectacles"
+],
+"popularity": 5.422169
+},
+{
+"id": 79,
+"title": "vintage grey spectacles",
+"tokens": [
+"grey",
+"spectacles",
+"vintage"
+],
+"popularity": 0.8748
+},
+{
+"id": 80,
+"title": "everyday green spectacles",
+"tokens": [
+"everyday",
+"green",
+"spectacles"
+],
+"popularity": 1.298945
+},
+{
+"id": 81,
+"title": "modern pink spectacles",
+"tokens": [
+"modern",
+"pink",
+"spectacles"
+],
+"popularity": 2.662243
+},
+{
+"id": 82,
+"title": "eco green spectacles",
+"tokens": [
+"eco",
+"green",
+"spectacles"
+],
+"popularity": 0.38233
+},
+{
+"id": 83,
+"title": "slim navy spectacles",
+"tokens": [
+"navy",
+"slim",
+"spectacles"
+],
+"popularity": 0.641338
+},
+{
+"id": 84,
+"title": "everyday brown spectacles",
+"tokens": [
+"brown",
+"everyday",
+"spectacles"
+],
+"popularity": 0.576767
+},
+{
+"id": 85,
+"title": "eco black spectacles",
+"tokens": [
+"black",
+"eco",
+"spectacles"
+],
+"popularity": 1.185623
+},
+{
+"id": 86,
+"title": "vintage brown spectacles",
+"tokens": [
+"brown",
+"spectacles",
+"vintage"
+],
+"popularity": 1.013139
+},
+{
+"id": 87,
+"title": "deluxe beige spectacles",
+"tokens": [
+"beige",
+"deluxe",
+"spectacles"
+],
+"popularity": 0.343768
+},
+{
+"id": 88,
+"title": "essential pink spectacles",
+"tokens": [
+"essential",
+"pink",
+"spectacles"
+],
+"popularity": 0.471661
+},
+{
+"id": 89,
+"title": "vintage green spectacles",
+"tokens": [
+"green",
+"spectacles",
+"vintage"
+],
+"popularity": 0.592084
+},
+{
+"id": 90,
+"title": "everyday brown glasses spectacles",
+"tokens": [
+"brown",
+"everyday",
+"glasses",
+"spectacles"
+],
+"popularity": 0.417084
+},
+{
+"id": 91,
+"title": "compact brown spectacles",
+"tokens": [
+"brown",
+"compact",
+"spectacles"
+],
+"popularity": 1.066681
+},
+{
+"id": 92,
+"title": "eco blue spectacles",
+"tokens": [
+"blue",
+"eco",
+"spectacles"
+],
+"popularity": 0.972943
+},
+{
+"id": 93,
+"title": "premium brown spectacles",
+"tokens": [
+"brown",
+"premium",
+"spectacles"
+],
+"popularity": 2.506165
+},
+{
+"id": 94,
+"title": "essential grey spectacles",
+"tokens": [
+"essential",
+"grey",
+"spectacles"
+],
+"popularity": 2.223093
+},
+{
+"id": 95,
+"title": "premium beige spectacles",
+"tokens": [
+"beige",
+"premium",
+"spectacles"
+],
+"popularity": 1.233989
+},
+{
+"id": 96,
+"title": "vintage white spectacles",
+"tokens": [
+"spectacles",
+"vintage",
+"white"
+],
+"popularity": 6.129512
+},
+{
+"id": 97,
+"title": "essential green stove cooker",
+"tokens": [
+"cooker",
+"essential",
+"green",
+"stove"
+],
+"popularity": 11.366093
+},
+{
+"id": 98,
+"title": "premium black cooker",
+"tokens": [
+"black",
+"cooker",
+"premium"
+],
+"popularity": 0.588878
+},
+{
+"id": 99,
+"title": "premium red cooker",
+"tokens": [
+"cooker",
+"premium",
+"red"
+],
+"popularity": 0.891147
+},
+{
+"id": 100,
+"title": "classic blue cooker",
+"tokens": [
+"blue",
+"classic",
+"cooker"
+],
+"popularity": 0.708277
+},
+{
+"id": 101,
+"title": "vintage beige cooker",
+"tokens": [
+"beige",
+"cooker",
+"vintage"
+],
+"popularity": 0.681913
+},
+{
+"id": 102,
+"title": "essential grey cooker",
+"tokens": [
+"cooker",
+"essential",
+"grey"
+],
+"popularity": 1.295517
+},
+{
+"id": 103,
+"title": "everyday brown cooker",
+"tokens": [
+"brown",
+"cooker",
+"everyday"
+],
+"popularity": 3.31453
+},
+{
+"id": 104,
+"title": "compact navy cooker",
+"tokens": [
+"compact",
+"cooker",
+"navy"
+],
+"popularity": 1.743278
+},
+{
+"id": 105,
+"title": "soft navy cooker",
+"tokens": [
+"cooker",
+"navy",
+"soft"
+],
+"popularity": 0.057658
+},
+{
+"id": 106,
+"title": "everyday red cooker",
+"tokens": [
+"cooker",
+"everyday",
+"red"
+],
+"popularity": 1.298133
+},
+{
+"id": 107,
+"title": "mini red stove cooker",
+"tokens": [
+"cooker",
+"mini",
+"red",
+"stove"
+],
+"popularity": 0.307753
+},
+{
+"id": 108,
+"title": "modern red cooker",
+"tokens": [
+"cooker",
+"modern",
+"red"
+],
+"popularity": 1.955286
+},
+{
+"id": 109,
+"title": "classic navy cooker",
+"tokens": [
+"classic",
+"cooker",
+"navy"
+],
+"popularity": 0.929951
+},
+{
+"id": 110,
+"title": "compact grey stove cooker",
+"tokens": [
+"compact",
+"cooker",
+"grey",
+"stove"
+],
+"popularity": 5.840372
+},
+{
+"id": 111,
+"title": "vintage green cooker",
+"tokens": [
+"cooker",
+"green",
+"vintage"
+],
+"popularity": 4.010083
+},
+{
+"id": 112,
+"title": "soft red stove cooker",
+"tokens": [
+"cooker",
+"red",
+"soft",
+"stove"
+],
+"popularity": 3.5479
+},
+{
+"id": 113,
+"title": "slim red pitcher",
+"tokens": [
+"pitcher",
+"red",
+"slim"
+],
+"popularity": 2.010456
+},
+{
+"id": 114,
+"title": "slim grey pitcher",
+"tokens": [
+"grey",
+"pitcher",
+"slim"
+],
+"popularity": 0.180913
+},
+{
+"id": 115,
+"title": "essential brown pitcher",
+"tokens": [
+"brown",
+"essential",
+"pitcher"
+],
+"popularity": 8.094592
+},
+{
+"id": 116,
+"title": "modern grey pitcher",
+"tokens": [
+"grey",
+"modern",
+"pitcher"
+],
+"popularity": 0.758904
+},
+{
+"id": 117,
+"title": "compact grey pitcher",
+"tokens": [
+"compact",
+"grey",
+"pitcher"
+],
+"popularity": 0.414124
+},
+{
+"id": 118,
+"title": "soft grey pitcher",
+"tokens": [
+"grey",
+"pitcher",
+"soft"
+],
+"popularity": 0.082779
+},
+{
+"id": 119,
+"title": "vintage black pitcher",
+"tokens": [
+"black",
+"pitcher",
+"vintage"
+],
+"popularity": 1.482704
+},
+{
+"id": 120,
+"title": "vintage brown pitcher",
+"tokens": [
+"brown",
+"pitcher",
+"vintage"
+],
+"popularity": 1.328284
+},
+{
+"id": 121,
+"title": "everyday red pitcher",
+"tokens": [
+"everyday",
+"pitcher",
+"red"
+],
+"popularity": 1.26004
+},
+{
+"id": 122,
+"title": "slim blue pitcher",
+"tokens": [
+"blue",
+"pitcher",
+"slim"
+],
+"popularity": 2.948197
+},
+{
+"id": 123,
+"title": "soft blue aubergine",
+"tokens": [
+"aubergine",
+"blue",
+"soft"
+],
+"popularity": 0.810796
+},
+{
+"id": 124,
+"title": "essential red eggplant aubergine",
+"tokens": [
+"aubergine",
+"eggplant",
+"essential",
+"red"
+],
+"popularity": 16.774373
+},
+{
+"id": 125,
+"title": "classic pink aubergine",
+"tokens": [
+"aubergine",
+"classic",
+"pink"
+],
+"popularity": 0.458179
+},
+{
+"id": 126,
+"title": "eco pink aubergine",
+"tokens": [
+"aubergine",
+"eco",
+"pink"
+],
+"popularity": 1.495404
+},
+{
+"id": 127,
+"title": "everyday green aubergine",
+"tokens": [
+"aubergine",
+"everyday",
+"green"
+],
+"popularity": 0.75203
+},
+{
+"id": 128,
+"title": "everyday navy eggplant aubergine",
+"tokens": [
+"aubergine",
+"eggplant",
+"everyday",
+"navy"
+],
+"popularity": 0.490076
+},
+{
+"id": 129,
+"title": "classic white aubergine",
+"tokens": [
+"aubergine",
+"classic",
+"white"
+],
+"popularity": 0.34019
+},
+{
+"id": 130,
+"title": "deluxe green aubergine",
+"tokens": [
+"aubergine",
+"deluxe",
+"green"
+],
+"popularity": 2.050959
+},
+{
+"id": 131,
+"title": "mini blue aubergine",
+"tokens": [
+"aubergine",
+"blue",
+"mini"
+],
+"popularity": 2.347436
+},
+{
+"id": 132,
+"title": "vintage blue aubergine",
+"tokens": [
+"aubergine",
+"blue",
+"vintage"
+],
+"popularity": 0.545692
+},
+{
+"id": 133,
+"title": "compact navy aubergine",
+"tokens": [
+"aubergine",
+"compact",
+"navy"
+],
+"popularity": 0.454588
+},
+{
+"id": 134,
+"title": "everyday green sofa",
+"tokens": [
+"everyday",
+"green",
+"sofa"
+],
+"popularity": 1.635783
+},
+{
+"id": 135,
+"title": "modern grey sofa",
+"tokens": [
+"grey",
+"modern",
+"sofa"
+],
+"popularity": 4.259682
+},
+{
+"id": 136,
+"title": "vintage red sofa",
+"tokens": [
+"red",
+"sofa",
+"vintage"
+],
+"popularity": 0.575732
+},
+{
+"id": 137,
+"title": "soft pink sofa",
+"tokens": [
+"pink",
+"sofa",
+"soft"
+],
+"popularity": 2.167948
+},
+{
+"id": 138,
+"title": "mini grey sofa",
+"tokens": [
+"grey",
+"mini",
+"sofa"
+],
+"popularity": 1.413786
+},
+{
+"id": 139,
+"title": "everyday red sofa",
+"tokens": [
+"everyday",
+"red",
+"sofa"
+],
+"popularity": 0.431447
+},
+{
+"id": 140,
+"title": "slim brown sofa",
+"tokens": [
+"brown",
+"slim",
+"sofa"
+],
+"popularity": 0.715341
+},
+{
+"id": 141,
+"title": "soft beige sofa",
+"tokens": [
+"beige",
+"sofa",
+"soft"
+],
+"popularity": 0.229999
+},
+{
+"id": 142,
+"title": "compact blue sofa",
+"tokens": [
+"blue",
+"compact",
+"sofa"
+],
+"popularity": 0.225465
+},
+{
+"id": 143,
+"title": "classic grey sofa",
+"tokens": [
+"classic",
+"grey",
+"sofa"
+],
+"popularity": 0.172472
+},
+{
+"id": 144,
+"title": "vintage black refrigerator",
+"tokens": [
+"black",
+"refrigerator",
+"vintage"
+],
+"popularity": 0.773737
+},
+{
+"id": 145,
+"title": "everyday pink refrigerator",
+"tokens": [
+"everyday",
+"pink",
+"refrigerator"
+],
+"popularity": 2.277321
+},
+{
+"id": 146,
+"title": "modern pink refrigerator",
+"tokens": [
+"modern",
+"pink",
+"refrigerator"
+],
+"popularity": 3.163885
+},
+{
+"id": 147,
+"title": "everyday navy refrigerator",
+"tokens": [
+"everyday",
+"navy",
+"refrigerator"
+],
+"popularity": 0.430274
+},
+{
+"id": 148,
+"title": "modern beige refrigerator",
+"tokens": [
+"beige",
+"modern",
+"refrigerator"
+],
+"popularity": 2.722688
+},
+{
+"id": 149,
+"title": "everyday grey refrigerator",
+"tokens": [
+"everyday",
+"grey",
+"refrigerator"
+],
+"popularity": 0.22842
+},
+{
+"id": 150,
+"title": "premium navy refrigerator",
+"tokens": [
+"navy",
+"premium",
+"refrigerator"
+],
+"popularity": 1.905724
+},
+{
+"id": 151,
+"title": "soft blue refrigerator",
+"tokens": [
+"blue",
+"refrigerator",
+"soft"
+],
+"popularity": 23.938413
+},
+{
+"id": 152,
+"title": "premium brown refrigerator",
+"tokens": [
+"brown",
+"premium",
+"refrigerator"
+],
+"popularity": 1.722738
+},
+{
+"id": 153,
+"title": "premium red fridge refrigerator",
+"tokens": [
+"fridge",
+"premium",
+"red",
+"refrigerator"
+],
+"popularity": 1.716828
+},
+{
+"id": 154,
+"title": "soft white refrigerator",
+"tokens": [
+"refrigerator",
+"soft",
+"white"
+],
+"popularity": 0.145088
+},
+{
+"id": 155,
+"title": "deluxe grey wardrobe",
+"tokens": [
+"deluxe",
+"grey",
+"wardrobe"
+],
+"popularity": 1.978974
+},
+{
+"id": 156,
+"title": "slim green wardrobe",
+"tokens": [
+"green",
+"slim",
+"wardrobe"
+],
+"popularity": 1.13323
+},
+{
+"id": 157,
+"title": "eco blue wardrobe",
+"tokens": [
+"blue",
+"eco",
+"wardrobe"
+],
+"popularity": 0.6076
+},
+{
+"id": 158,
+"title": "premium navy closet wardrobe",
+"tokens": [
+"closet",
+"navy",
+"premium",
+"wardrobe"
+],
+"popularity": 0.95472
+},
+{
+"id": 159,
+"title": "premium brown wardrobe",
+"tokens": [
+"brown",
+"premium",
+"wardrobe"
+],
+"popularity": 0.387044
+},
+{
+"id": 160,
+"title": "vintage brown wardrobe",
+"tokens": [
+"brown",
+"vintage",
+"wardrobe"
+],
+"popularity": 0.611856
+},
+{
+"id": 161,
+"title": "mini pink wardrobe",
+"tokens": [
+"mini",
+"pink",
+"wardrobe"
+],
+"popularity": 2.192827
+},
+{
+"id": 162,
+"title": "essential red closet wardrobe",
+"tokens": [
+"closet",
+"essential",
+"red",
+"wardrobe"
+],
+"popularity": 2.379415
+},
+{
+"id": 163,
+"title": "premium navy closet wardrobe",
+"tokens": [
+"closet",
+"navy",
+"premium",
+"wardrobe"
+],
+"popularity": 1.430203
+},
+{
+"id": 164,
+"title": "soft brown wardrobe",
+"tokens": [
+"brown",
+"soft",
+"wardrobe"
+],
+"popularity": 0.169922
+},
+{
+"id": 165,
+"title": "mini green wardrobe",
+"tokens": [
+"green",
+"mini",
+"wardrobe"
+],
+"popularity": 1.087416
+},
+{
+"id": 166,
+"title": "compact navy closet wardrobe",
+"tokens": [
+"closet",
+"compact",
+"navy",
+"wardrobe"
+],
+"popularity": 4.597066
+},
+{
+"id": 167,
+"title": "soft black closet wardrobe",
+"tokens": [
+"black",
+"closet",
+"soft",
+"wardrobe"
+],
+"popularity": 0.513364
+},
+{
+"id": 168,
+"title": "mini black wardrobe",
+"tokens": [
+"black",
+"mini",
+"wardrobe"
+],
+"popularity": 8.50387
+},
+{
+"id": 169,
+"title": "compact blue wardrobe",
+"tokens": [
+"blue",
+"compact",
+"wardrobe"
+],
+"popularity": 1.175899
+},
+{
+"id": 170,
+"title": "compact beige wardrobe",
+"tokens": [
+"beige",
+"compact",
+"wardrobe"
+],
+"popularity": 2.547249
+},
+{
+"id": 171,
+"title": "compact green wardrobe",
+"tokens": [
+"compact",
+"green",
+"wardrobe"
+],
+"popularity": 0.955159
+},
+{
+"id": 172,
+"title": "deluxe white wardrobe",
+"tokens": [
+"deluxe",
+"wardrobe",
+"white"
+],
+"popularity": 10.337946
+},
+{
+"id": 173,
+"title": "soft black wardrobe",
+"tokens": [
+"black",
+"soft",
+"wardrobe"
+],
+"popularity": 3.395313
+},
+{
+"id": 174,
+"title": "vintage white closet wardrobe",
+"tokens": [
+"closet",
+"vintage",
+"wardrobe",
+"white"
+],
+"popularity": 2.645299
+},
+{
+"id": 175,
+"title": "eco beige closet wardrobe",
+"tokens": [
+"beige",
+"closet",
+"eco",
+"wardrobe"
+],
+"popularity": 0.914158
+},
+{
+"id": 176,
+"title": "compact pink wardrobe",
+"tokens": [
+"compact",
+"pink",
+"wardrobe"
+],
+"popularity": 1.74275
+},
+{
+"id": 177,
+"title": "classic black television",
+"tokens": [
+"black",
+"classic",
+"television"
+],
+"popularity": 1.645371
+},
+{
+"id": 178,
+"title": "mini grey television",
+"tokens": [
+"grey",
+"mini",
+"television"
+],
+"popularity": 4.420871
+},
+{
+"id": 179,
+"title": "compact brown television",
+"tokens": [
+"brown",
+"compact",
+"television"
+],
+"popularity": 19.877646
+},
+{
+"id": 180,
+"title": "deluxe black television",
+"tokens": [
+"black",
+"deluxe",
+"television"
+],
+"popularity": 5.626705
+},
+{
+"id": 181,
+"title": "everyday navy television",
+"tokens": [
+"everyday",
+"navy",
+"television"
+],
+"popularity": 2.726628
+},
+{
+"id": 182,
+"title": "slim green television",
+"tokens": [
+"green",
+"slim",
+"television"
+],
+"popularity": 2.660187
+},
+{
+"id": 183,
+"title": "slim beige tv television",
+"tokens": [
+"beige",
+"slim",
+"television",
+"tv"
+],
+"popularity": 0.854238
+},
+{
+"id": 184,
+"title": "mini blue tv television",
+"tokens": [
+"blue",
+"mini",
+"television",
+"tv"
+],
+"popularity": 0.619033
+},
+{
+"id": 185,
+"title": "eco beige television",
+"tokens": [
+"beige",
+"eco",
+"television"
+],
+"popularity": 0.88053
+},
+{
+"id": 186,
+"title": "modern brown television",
+"tokens": [
+"brown",
+"modern",
+"television"
+],
+"popularity": 0.500315
+},
+{
+"id": 187,
+"title": "soft beige tv television",
+"tokens": [
+"beige",
+"soft",
+"television",
+"tv"
+],
+"popularity": 0.382832
+},
+{
+"id": 188,
+"title": "eco grey television",
+"tokens": [
+"eco",
+"grey",
+"television"
+],
+"popularity": 0.864298
+},
+{
+"id": 189,
+"title": "vintage black tv television",
+"tokens": [
+"black",
+"television",
+"tv",
+"vintage"
+],
+"popularity": 0.741983
+},
+{
+"id": 190,
+"title": "premium pink television",
+"tokens": [
+"pink",
+"premium",
+"television"
+],
+"popularity": 0.129302
+},
+{
+"id": 191,
+"title": "slim navy television",
+"tokens": [
+"navy",
+"slim",
+"television"
+],
+"popularity": 0.774977
+},
+{
+"id": 192,
+"title": "modern grey television",
+"tokens": [
+"grey",
+"modern",
+"television"
+],
+"popularity": 4.214689
+},
+{
+"id": 193,
+"title": "mini red television",
+"tokens": [
+"mini",
+"red",
+"television"
+],
+"popularity": 0.089293
+},
+{
+"id": 194,
+"title": "eco red television",
+"tokens": [
+"eco",
+"red",
+"television"
+],
+"popularity": 1.701887
+},
+{
+"id": 195,
+"title": "mini green tv television",
+"tokens": [
+"green",
+"mini",
+"television",
+"tv"
+],
+"popularity": 0.679192
+},
+{
+"id": 196,
+"title": "mini grey television",
+"tokens": [
+"grey",
+"mini",
+"television"
+],
+"popularity": 0.474148
+},
+{
+"id": 197,
+"title": "everyday red tv television",
+"tokens": [
+"everyday",
+"red",
+"television",
+"tv"
+],
+"popularity": 1.021817
+},
+{
+"id": 198,
+"title": "vintage blue television",
+"tokens": [
+"blue",
+"television",
+"vintage"
+],
+"popularity": 0.737668
+},
+{
+"id": 199,
+"title": "premium grey waistcoat",
+"tokens": [
+"grey",
+"premium",
+"waistcoat"
+],
+"popularity": 1.406902
+},
+{
+"id": 200,
+"title": "compact red vest waistcoat",
+"tokens": [
+"compact",
+"red",
+"vest",
+"waistcoat"
+],
+"popularity": 0.495052
+},
+{
+"id": 201,
+"title": "premium grey waistcoat",
+"tokens": [
+"grey",
+"premium",
+"waistcoat"
+],
+"popularity": 0.403323
+},
+{
+"id": 202,
+"title": "slim navy waistcoat",
+"tokens": [
+"navy",
+"slim",
+"waistcoat"
+],
+"popularity": 3.775177
+},
+{
+"id": 203,
+"title": "vintage black vest waistcoat",
+"tokens": [
+"black",
+"vest",
+"vintage",
+"waistcoat"
+],
+"popularity": 1.322005
+},
+{
+"id": 204,
+"title": "compact blue waistcoat",
+"tokens": [
+"blue",
+"compact",
+"waistcoat"
+],
+"popularity": 0.790385
+},
+{
+"id": 205,
+"title": "vintage black vest waistcoat",
+"tokens": [
+"black",
+"vest",
+"vintage",
+"waistcoat"
+],
+"popularity": 1.984022
+},
+{
+"id": 206,
+"title": "compact red waistcoat",
+"tokens": [
+"compact",
+"red",
+"waistcoat"
+],
+"popularity": 0.103762
+},
+{
+"id": 207,
+"title": "everyday brown waistcoat",
+"tokens": [
+"brown",
+"everyday",
+"waistcoat"
+],
+"popularity": 0.585299
+},
+{
+"id": 208,
+"title": "essential pink waistcoat",
+"tokens": [
+"essential",
+"pink",
+"waistcoat"
+],
+"popularity": 1.504359
+},
+{
+"id": 209,
+"title": "modern white vest waistcoat",
+"tokens": [
+"modern",
+"vest",
+"waistcoat",
+"white"
+],
+"popularity": 0.537484
+},
+{
+"id": 210,
+"title": "slim blue waistcoat",
+"tokens": [
+"blue",
+"slim",
+"waistcoat"
+],
+"popularity": 1.39338
+},
+{
+"id": 211,
+"title": "eco grey waistcoat",
+"tokens": [
+"eco",
+"grey",
+"waistcoat"
+],
+"popularity": 0.240248
+},
+{
+"id": 212,
+"title": "classic red waistcoat",
+"tokens": [
+"classic",
+"red",
+"waistcoat"
+],
+"popularity": 1.459618
+},
+{
+"id": 213,
+"title": "soft black vest waistcoat",
+"tokens": [
+"black",
+"soft",
+"vest",
+"waistcoat"
+],
+"popularity": 0.846476
+},
+{
+"id": 214,
+"title": "premium green waistcoat",
+"tokens": [
+"green",
+"premium",
+"waistcoat"
+],
+"popularity": 1.439237
+},
+{
+"id": 215,
+"title": "eco blue waistcoat",
+"tokens": [
+"blue",
+"eco",
+"waistcoat"
+],
+"popularity": 0.662563
+},
+{
+"id": 216,
+"title": "slim red waistcoat",
+"tokens": [
+"red",
+"slim",
+"waistcoat"
+],
+"popularity": 0.417855
+},
+{
+"id": 217,
+"title": "vintage red vest waistcoat",
+"tokens": [
+"red",
+"vest",
+"vintage",
+"waistcoat"
+],
+"popularity": 0.788541
+},
+{
+"id": 218,
+"title": "classic white waistcoat",
+"tokens": [
+"classic",
+"waistcoat",
+"white"
+],
+"popularity": 1.103035
+},
+{
+"id": 219,
+"title": "soft blue waistcoat",
+"tokens": [
+"blue",
+"soft",
+"waistcoat"
+],
+"popularity": 0.275688
+},
+{
+"id": 220,
+"title": "eco red waistcoat",
+"tokens": [
+"eco",
+"red",
+"waistcoat"
+],
+"popularity": 1.306796
+},
+{
+"id": 221,
+"title": "deluxe beige vest waistcoat",
+"tokens": [
+"beige",
+"deluxe",
+"vest",
+"waistcoat"
+],
+"popularity": 0.262267
+},
+{
+"id": 222,
+"title": "soft pink waistcoat",
+"tokens": [
+"pink",
+"soft",
+"waistcoat"
+],
+"popularity": 1.120593
+},
+{
+"id": 223,
+"title": "everyday red waistcoat",
+"tokens": [
+"everyday",
+"red",
+"waistcoat"
+],
+"popularity": 0.771738
+},
+{
+"id": 224,
+"title": "vintage pink cookie biscuit",
+"tokens": [
+"biscuit",
+"cookie",
+"pink",
+"vintage"
+],
+"popularity": 1.636155
+},
+{
+"id": 225,
+"title": "everyday grey cookie biscuit",
+"tokens": [
+"biscuit",
+"cookie",
+"everyday",
+"grey"
+],
+"popularity": 1.699617
+},
+{
+"id": 226,
+"title": "slim green biscuit",
+"tokens": [
+"biscuit",
+"green",
+"slim"
+],
+"popularity": 0.377041
+},
+{
+"id": 227,
+"title": "vintage beige cookie biscuit",
+"tokens": [
+"beige",
+"biscuit",
+"cookie",
+"vintage"
+],
+"popularity": 1.126274
+},
+{
+"id": 228,
+"title": "slim navy cookie biscuit",
+"tokens": [
+"biscuit",
+"cookie",
+"navy",
+"slim"
+],
+"popularity": 0.182945
+},
+{
+"id": 229,
+"title": "soft red biscuit",
+"tokens": [
+"biscuit",
+"red",
+"soft"
+],
+"popularity": 3.59592
+},
+{
+"id": 230,
+"title": "essential red biscuit",
+"tokens": [
+"biscuit",
+"essential",
+"red"
+],
+"popularity": 1.595256
+},
+{
+"id": 231,
+"title": "soft brown biscuit",
+"tokens": [
+"biscuit",
+"brown",
+"soft"
+],
+"popularity": 1.550578
+},
+{
+"id": 232,
+"title": "compact brown biscuit",
+"tokens": [
+"biscuit",
+"brown",
+"compact"
+],
+"popularity": 1.336673
+},
+{
+"id": 233,
+"title": "soft white cookie biscuit",
+"tokens": [
+"biscuit",
+"cookie",
+"soft",
+"white"
+],
+"popularity": 0.899728
+},
+{
+"id": 234,
+"title": "classic navy biscuit",
+"tokens": [
+"biscuit",
+"classic",
+"navy"
+],
+"popularity": 0.103908
+},
+{
+"id": 235,
+"title": "premium blue cookie biscuit",
+"tokens": [
+"biscuit",
+"blue",
+"cookie",
+"premium"
+],
+"popularity": 0.978914
+},
+{
+"id": 236,
+"title": "compact navy biscuit",
+"tokens": [
+"biscuit",
+"compact",
+"navy"
+],
+"popularity": 3.525527
+},
+{
+"id": 237,
+"title": "essential navy biscuit",
+"tokens": [
+"biscuit",
+"essential",
+"navy"
+],
+"popularity": 0.862674
+},
+{
+"id": 238,
+"title": "vintage white biscuit",
+"tokens": [
+"biscuit",
+"vintage",
+"white"
+],
+"popularity": 0.591327
+},
+{
+"id": 239,
+"title": "classic navy cookie biscuit",
+"tokens": [
+"biscuit",
+"classic",
+"cookie",
+"navy"
+],
+"popularity": 0.080984
+},
+{
+"id": 240,
+"title": "deluxe brown courgette",
+"tokens": [
+"brown",
+"courgette",
+"deluxe"
+],
+"popularity": 2.18932
+},
+{
+"id": 241,
+"title": "soft black courgette",
+"tokens": [
+"black",
+"courgette",
+"soft"
+],
+"popularity": 0.87335
+},
+{
+"id": 242,
+"title": "soft grey courgette",
+"tokens": [
+"courgette",
+"grey",
+"soft"
+],
+"popularity": 1.435639
+},
+{
+"id": 243,
+"title": "essential brown courgette",
+"tokens": [
+"brown",
+"courgette",
+"essential"
+],
+"popularity": 1.163767
+},
+{
+"id": 244,
+"title": "slim green courgette",
+"tokens": [
+"courgette",
+"green",
+"slim"
+],
+"popularity": 0.422895
+},
+{
+"id": 245,
+"title": "deluxe navy courgette",
+"tokens": [
+"courgette",
+"deluxe",
+"navy"
+],
+"popularity": 1.675689
+},
+{
+"id": 246,
+"title": "classic grey courgette",
+"tokens": [
+"classic",
+"courgette",
+"grey"
+],
+"popularity": 3.544459
+},
+{
+"id": 247,
+"title": "everyday red courgette",
+"tokens": [
+"courgette",
+"everyday",
+"red"
+],
+"popularity": 0.559469
+},
+{
+"id": 248,
+"title": "classic navy courgette",
+"tokens": [
+"classic",
+"courgette",
+"navy"
+],
+"popularity": 1.10579
+},
+{
+"id": 249,
+"title": "deluxe blue courgette",
+"tokens": [
+"blue",
+"courgette",
+"deluxe"
+],
+"popularity": 0.603949
+},
+{
+"id": 250,
+"title": "vintage black courgette",
+"tokens": [
+"black",
+"courgette",
+"vintage"
+],
+"popularity": 2.792666
+},
+{
+"id": 251,
+"title": "mini brown courgette",
+"tokens": [
+"brown",
+"courgette",
+"mini"
+],
+"popularity": 0.252122
+},
+{
+"id": 252,
+"title": "slim grey courgette",
+"tokens": [
+"courgette",
+"grey",
+"slim"
+],
+"popularity": 0.14816
+},
+{
+"id": 253,
+"title": "vintage blue courgette",
+"tokens": [
+"blue",
+"courgette",
+"vintage"
+],
+"popularity": 1.000776
+},
+{
+"id": 254,
+"title": "slim brown courgette",
+"tokens": [
+"brown",
+"courgette",
+"slim"
+],
+"popularity": 2.747457
+},
+{
+"id": 255,
+"title": "slim black courgette",
+"tokens": [
+"black",
+"courgette",
+"slim"
+],
+"popularity": 0.486926
+},
+{
+"id": 256,
+"title": "deluxe black courgette",
+"tokens": [
+"black",
+"courgette",
+"deluxe"
+],
+"popularity": 8.569348
+},
+{
+"id": 257,
+"title": "premium navy courgette",
+"tokens": [
+"courgette",
+"navy",
+"premium"
+],
+"popularity": 3.916837
+},
+{
+"id": 258,
+"title": "premium red courgette",
+"tokens": [
+"courgette",
+"premium",
+"red"
+],
+"popularity": 0.297728
+},
+{
+"id": 259,
+"title": "everyday navy courgette",
+"tokens": [
+"courgette",
+"everyday",
+"navy"
+],
+"popularity": 0.586871
+},
+{
+"id": 260,
+"title": "mini red courgette",
+"tokens": [
+"courgette",
+"mini",
+"red"
+],
+"popularity": 0.320901
+},
+{
+"id": 261,
+"title": "premium beige courgette",
+"tokens": [
+"beige",
+"courgette",
+"premium"
+],
+"popularity": 0.549244
+},
+{
+"id": 262,
+"title": "mini brown courgette",
+"tokens": [
+"brown",
+"courgette",
+"mini"
+],
+"popularity": 0.776202
+},
+{
+"id": 263,
+"title": "soft black lorry",
+"tokens": [
+"black",
+"lorry",
+"soft"
+],
+"popularity": 2.499946
+},
+{
+"id": 264,
+"title": "everyday red truck lorry",
+"tokens": [
+"everyday",
+"lorry",
+"red",
+"truck"
+],
+"popularity": 0.165455
+},
+{
+"id": 265,
+"title": "deluxe white lorry",
+"tokens": [
+"deluxe",
+"lorry",
+"white"
+],
+"popularity": 0.547109
+},
+{
+"id": 266,
+"title": "compact grey lorry",
+"tokens": [
+"compact",
+"grey",
+"lorry"
+],
+"popularity": 2.742387
+},
+{
+"id": 267,
+"title": "soft grey truck lorry",
+"tokens": [
+"grey",
+"lorry",
+"soft",
+"truck"
+],
+"popularity": 4.257603
+},
+{
+"id": 268,
+"title": "mini green lorry",
+"tokens": [
+"green",
+"lorry",
+"mini"
+],
+"popularity": 0.380109
+},
+{
+"id": 269,
+"title": "eco grey lorry",
+"tokens": [
+"eco",
+"grey",
+"lorry"
+],
+"popularity": 1.574922
+},
+{
+"id": 270,
+"title": "mini beige lorry",
+"tokens": [
+"beige",
+"lorry",
+"mini"
+],
+"popularity": 1.417871
+},
+{
+"id": 271,
+"title": "premium black lorry",
+"tokens": [
+"black",
+"lorry",
+"premium"
+],
+"popularity": 0.591344
+},
+{
+"id": 272,
+"title": "everyday navy lorry",
+"tokens": [
+"everyday",
+"lorry",
+"navy"
+],
+"popularity": 1.925643
+},
+{
+"id": 273,
+"title": "vintage brown lorry",
+"tokens": [
+"brown",
+"lorry",
+"vintage"
+],
+"popularity": 1.293367
+},
+{
+"id": 274,
+"title": "mini navy truck lorry",
+"tokens": [
+"lorry",
+"mini",
+"navy",
+"truck"
+],
+"popularity": 0.956356
+},
+{
+"id": 275,
+"title": "deluxe navy lorry",
+"tokens": [
+"deluxe",
+"lorry",
+"navy"
+],
+"popularity": 6.162405
+},
+{
+"id": 276,
+"title": "soft grey lorry",
+"tokens": [
+"grey",
+"lorry",
+"soft"
+],
+"popularity": 1.076121
+},
+{
+"id": 277,
+"title": "slim black lorry",
+"tokens": [
+"black",
+"lorry",
+"slim"
+],
+"popularity": 0.334366
+},
+{
+"id": 278,
+"title": "compact green truck lorry",
+"tokens": [
+"compact",
+"green",
+"lorry",
+"truck"
+],
+"popularity": 0.029539
+},
+{
+"id": 279,
+"title": "essential red lorry",
+"tokens": [
+"essential",
+"lorry",
+"red"
+],
+"popularity": 4.594082
+},
+{
+"id": 280,
+"title": "essential pink lorry",
+"tokens": [
+"essential",
+"lorry",
+"pink"
+],
+"popularity": 2.13787
+},
+{
+"id": 281,
+"title": "everyday white lorry",
+"tokens": [
+"everyday",
+"lorry",
+"white"
+],
+"popularity": 0.478033
+},
+{
+"id": 282,
+"title": "essential green truck lorry",
+"tokens": [
+"essential",
+"green",
+"lorry",
+"truck"
+],
+"popularity": 0.577966
+},
+{
+"id": 283,
+"title": "eco beige lorry",
+"tokens": [
+"beige",
+"eco",
+"lorry"
+],
+"popularity": 1.399674
+},
+{
+"id": 284,
+"title": "soft blue lorry",
+"tokens": [
+"blue",
+"lorry",
+"soft"
+],
+"popularity": 0.524525
+},
+{
+"id": 285,
+"title": "essential brown truck lorry",
+"tokens": [
+"brown",
+"essential",
+"lorry",
+"truck"
+],
+"popularity": 1.316513
+},
+{
+"id": 286,
+"title": "vintage white lorry",
+"tokens": [
+"lorry",
+"vintage",
+"white"
+],
+"popularity": 0.619678
+},
+{
+"id": 287,
+"title": "deluxe green lorry",
+"tokens": [
+"deluxe",
+"green",
+"lorry"
+],
+"popularity": 1.085346
+},
+{
+"id": 288,
+"title": "essential navy lorry",
+"tokens": [
+"essential",
+"lorry",
+"navy"
+],
+"popularity": 0.312952
+},
+{
+"id": 289,
+"title": "premium white truck lorry",
+"tokens": [
+"lorry",
+"premium",
+"truck",
+"white"
+],
+"popularity": 1.766233
+},
+{
+"id": 290,
+"title": "everyday brown lorry",
+"tokens": [
+"brown",
+"everyday",
+"lorry"
+],
+"popularity": 0.111481
+},
+{
+"id": 291,
+"title": "deluxe grey handbag",
+"tokens": [
+"deluxe",
+"grey",
+"handbag"
+],
+"popularity": 0.784669
+},
+{
+"id": 292,
+"title": "mini beige handbag",
+"tokens": [
+"beige",
+"handbag",
+"mini"
+],
+"popularity": 0.476123
+},
+{
+"id": 293,
+"title": "modern green purse handbag",
+"tokens": [
+"green",
+"handbag",
+"modern",
+"purse"
+],
+"popularity": 0.858154
+},
+{
+"id": 294,
+"title": "compact white handbag",
+"tokens": [
+"compact",
+"handbag",
+"white"
+],
+"popularity": 7.69999
+},
+{
+"id": 295,
+"title": "essential black purse handbag",
+"tokens": [
+"black",
+"essential",
+"handbag",
+"purse"
+],
+"popularity": 0.588475
+},
+{
+"id": 296,
+"title": "compact grey handbag",
+"tokens": [
+"compact",
+"grey",
+"handbag"
+],
+"popularity": 0.865094
+},
+{
+"id": 297,
+"title": "eco black handbag",
+"tokens": [
+"black",
+"eco",
+"handbag"
+],
+"popularity": 0.387898
+},
+{
+"id": 298,
+"title": "modern white purse handbag",
+"tokens": [
+"handbag",
+"modern",
+"purse",
+"white"
+],
+"popularity": 1.430979
+},
+{
+"id": 299,
+"title": "modern blue handbag",
+"tokens": [
+"blue",
+"handbag",
+"modern"
+],
+"popularity": 1.818357
+},
+{
+"id": 300,
+"title": "slim beige handbag",
+"tokens": [
+"beige",
+"handbag",
+"slim"
+],
+"popularity": 0.704374
+},
+{
+"id": 301,
+"title": "essential grey purse handbag",
+"tokens": [
+"essential",
+"grey",
+"handbag",
+"purse"
+],
+"popularity": 2.728734
+},
+{
+"id": 302,
+"title": "deluxe brown purse handbag",
+"tokens": [
+"brown",
+"deluxe",
+"handbag",
+"purse"
+],
+"popularity": 1.608082
+},
+{
+"id": 303,
+"title": "mini red handbag",
+"tokens": [
+"handbag",
+"mini",
+"red"
+],
+"popularity": 0.767466
+},
+{
+"id": 304,
+"title": "soft beige handbag",
+"tokens": [
+"beige",
+"handbag",
+"soft"
+],
+"popularity": 1.9474
+},
+{
+"id": 305,
+"title": "mini brown handbag",
+"tokens": [
+"brown",
+"handbag",
+"mini"
+],
+"popularity": 0.869963
+},
+{
+"id": 306,
+"title": "mini pink handbag",
+"tokens": [
+"handbag",
+"mini",
+"pink"
+],
+"popularity": 0.548016
+},
+{
+"id": 307,
+"title": "soft blue bicycle",
+"tokens": [
+"bicycle",
+"blue",
+"soft"
+],
+"popularity": 0.490735
+},
+{
+"id": 308,
+"title": "deluxe blue bicycle",
+"tokens": [
+"bicycle",
+"blue",
+"deluxe"
+],
+"popularity": 0.229762
+},
+{
+"id": 309,
+"title": "vintage pink bicycle",
+"tokens": [
+"bicycle",
+"pink",
+"vintage"
+],
+"popularity": 2.719972
+},
+{
+"id": 310,
+"title": "classic white bicycle",
+"tokens": [
+"bicycle",
+"classic",
+"white"
+],
+"popularity": 2.199104
+},
+{
+"id": 311,
+"title": "essential red bicycle",
+"tokens": [
+"bicycle",
+"essential",
+"red"
+],
+"popularity": 1.62557
+},
+{
+"id": 312,
+"title": "deluxe grey bicycle",
+"tokens": [
+"bicycle",
+"deluxe",
+"grey"
+],
+"popularity": 0.405953
+},
+{
+"id": 313,
+"title": "classic navy bicycle",
+"tokens": [
+"bicycle",
+"classic",
+"navy"
+],
+"popularity": 0.357458
+},
+{
+"id": 314,
+"title": "modern white bicycle",
+"tokens": [
+"bicycle",
+"modern",
+"white"
+],
+"popularity": 0.42939
+},
+{
+"id": 315,
+"title": "everyday blue bicycle",
+"tokens": [
+"bicycle",
+"blue",
+"everyday"
+],
+"popularity": 7.647529
+},
+{
+"id": 316,
+"title": "essential blue bicycle",
+"tokens": [
+"bicycle",
+"blue",
+"essential"
+],
+"popularity": 0.513802
+},
+{
+"id": 317,
+"title": "soft grey bicycle",
+"tokens": [
+"bicycle",
+"grey",
+"soft"
+],
+"popularity": 0.693712
+},
+{
+"id": 318,
+"title": "classic green bicycle",
+"tokens": [
+"bicycle",
+"classic",
+"green"
+],
+"popularity": 0.670957
+},
+{
+"id": 319,
+"title": "classic brown bicycle",
+"tokens": [
+"bicycle",
+"brown",
+"classic"
+],
+"popularity": 7.602047
+},
+{
+"id": 320,
+"title": "premium beige bicycle",
+"tokens": [
+"beige",
+"bicycle",
+"premium"
+],
+"popularity": 0.52881
+},
+{
+"id": 321,
+"title": "eco blue bicycle",
+"tokens": [
+"bicycle",
+"blue",
+"eco"
+],
+"popularity": 1.602231
+},
+{
+"id": 322,
+"title": "soft brown bicycle",
+"tokens": [
+"bicycle",
+"brown",
+"soft"
+],
+"popularity": 1.147301
+},
+{
+"id": 323,
+"title": "modern black bicycle",
+"tokens": [
+"bicycle",
+"black",
+"modern"
+],
+"popularity": 0.599744
+},
+{
+"id": 324,
+"title": "premium black bicycle",
+"tokens": [
+"bicycle",
+"black",
+"premium"
+],
+"popularity": 0.369829
+},
+{
+"id": 325,
+"title": "essential green bicycle",
+"tokens": [
+"bicycle",
+"essential",
+"green"
+],
+"popularity": 1.149222
+},
+{
+"id": 326,
+"title": "eco red bicycle",
+"tokens": [
+"bicycle",
+"eco",
+"red"
+],
+"popularity": 0.200516
+},
+{
+"id": 327,
+"title": "vintage grey bicycle",
+"tokens": [
+"bicycle",
+"grey",
+"vintage"
+],
+"popularity": 1.848505
+},
+{
+"id": 328,
+"title": "premium beige bicycle",
+"tokens": [
+"beige",
+"bicycle",
+"premium"
+],
+"popularity": 1.238371
+},
+{
+"id": 329,
+"title": "eco pink cologne",
+"tokens": [
+"cologne",
+"eco",
+"pink"
+],
+"popularity": 0.109903
+},
+{
+"id": 330,
+"title": "soft green cologne",
+"tokens": [
+"cologne",
+"green",
+"soft"
+],
+"popularity": 4.062217
+},
+{
+"id": 331,
+"title": "slim grey cologne",
+"tokens": [
+"cologne",
+"grey",
+"slim"
+],
+"popularity": 2.016
+},
+{
+"id": 332,
+"title": "soft black aftershave cologne",
+"tokens": [
+"aftershave",
+"black",
+"cologne",
+"soft"
+],
+"popularity": 0.901156
+},
+{
+"id": 333,
+"title": "slim white cologne",
+"tokens": [
+"cologne",
+"slim",
+"white"
+],
+"popularity": 1.251274
+},
+{
+"id": 334,
+"title": "slim black cologne",
+"tokens": [
+"black",
+"cologne",
+"slim"
+],
+"popularity": 1.084712
+},
+{
+"id": 335,
+"title": "mini white cologne",
+"tokens": [
+"cologne",
+"mini",
+"white"
+],
+"popularity": 0.509185
+},
+{
+"id": 336,
+"title": "everyday brown cologne",
+"tokens": [
+"brown",
+"cologne",
+"everyday"
+],
+"popularity": 0.309238
+},
+{
+"id": 337,
+"title": "deluxe beige cologne",
+"tokens": [
+"beige",
+"cologne",
+"deluxe"
+],
+"popularity": 10.659404
+},
+{
+"id": 338,
+"title": "eco black cologne",
+"tokens": [
+"black",
+"cologne",
+"eco"
+],
+"popularity": 1.281575
+},
+{
+"id": 339,
+"title": "essential grey cologne",
+"tokens": [
+"cologne",
+"essential",
+"grey"
+],
+"popularity": 0.724601
+},
+{
+"id": 340,
+"title": "vintage navy cologne",
+"tokens": [
+"cologne",
+"navy",
+"vintage"
+],
+"popularity": 0.290335
+},
+{
+"id": 341,
+"title": "soft grey cologne",
+"tokens": [
+"cologne",
+"grey",
+"soft"
+],
+"popularity": 2.895977
+},
+{
+"id": 342,
+"title": "slim pink cologne",
+"tokens": [
+"cologne",
+"pink",
+"slim"
+],
+"popularity": 1.32894
+},
+{
+"id": 343,
+"title": "essential grey cologne",
+"tokens": [
+"cologne",
+"essential",
+"grey"
+],
+"popularity": 1.254046
+},
+{
+"id": 344,
+"title": "essential grey cologne",
+"tokens": [
+"cologne",
+"essential",
+"grey"
+],
+"popularity": 1.566689
+},
+{
+"id": 345,
+"title": "slim brown cologne",
+"tokens": [
+"brown",
+"cologne",
+"slim"
+],
+"popularity": 0.873002
+},
+{
+"id": 346,
+"title": "modern blue cologne",
+"tokens": [
+"blue",
+"cologne",
+"modern"
+],
+"popularity": 1.997712
+},
+{
+"id": 347,
+"title": "classic navy cologne",
+"tokens": [
+"classic",
+"cologne",
+"navy"
+],
+"popularity": 1.724103
+},
+{
+"id": 348,
+"title": "soft navy aftershave cologne",
+"tokens": [
+"aftershave",
+"cologne",
+"navy",
+"soft"
+],
+"popularity": 0.966491
+},
+{
+"id": 349,
+"title": "essential grey cologne",
+"tokens": [
+"cologne",
+"essential",
+"grey"
+],
+"popularity": 0.725418
+},
+{
+"id": 350,
+"title": "classic brown cologne",
+"tokens": [
+"brown",
+"classic",
+"cologne"
+],
+"popularity": 0.261606
+},
+{
+"id": 351,
+"title": "mini brown duvet",
+"tokens": [
+"brown",
+"duvet",
+"mini"
+],
+"popularity": 0.297455
+},
+{
+"id": 352,
+"title": "premium beige duvet",
+"tokens": [
+"beige",
+"duvet",
+"premium"
+],
+"popularity": 0.479267
+},
+{
+"id": 353,
+"title": "classic red comforter duvet",
+"tokens": [
+"classic",
+"comforter",
+"duvet",
+"red"
+],
+"popularity": 0.857532
+},
+{
+"id": 354,
+"title": "compact green duvet",
+"tokens": [
+"compact",
+"duvet",
+"green"
+],
+"popularity": 0.99223
+},
+{
+"id": 355,
+"title": "essential blue comforter duvet",
+"tokens": [
+"blue",
+"comforter",
+"duvet",
+"essential"
+],
+"popularity": 3.461292
+},
+{
+"id": 356,
+"title": "eco black duvet",
+"tokens": [
+"black",
+"duvet",
+"eco"
+],
+"popularity": 8.043363
+},
+{
+"id": 357,
+"title": "slim black duvet",
+"tokens": [
+"black",
+"duvet",
+"slim"
+],
+"popularity": 0.228196
+},
+{
+"id": 358,
+"title": "deluxe blue duvet",
+"tokens": [
+"blue",
+"deluxe",
+"duvet"
+],
+"popularity": 1.224739
+},
+{
+"id": 359,
+"title": "compact pink duvet",
+"tokens": [
+"compact",
+"duvet",
+"pink"
+],
+"popularity": 0.867548
+},
+{
+"id": 360,
+"title": "classic blue duvet",
+"tokens": [
+"blue",
+"classic",
+"duvet"
+],
+"popularity": 0.567489
+},
+{
+"id": 361,
+"title": "modern red duvet",
+"tokens": [
+"duvet",
+"modern",
+"red"
+],
+"popularity": 1.906739
+},
+{
+"id": 362,
+"title": "premium pink comforter duvet",
+"tokens": [
+"comforter",
+"duvet",
+"pink",
+"premium"
+],
+"popularity": 1.804127
+},
+{
+"id": 363,
+"title": "vintage pink comforter duvet",
+"tokens": [
+"comforter",
+"duvet",
+"pink",
+"vintage"
+],
+"popularity": 0.713809
+},
+{
+"id": 364,
+"title": "modern beige duvet",
+"tokens": [
+"beige",
+"duvet",
+"modern"
+],
+"popularity": 15.465537
+},
+{
+"id": 365,
+"title": "slim brown duvet",
+"tokens": [
+"brown",
+"duvet",
+"slim"
+],
+"popularity": 0.200416
+},
+{
+"id": 366,
+"title": "everyday pink duvet",
+"tokens": [
+"duvet",
+"everyday",
+"pink"
+],
+"popularity": 2.924723
+},
+{
+"id": 367,
+"title": "slim red duvet",
+"tokens": [
+"duvet",
+"red",
+"slim"
+],
+"popularity": 4.238914
+},
+{
+"id": 368,
+"title": "vintage red duvet",
+"tokens": [
+"duvet",
+"red",
+"vintage"
+],
+"popularity": 2.443671
+},
+{
+"id": 369,
+"title": "compact grey duvet",
+"tokens": [
+"compact",
+"duvet",
+"grey"
+],
+"popularity": 0.275299
+},
+{
+"id": 370,
+"title": "mini black comforter duvet",
+"tokens": [
+"black",
+"comforter",
+"duvet",
+"mini"
+],
+"popularity": 0.571371
+},
+{
+"id": 371,
+"title": "soft pink duvet",
+"tokens": [
+"duvet",
+"pink",
+"soft"
+],
+"popularity": 0.492531
+},
+{
+"id": 372,
+"title": "slim blue duvet",
+"tokens": [
+"blue",
+"duvet",
+"slim"
+],
+"popularity": 4.77977
+},
+{
+"id": 373,
+"title": "essential red duvet",
+"tokens": [
+"duvet",
+"essential",
+"red"
+],
+"popularity": 0.284889
+},
+{
+"id": 374,
+"title": "essential red duvet",
+"tokens": [
+"duvet",
+"essential",
+"red"
+],
+"popularity": 4.231625
+},
+{
+"id": 375,
+"title": "slim blue duvet",
+"tokens": [
+"blue",
+"duvet",
+"slim"
+],
+"popularity": 0.808504
+},
+{
+"id": 376,
+"title": "eco navy duvet",
+"tokens": [
+"duvet",
+"eco",
+"navy"
+],
+"popularity": 0.657044
+},
+{
+"id": 377,
+"title": "eco blue duvet",
+"tokens": [
+"blue",
+"duvet",
+"eco"
+],
+"popularity": 4.713707
+},
+{
+"id": 378,
+"title": "modern brown duvet",
+"tokens": [
+"brown",
+"duvet",
+"modern"
+],
+"popularity": 0.299065
+},
+{
+"id": 379,
+"title": "modern beige duvet",
+"tokens": [
+"beige",
+"duvet",
+"modern"
+],
+"popularity": 7.216531
+},
+{
+"id": 380,
+"title": "compact blue pants trousers",
+"tokens": [
+"blue",
+"compact",
+"pants",
+"trousers"
+],
+"popularity": 0.537253
+},
+{
+"id": 381,
+"title": "essential black trousers",
+"tokens": [
+"black",
+"essential",
+"trousers"
+],
+"popularity": 0.568355
+},
+{
+"id": 382,
+"title": "everyday navy trousers",
+"tokens": [
+"everyday",
+"navy",
+"trousers"
+],
+"popularity": 0.296736
+},
+{
+"id": 383,
+"title": "soft green trousers",
+"tokens": [
+"green",
+"soft",
+"trousers"
+],
+"popularity": 10.812711
+},
+{
+"id": 384,
+"title": "everyday grey trousers",
+"tokens": [
+"everyday",
+"grey",
+"trousers"
+],
+"popularity": 3.302461
+},
+{
+"id": 385,
+"title": "modern beige trousers",
+"tokens": [
+"beige",
+"modern",
+"trousers"
+],
+"popularity": 7.326693
+},
+{
+"id": 386,
+"title": "compact pink pants trousers",
+"tokens": [
+"compact",
+"pants",
+"pink",
+"trousers"
+],
+"popularity": 0.373672
+},
+{
+"id": 387,
+"title": "mini grey trousers",
+"tokens": [
+"grey",
+"mini",
+"trousers"
+],
+"popularity": 0.273219
+},
+{
+"id": 388,
+"title": "premium black pants trousers",
+"tokens": [
+"black",
+"pants",
+"premium",
+"trousers"
+],
+"popularity": 3.441915
+},
+{
+"id": 389,
+"title": "deluxe brown trousers",
+"tokens": [
+"brown",
+"deluxe",
+"trousers"
+],
+"popularity": 0.286982
+},
+{
+"id": 390,
+"title": "essential beige trousers",
+"tokens": [
+"beige",
+"essential",
+"trousers"
+],
+"popularity": 0.168233
+},
+{
+"id": 391,
+"title": "essential grey trousers",
+"tokens": [
+"essential",
+"grey",
+"trousers"
+],
+"popularity": 24.115057
+},
+{
+"id": 392,
+"title": "vintage beige trousers",
+"tokens": [
+"beige",
+"trousers",
+"vintage"
+],
+"popularity": 0.929249
+},
+{
+"id": 393,
+"title": "vintage beige trousers",
+"tokens": [
+"beige",
+"trousers",
+"vintage"
+],
+"popularity": 2.499778
+},
+{
+"id": 394,
+"title": "compact red pants trousers",
+"tokens": [
+"compact",
+"pants",
+"red",
+"trousers"
+],
+"popularity": 3.257689
+},
+{
+"id": 395,
+"title": "deluxe navy trousers",
+"tokens": [
+"deluxe",
+"navy",
+"trousers"
+],
+"popularity": 1.012207
+},
+{
+"id": 396,
+"title": "essential pink trousers",
+"tokens": [
+"essential",
+"pink",
+"trousers"
+],
+"popularity": 2.262544
+},
+{
+"id": 397,
+"title": "premium navy trousers",
+"tokens": [
+"navy",
+"premium",
+"trousers"
+],
+"popularity": 2.953169
+},
+{
+"id": 398,
+"title": "slim grey pants trousers",
+"tokens": [
+"grey",
+"pants",
+"slim",
+"trousers"
+],
+"popularity": 1.837524
+},
+{
+"id": 399,
+"title": "everyday beige vacuum hoover",
+"tokens": [
+"beige",
+"everyday",
+"hoover",
+"vacuum"
+],
+"popularity": 2.544763
+},
+{
+"id": 400,
+"title": "everyday brown vacuum hoover",
+"tokens": [
+"brown",
+"everyday",
+"hoover",
+"vacuum"
+],
+"popularity": 1.256862
+},
+{
+"id": 401,
+"title": "mini black vacuum hoover",
+"tokens": [
+"black",
+"hoover",
+"mini",
+"vacuum"
+],
+"popularity": 0.873784
+},
+{
+"id": 402,
+"title": "vintage beige vacuum hoover",
+"tokens": [
+"beige",
+"hoover",
+"vacuum",
+"vintage"
+],
+"popularity": 0.880768
+},
+{
+"id": 403,
+"title": "essential green hoover",
+"tokens": [
+"essential",
+"green",
+"hoover"
+],
+"popularity": 1.313919
+},
+{
+"id": 404,
+"title": "classic pink hoover",
+"tokens": [
+"classic",
+"hoover",
+"pink"
+],
+"popularity": 0.745709
+},
+{
+"id": 405,
+"title": "classic black hoover",
+"tokens": [
+"black",
+"classic",
+"hoover"
+],
+"popularity": 1.623146
+},
+{
+"id": 406,
+"title": "deluxe white vacuum hoover",
+"tokens": [
+"deluxe",
+"hoover",
+"vacuum",
+"white"
+],
+"popularity": 0.707794
+},
+{
+"id": 407,
+"title": "soft black vacuum hoover",
+"tokens": [
+"black",
+"hoover",
+"soft",
+"vacuum"
+],
+"popularity": 0.190713
+},
+{
+"id": 408,
+"title": "modern black hoover",
+"tokens": [
+"black",
+"hoover",
+"modern"
+],
+"popularity": 1.71042
+},
+{
+"id": 409,
+"title": "slim white hoover",
+"tokens": [
+"hoover",
+"slim",
+"white"
+],
+"popularity": 0.937999
+},
+{
+"id": 410,
+"title": "premium white vacuum hoover",
+"tokens": [
+"hoover",
+"premium",
+"vacuum",
+"white"
+],
+"popularity": 0.533507
+},
+{
+"id": 411,
+"title": "premium grey hoover",
+"tokens": [
+"grey",
+"hoover",
+"premium"
+],
+"popularity": 0.866274
+},
+{
+"id": 412,
+"title": "eco red hoover",
+"tokens": [
+"eco",
+"hoover",
+"red"
+],
+"popularity": 0.189561
+},
+{
+"id": 413,
+"title": "everyday white vacuum hoover",
+"tokens": [
+"everyday",
+"hoover",
+"vacuum",
+"white"
+],
+"popularity": 0.892425
+},
+{
+"id": 414,
+"title": "mini green hoover",
+"tokens": [
+"green",
+"hoover",
+"mini"
+],
+"popularity": 0.999668
+},
+{
+"id": 415,
+"title": "compact white hoover",
+"tokens": [
+"compact",
+"hoover",
+"white"
+],
+"popularity": 1.908693
+},
+{
+"id": 416,
+"title": "compact brown hoover",
+"tokens": [
+"brown",
+"compact",
+"hoover"
+],
+"popularity": 1.780609
+},
+{
+"id": 417,
+"title": "premium green vacuum hoover",
+"tokens": [
+"green",
+"hoover",
+"premium",
+"vacuum"
+],
+"popularity": 0.704637
+},
+{
+"id": 418,
+"title": "eco navy hoover",
+"tokens": [
+"eco",
+"hoover",
+"navy"
+],
+"popularity": 2.038042
+},
+{
+"id": 419,
+"title": "premium grey hoover",
+"tokens": [
+"grey",
+"hoover",
+"premium"
+],
+"popularity": 0.826059
+},
+{
+"id": 420,
+"title": "slim blue notebook",
+"tokens": [
+"blue",
+"notebook",
+"slim"
+],
+"popularity": 0.674393
+},
+{
+"id": 421,
+"title": "classic brown notebook",
+"tokens": [
+"brown",
+"classic",
+"notebook"
+],
+"popularity": 0.53507
+},
+{
+"id": 422,
+"title": "slim beige notebook",
+"tokens": [
+"beige",
+"notebook",
+"slim"
+],
+"popularity": 1.471342
+},
+{
+"id": 423,
+"title": "classic white notebook",
+"tokens": [
+"classic",
+"notebook",
+"white"
+],
+"popularity": 2.620498
+},
+{
+"id": 424,
+"title": "vintage pink notebook",
+"tokens": [
+"notebook",
+"pink",
+"vintage"
+],
+"popularity": 1.072432
+},
+{
+"id": 425,
+"title": "soft black notebook",
+"tokens": [
+"black",
+"notebook",
+"soft"
+],
+"popularity": 1.418679
+},
+{
+"id": 426,
+"title": "slim grey notebook",
+"tokens": [
+"grey",
+"notebook",
+"slim"
+],
+"popularity": 2.371314
+},
+{
+"id": 427,
+"title": "premium white laptop notebook",
+"tokens": [
+"laptop",
+"notebook",
+"premium",
+"white"
+],
+"popularity": 0.6898
+},
+{
+"id": 428,
+"title": "essential beige notebook",
+"tokens": [
+"beige",
+"essential",
+"notebook"
+],
+"popularity": 4.614447
+},
+{
+"id": 429,
+"title": "eco beige notebook",
+"tokens": [
+"beige",
+"eco",
+"notebook"
+],
+"popularity": 1.22257
+},
+{
+"id": 430,
+"title": "vintage brown laptop notebook",
+"tokens": [
+"brown",
+"laptop",
+"notebook",
+"vintage"
+],
+"popularity": 1.005578
+},
+{
+"id": 431,
+"title": "everyday brown notebook",
+"tokens": [
+"brown",
+"everyday",
+"notebook"
+],
+"popularity": 0.246162
+},
+{
+"id": 432,
+"title": "vintage green notebook",
+"tokens": [
+"green",
+"notebook",
+"vintage"
+],
+"popularity": 0.300669
+},
+{
+"id": 433,
+"title": "deluxe navy shirt",
+"tokens": [
+"deluxe",
+"navy",
+"shirt"
+],
+"popularity": 1.727687
+},
+{
+"id": 434,
+"title": "classic green shirt",
+"tokens": [
+"classic",
+"green",
+"shirt"
+],
+"popularity": 1.438671
+},
+{
+"id": 435,
+"title": "mini black shirt",
+"tokens": [
+"black",
+"mini",
+"shirt"
+],
+"popularity": 0.817381
+},
+{
+"id": 436,
+"title": "everyday white shirt",
+"tokens": [
+"everyday",
+"shirt",
+"white"
+],
+"popularity": 0.674448
+},
+{
+"id": 437,
+"title": "vintage black shirt",
+"tokens": [
+"black",
+"shirt",
+"vintage"
+],
+"popularity": 0.331968
+},
+{
+"id": 438,
+"title": "modern brown shirt",
+"tokens": [
+"brown",
+"modern",
+"shirt"
+],
+"popularity": 0.576882
+},
+{
+"id": 439,
+"title": "soft beige shirt",
+"tokens": [
+"beige",
+"shirt",
+"soft"
+],
+"popularity": 0.534118
+},
+{
+"id": 440,
+"title": "essential navy shirt",
+"tokens": [
+"essential",
+"navy",
+"shirt"
+],
+"popularity": 3.437211
+},
+{
+"id": 441,
+"title": "essential green shirt",
+"tokens": [
+"essential",
+"green",
+"shirt"
+],
+"popularity": 2.250301
+},
+{
+"id": 442,
+"title": "mini brown polo",
+"tokens": [
+"brown",
+"mini",
+"polo"
+],
+"popularity": 1.999611
+},
+{
+"id": 443,
+"title": "everyday black shirt polo",
+"tokens": [
+"black",
+"everyday",
+"polo",
+"shirt"
+],
+"popularity": 0.204851
+},
+{
+"id": 444,
+"title": "soft black shirt polo",
+"tokens": [
+"black",
+"polo",
+"shirt",
+"soft"
+],
+"popularity": 12.789058
+},
+{
+"id": 445,
+"title": "soft grey shirt polo",
+"tokens": [
+"grey",
+"polo",
+"shirt",
+"soft"
+],
+"popularity": 0.677884
+},
+{
+"id": 446,
+"title": "essential beige polo",
+"tokens": [
+"beige",
+"essential",
+"polo"
+],
+"popularity": 1.297521
+},
+{
+"id": 447,
+"title": "classic black shirt polo",
+"tokens": [
+"black",
+"classic",
+"polo",
+"shirt"
+],
+"popularity": 1.006117
+},
+{
+"id": 448,
+"title": "eco white polo",
+"tokens": [
+"eco",
+"polo",
+"white"
+],
+"popularity": 0.70527
+},
+{
+"id": 449,
+"title": "mini beige polo",
+"tokens": [
+"beige",
+"mini",
+"polo"
+],
+"popularity": 0.172445
+},
+{
+"id": 450,
+"title": "compact grey polo",
+"tokens": [
+"compact",
+"grey",
+"polo"
+],
+"popularity": 3.318911
+},
+{
+"id": 451,
+"title": "classic navy polo",
+"tokens": [
+"classic",
+"navy",
+"polo"
+],
+"popularity": 0.554047
+},
+{
+"id": 452,
+"title": "classic blue shirt polo",
+"tokens": [
+"blue",
+"classic",
+"polo",
+"shirt"
+],
+"popularity": 1.281744
+},
+{
+"id": 453,
+"title": "vintage navy polo",
+"tokens": [
+"navy",
+"polo",
+"vintage"
+],
+"popularity": 0.300201
+},
+{
+"id": 454,
+"title": "everyday red polo",
+"tokens": [
+"everyday",
+"polo",
+"red"
+],
+"popularity": 1.790883
+},
+{
+"id": 455,
+"title": "premium black polo",
+"tokens": [
+"black",
+"polo",
+"premium"
+],
+"popularity": 0.285958
+},
+{
+"id": 456,
+"title": "essential grey polo",
+"tokens": [
+"essential",
+"grey",
+"polo"
+],
+"popularity": 0.734511
+},
+{
+"id": 457,
+"title": "eco green polo",
+"tokens": [
+"eco",
+"green",
+"polo"
+],
+"popularity": 2.838804
+},
+{
+"id": 458,
+"title": "soft black shirt polo",
+"tokens": [
+"black",
+"polo",
+"shirt",
+"soft"
+],
+"popularity": 0.981821
+},
+{
+"id": 459,
+"title": "mini beige polo",
+"tokens": [
+"beige",
+"mini",
+"polo"
+],
+"popularity": 2.355995
+},
+{
+"id": 460,
+"title": "everyday blue polo",
+"tokens": [
+"blue",
+"everyday",
+"polo"
+],
+"popularity": 1.454573
+},
+{
+"id": 461,
+"title": "compact pink shirt polo",
+"tokens": [
+"compact",
+"pink",
+"polo",
+"shirt"
+],
+"popularity": 5.628182
+},
+{
+"id": 462,
+"title": "eco black jewellery",
+"tokens": [
+"black",
+"eco",
+"jewellery"
+],
+"popularity": 5.599054
+},
+{
+"id": 463,
+"title": "everyday beige jewellery",
+"tokens": [
+"beige",
+"everyday",
+"jewellery"
+],
+"popularity": 1.169512
+},
+{
+"id": 464,
+"title": "eco pink jewellery",
+"tokens": [
+"eco",
+"jewellery",
+"pink"
+],
+"popularity": 2.035479
+},
+{
+"id": 465,
+"title": "essential black jewellery",
+"tokens": [
+"black",
+"essential",
+"jewellery"
+],
+"popularity": 1.105924
+},
+{
+"id": 466,
+"title": "classic black jewellery",
+"tokens": [
+"black",
+"classic",
+"jewellery"
+],
+"popularity": 0.929214
+},
+{
+"id": 467,
+"title": "modern beige jewellery",
+"tokens": [
+"beige",
+"jewellery",
+"modern"
+],
+"popularity": 2.270505
+},
+{
+"id": 468,
+"title": "slim white jewellery",
+"tokens": [
+"jewellery",
+"slim",
+"white"
+],
+"popularity": 0.205724
+},
+{
+"id": 469,
+"title": "compact black jewellery",
+"tokens": [
+"black",
+"compact",
+"jewellery"
+],
+"popularity": 0.119952
+},
+{
+"id": 470,
+"title": "slim white jewellery",
+"tokens": [
+"jewellery",
+"slim",
+"white"
+],
+"popularity": 1.545797
+},
+{
+"id": 471,
+"title": "essential pink necklace",
+"tokens": [
+"essential",
+"necklace",
+"pink"
+],
+"popularity": 0.533294
+},
+{
+"id": 472,
+"title": "compact grey necklace",
+"tokens": [
+"compact",
+"grey",
+"necklace"
+],
+"popularity": 2.587939
+},
+{
+"id": 473,
+"title": "eco brown necklace",
+"tokens": [
+"brown",
+"eco",
+"necklace"
+],
+"popularity": 0.6359
+},
+{
+"id": 474,
+"title": "everyday pink jewellery necklace",
+"tokens": [
+"everyday",
+"jewellery",
+"necklace",
+"pink"
+],
+"popularity": 0.565846
+},
+{
+"id": 475,
+"title": "eco white necklace",
+"tokens": [
+"eco",
+"necklace",
+"white"
+],
+"popularity": 0.81928
+},
+{
+"id": 476,
+"title": "essential brown necklace",
+"tokens": [
+"brown",
+"essential",
+"necklace"
+],
+"popularity": 1.168636
+},
+{
+"id": 477,
+"title": "classic navy necklace",
+"tokens": [
+"classic",
+"navy",
+"necklace"
+],
+"popularity": 1.870459
+},
+{
+"id": 478,
+"title": "mini pink jewellery necklace",
+"tokens": [
+"jewellery",
+"mini",
+"necklace",
+"pink"
+],
+"popularity": 0.511546
+},
+{
+"id": 479,
+"title": "soft white necklace",
+"tokens": [
+"necklace",
+"soft",
+"white"
+],
+"popularity": 2.739938
+},
+{
+"id": 480,
+"title": "classic red jewellery necklace",
+"tokens": [
+"classic",
+"jewellery",
+"necklace",
+"red"
+],
+"popularity": 0.160234
+},
+{
+"id": 481,
+"title": "premium navy necklace",
+"tokens": [
+"navy",
+"necklace",
+"premium"
+],
+"popularity": 1.004324
+},
+{
+"id": 482,
+"title": "compact blue necklace",
+"tokens": [
+"blue",
+"compact",
+"necklace"
+],
+"popularity": 0.837257
+},
+{
+"id": 483,
+"title": "modern grey necklace",
+"tokens": [
+"grey",
+"modern",
+"necklace"
+],
+"popularity": 0.433431
+},
+{
+"id": 484,
+"title": "slim white necklace",
+"tokens": [
+"necklace",
+"slim",
+"white"
+],
+"popularity": 0.668221
+},
+{
+"id": 485,
+"title": "vintage pink necklace",
+"tokens": [
+"necklace",
+"pink",
+"vintage"
+],
+"popularity": 2.136017
+},
+{
+"id": 486,
+"title": "deluxe grey necklace",
+"tokens": [
+"deluxe",
+"grey",
+"necklace"
+],
+"popularity": 1.382216
+},
+{
+"id": 487,
+"title": "slim green necklace",
+"tokens": [
+"green",
+"necklace",
+"slim"
+],
+"popularity": 0.754264
+},
+{
+"id": 488,
+"title": "premium red jewellery necklace",
+"tokens": [
+"jewellery",
+"necklace",
+"premium",
+"red"
+],
+"popularity": 0.774428
+},
+{
+"id": 489,
+"title": "premium pink dress",
+"tokens": [
+"dress",
+"pink",
+"premium"
+],
+"popularity": 0.922378
+},
+{
+"id": 490,
+"title": "deluxe white dress",
+"tokens": [
+"deluxe",
+"dress",
+"white"
+],
+"popularity": 2.064157
+},
+{
+"id": 491,
+"title": "compact navy dress",
+"tokens": [
+"compact",
+"dress",
+"navy"
+],
+"popularity": 0.938551
+},
+{
+"id": 492,
+"title": "premium pink dress",
+"tokens": [
+"dress",
+"pink",
+"premium"
+],
+"popularity": 0.894807
+},
+{
+"id": 493,
+"title": "modern black dress",
+"tokens": [
+"black",
+"dress",
+"modern"
+],
+"popularity": 0.588365
+},
+{
+"id": 494,
+"title": "essential white dress",
+"tokens": [
+"dress",
+"essential",
+"white"
+],
+"popularity": 1.382749
+},
+{
+"id": 495,
+"title": "vintage beige dress",
+"tokens": [
+"beige",
+"dress",
+"vintage"
+],
+"popularity": 0.844122
+},
+{
+"id": 496,
+"title": "vintage brown dress",
+"tokens": [
+"brown",
+"dress",
+"vintage"
+],
+"popularity": 8.076195
+},
+{
+"id": 497,
+"title": "modern black dress",
+"tokens": [
+"black",
+"dress",
+"modern"
+],
+"popularity": 1.160128
+},
+{
+"id": 498,
+"title": "premium brown dress",
+"tokens": [
+"brown",
+"dress",
+"premium"
+],
+"popularity": 0.820804
+},
+{
+"id": 499,
+"title": "premium beige dress",
+"tokens": [
+"beige",
+"dress",
+"premium"
+],
+"popularity": 1.473743
+},
+{
+"id": 500,
+"title": "vintage red dress",
+"tokens": [
+"dress",
+"red",
+"vintage"
+],
+"popularity": 0.418694
+},
+{
+"id": 501,
+"title": "essential white dress",
+"tokens": [
+"dress",
+"essential",
+"white"
+],
+"popularity": 1.313753
+},
+{
+"id": 502,
+"title": "deluxe red dress",
+"tokens": [
+"deluxe",
+"dress",
+"red"
+],
+"popularity": 0.884235
+},
+{
+"id": 503,
+"title": "everyday red dress",
+"tokens": [
+"dress",
+"everyday",
+"red"
+],
+"popularity": 3.481002
+},
+{
+"id": 504,
+"title": "classic grey dress",
+"tokens": [
+"classic",
+"dress",
+"grey"
+],
+"popularity": 2.052924
+},
+{
+"id": 505,
+"title": "deluxe red dress",
+"tokens": [
+"deluxe",
+"dress",
+"red"
+],
+"popularity": 0.729911
+},
+{
+"id": 506,
+"title": "deluxe pink dress",
+"tokens": [
+"deluxe",
+"dress",
+"pink"
+],
+"popularity": 1.897982
+},
+{
+"id": 507,
+"title": "classic navy dress",
+"tokens": [
+"classic",
+"dress",
+"navy"
+],
+"popularity": 3.746838
+},
+{
+"id": 508,
+"title": "modern beige dress",
+"tokens": [
+"beige",
+"dress",
+"modern"
+],
+"popularity": 1.697757
+},
+{
+"id": 509,
+"title": "essential navy dress",
+"tokens": [
+"dress",
+"essential",
+"navy"
+],
+"popularity": 0.162422
+},
+{
+"id": 510,
+"title": "modern white dress",
+"tokens": [
+"dress",
+"modern",
+"white"
+],
+"popularity": 5.964612
+},
+{
+"id": 511,
+"title": "essential brown dress",
+"tokens": [
+"brown",
+"dress",
+"essential"
+],
+"popularity": 0.250715
+},
+{
+"id": 512,
+"title": "eco red dress",
+"tokens": [
+"dress",
+"eco",
+"red"
+],
+"popularity": 1.44617
+},
+{
+"id": 513,
+"title": "deluxe navy dress",
+"tokens": [
+"deluxe",
+"dress",
+"navy"
+],
+"popularity": 4.382797
+},
+{
+"id": 514,
+"title": "essential blue gown",
+"tokens": [
+"blue",
+"essential",
+"gown"
+],
+"popularity": 0.321106
+},
+{
+"id": 515,
+"title": "classic grey gown",
+"tokens": [
+"classic",
+"gown",
+"grey"
+],
+"popularity": 0.109634
+},
+{
+"id": 516,
+"title": "vintage beige gown",
+"tokens": [
+"beige",
+"gown",
+"vintage"
+],
+"popularity": 0.444639
+},
+{
+"id": 517,
+"title": "mini white gown",
+"tokens": [
+"gown",
+"mini",
+"white"
+],
+"popularity": 0.877713
+},
+{
+"id": 518,
+"title": "essential pink gown",
+"tokens": [
+"essential",
+"gown",
+"pink"
+],
+"popularity": 1.437965
+},
+{
+"id": 519,
+"title": "slim pink dress gown",
+"tokens": [
+"dress",
+"gown",
+"pink",
+"slim"
+],
+"popularity": 0.381569
+},
+{
+"id": 520,
+"title": "everyday red dress gown",
+"tokens": [
+"dress",
+"everyday",
+"gown",
+"red"
+],
+"popularity": 0.652525
+},
+{
+"id": 521,
+"title": "essential navy gown",
+"tokens": [
+"essential",
+"gown",
+"navy"
+],
+"popularity": 0.76545
+},
+{
+"id": 522,
+"title": "slim beige gown",
+"tokens": [
+"beige",
+"gown",
+"slim"
+],
+"popularity": 1.583599
+},
+{
+"id": 523,
+"title": "premium green gown",
+"tokens": [
+"gown",
+"green",
+"premium"
+],
+"popularity": 1.857658
+},
+{
+"id": 524,
+"title": "premium navy dress gown",
+"tokens": [
+"dress",
+"gown",
+"navy",
+"premium"
+],
+"popularity": 0.531476
+},
+{
+"id": 525,
+"title": "essential navy gown",
+"tokens": [
+"essential",
+"gown",
+"navy"
+],
+"popularity": 8.350257
+},
+{
+"id": 526,
+"title": "compact pink light",
+"tokens": [
+"compact",
+"light",
+"pink"
+],
+"popularity": 0.17555
+},
+{
+"id": 527,
+"title": "eco beige light",
+"tokens": [
+"beige",
+"eco",
+"light"
+],
+"popularity": 0.205316
+},
+{
+"id": 528,
+"title": "soft black light",
+"tokens": [
+"black",
+"light",
+"soft"
+],
+"popularity": 0.831398
+},
+{
+"id": 529,
+"title": "everyday green light",
+"tokens": [
+"everyday",
+"green",
+"light"
+],
+"popularity": 0.452503
+},
+{
+"id": 530,
+"title": "eco beige light",
+"tokens": [
+"beige",
+"eco",
+"light"
+],
+"popularity": 2.142853
+},
+{
+"id": 531,
+"title": "essential navy light",
+"tokens": [
+"essential",
+"light",
+"navy"
+],
+"popularity": 2.665
+},
+{
+"id": 532,
+"title": "soft white light",
+"tokens": [
+"light",
+"soft",
+"white"
+],
+"popularity": 9.808525
+},
+{
+"id": 533,
+"title": "premium beige light",
+"tokens": [
+"beige",
+"light",
+"premium"
+],
+"popularity": 3.177654
+},
+{
+"id": 534,
+"title": "essential blue light",
+"tokens": [
+"blue",
+"essential",
+"light"
+],
+"popularity": 1.070807
+},
+{
+"id": 535,
+"title": "mini grey light",
+"tokens": [
+"grey",
+"light",
+"mini"
+],
+"popularity": 3.285198
+},
+{
+"id": 536,
+"title": "classic black light lamp",
+"tokens": [
+"black",
+"classic",
+"lamp",
+"light"
+],
+"popularity": 0.328021
+},
+{
+"id": 537,
+"title": "eco black light lamp",
+"tokens": [
+"black",
+"eco",
+"lamp",
+"light"
+],
+"popularity": 0.565167
+},
+{
+"id": 538,
+"title": "classic pink lamp",
+"tokens": [
+"classic",
+"lamp",
+"pink"
+],
+"popularity": 2.24398
+},
+{
+"id": 539,
+"title": "everyday grey lamp",
+"tokens": [
+"everyday",
+"grey",
+"lamp"
+],
+"popularity": 0.944594
+},
+{
+"id": 540,
+"title": "compact red lamp",
+"tokens": [
+"compact",
+"lamp",
+"red"
+],
+"popularity": 1.203766
+},
+{
+"id": 541,
+"title": "compact beige lamp",
+"tokens": [
+"beige",
+"compact",
+"lamp"
+],
+"popularity": 0.190011
+},
+{
+"id": 542,
+"title": "everyday brown light lamp",
+"tokens": [
+"brown",
+"everyday",
+"lamp",
+"light"
+],
+"popularity": 0.558679
+},
+{
+"id": 543,
+"title": "everyday black lamp",
+"tokens": [
+"black",
+"everyday",
+"lamp"
+],
+"popularity": 7.107296
+},
+{
+"id": 544,
+"title": "eco pink light lamp",
+"tokens": [
+"eco",
+"lamp",
+"light",
+"pink"
+],
+"popularity": 0.374515
+},
+{
+"id": 545,
+"title": "eco black light lamp",
+"tokens": [
+"black",
+"eco",
+"lamp",
+"light"
+],
+"popularity": 0.361822
+},
+{
+"id": 546,
+"title": "deluxe brown light lamp",
+"tokens": [
+"brown",
+"deluxe",
+"lamp",
+"light"
+],
+"popularity": 0.34981
+},
+{
+"id": 547,
+"title": "mini black lamp",
+"tokens": [
+"black",
+"lamp",
+"mini"
+],
+"popularity": 1.375212
+},
+{
+"id": 548,
+"title": "everyday red lamp",
+"tokens": [
+"everyday",
+"lamp",
+"red"
+],
+"popularity": 0.119854
+},
+{
+"id": 549,
+"title": "mini brown light lamp",
+"tokens": [
+"brown",
+"lamp",
+"light",
+"mini"
+],
+"popularity": 1.941497
+},
+{
+"id": 550,
+"title": "eco brown lamp",
+"tokens": [
+"brown",
+"eco",
+"lamp"
+],
+"popularity": 1.82216
+},
+{
+"id": 551,
+"title": "eco green light lamp",
+"tokens": [
+"eco",
+"green",
+"lamp",
+"light"
+],
+"popularity": 1.052291
+},
+{
+"id": 552,
+"title": "essential navy lamp",
+"tokens": [
+"essential",
+"lamp",
+"navy"
+],
+"popularity": 2.61645
+},
+{
+"id": 553,
+"title": "modern green lamp",
+"tokens": [
+"green",
+"lamp",
+"modern"
+],
+"popularity": 4.445775
+},
+{
+"id": 554,
+"title": "eco blue lamp",
+"tokens": [
+"blue",
+"eco",
+"lamp"
+],
+"popularity": 0.282925
+},
+{
+"id": 555,
+"title": "modern beige light lamp",
+"tokens": [
+"beige",
+"lamp",
+"light",
+"modern"
+],
+"popularity": 1.013192
+},
+{
+"id": 556,
+"title": "modern red bed",
+"tokens": [
+"bed",
+"modern",
+"red"
+],
+"popularity": 3.05562
+},
+{
+"id": 557,
+"title": "deluxe blue bed",
+"tokens": [
+"bed",
+"blue",
+"deluxe"
+],
+"popularity": 0.358074
+},
+{
+"id": 558,
+"title": "essential brown bed",
+"tokens": [
+"bed",
+"brown",
+"essential"
+],
+"popularity": 5.878687
+},
+{
+"id": 559,
+"title": "eco blue bed",
+"tokens": [
+"bed",
+"blue",
+"eco"
+],
+"popularity": 0.17217
+},
+{
+"id": 560,
+"title": "mini pink bed",
+"tokens": [
+"bed",
+"mini",
+"pink"
+],
+"popularity": 3.170748
+},
+{
+"id": 561,
+"title": "mini red bed",
+"tokens": [
+"bed",
+"mini",
+"red"
+],
+"popularity": 1.647916
+},
+{
+"id": 562,
+"title": "everyday blue bed",
+"tokens": [
+"bed",
+"blue",
+"everyday"
+],
+"popularity": 0.522317
+},
+{
+"id": 563,
+"title": "essential navy bed",
+"tokens": [
+"bed",
+"essential",
+"navy"
+],
+"popularity": 1.602099
+},
+{
+"id": 564,
+"title": "deluxe grey bed",
+"tokens": [
+"bed",
+"deluxe",
+"grey"
+],
+"popularity": 2.311866
+},
+{
+"id": 565,
+"title": "premium beige bed",
+"tokens": [
+"bed",
+"beige",
+"premium"
+],
+"popularity": 1.187093
+},
+{
+"id": 566,
+"title": "vintage blue bed",
+"tokens": [
+"bed",
+"blue",
+"vintage"
+],
+"popularity": 1.499347
+},
+{
+"id": 567,
+"title": "essential pink bed",
+"tokens": [
+"bed",
+"essential",
+"pink"
+],
+"popularity": 2.17736
+},
+{
+"id": 568,
+"title": "deluxe blue bed",
+"tokens": [
+"bed",
+"blue",
+"deluxe"
+],
+"popularity": 2.977447
+},
+{
+"id": 569,
+"title": "soft blue bed",
+"tokens": [
+"bed",
+"blue",
+"soft"
+],
+"popularity": 0.940441
+},
+{
+"id": 570,
+"title": "everyday black bed",
+"tokens": [
+"bed",
+"black",
+"everyday"
+],
+"popularity": 0.682247
+},
+{
+"id": 571,
+"title": "essential white bed",
+"tokens": [
+"bed",
+"essential",
+"white"
+],
+"popularity": 0.919686
+},
+{
+"id": 572,
+"title": "compact grey bed",
+"tokens": [
+"bed",
+"compact",
+"grey"
+],
+"popularity": 2.452839
+},
+{
+"id": 573,
+"title": "mini blue bed",
+"tokens": [
+"bed",
+"blue",
+"mini"
+],
+"popularity": 1.01753
+},
+{
+"id": 574,
+"title": "deluxe red bed",
+"tokens": [
+"bed",
+"deluxe",
+"red"
+],
+"popularity": 0.273656
+},
+{
+"id": 575,
+"title": "eco white bed",
+"tokens": [
+"bed",
+"eco",
+"white"
+],
+"popularity": 0.563139
+},
+{
+"id": 576,
+"title": "modern green bed",
+"tokens": [
+"bed",
+"green",
+"modern"
+],
+"popularity": 2.495133
+},
+{
+"id": 577,
+"title": "mini navy bed",
+"tokens": [
+"bed",
+"mini",
+"navy"
+],
+"popularity": 5.976903
+},
+{
+"id": 578,
+"title": "premium white bed",
+"tokens": [
+"bed",
+"premium",
+"white"
+],
+"popularity": 0.868539
+},
+{
+"id": 579,
+"title": "premium green bed",
+"tokens": [
+"bed",
+"green",
+"premium"
+],
+"popularity": 1.55588
+},
+{
+"id": 580,
+"title": "vintage pink bed",
+"tokens": [
+"bed",
+"pink",
+"vintage"
+],
+"popularity": 0.961615
+},
+{
+"id": 581,
+"title": "slim brown bed",
+"tokens": [
+"bed",
+"brown",
+"slim"
+],
+"popularity": 1.187661
+},
+{
+"id": 582,
+"title": "compact white bed",
+"tokens": [
+"bed",
+"compact",
+"white"
+],
+"popularity": 2.865931
+},
+{
+"id": 583,
+"title": "essential grey bed",
+"tokens": [
+"bed",
+"essential",
+"grey"
+],
+"popularity": 0.965456
+},
+{
+"id": 584,
+"title": "eco white bed bunkbed",
+"tokens": [
+"bed",
+"bunkbed",
+"eco",
+"white"
+],
+"popularity": 6.217533
+},
+{
+"id": 585,
+"title": "soft green bunkbed",
+"tokens": [
+"bunkbed",
+"green",
+"soft"
+],
+"popularity": 0.655758
+},
+{
+"id": 586,
+"title": "eco brown bed bunkbed",
+"tokens": [
+"bed",
+"brown",
+"bunkbed",
+"eco"
+],
+"popularity": 5.083571
+},
+{
+"id": 587,
+"title": "essential navy bunkbed",
+"tokens": [
+"bunkbed",
+"essential",
+"navy"
+],
+"popularity": 1.264239
+},
+{
+"id": 588,
+"title": "slim grey bed bunkbed",
+"tokens": [
+"bed",
+"bunkbed",
+"grey",
+"slim"
+],
+"popularity": 0.645844
+},
+{
+"id": 589,
+"title": "slim red bunkbed",
+"tokens": [
+"bunkbed",
+"red",
+"slim"
+],
+"popularity": 1.222732
+},
+{
+"id": 590,
+"title": "vintage white bunkbed",
+"tokens": [
+"bunkbed",
+"vintage",
+"white"
+],
+"popularity": 0.736825
+},
+{
+"id": 591,
+"title": "mini beige bunkbed",
+"tokens": [
+"beige",
+"bunkbed",
+"mini"
+],
+"popularity": 0.938229
+},
+{
+"id": 592,
+"title": "vintage beige bunkbed",
+"tokens": [
+"beige",
+"bunkbed",
+"vintage"
+],
+"popularity": 2.073871
+},
+{
+"id": 593,
+"title": "mini black bunkbed",
+"tokens": [
+"black",
+"bunkbed",
+"mini"
+],
+"popularity": 0.067842
+},
+{
+"id": 594,
+"title": "vintage green bed bunkbed",
+"tokens": [
+"bed",
+"bunkbed",
+"green",
+"vintage"
+],
+"popularity": 0.929408
+},
+{
+"id": 595,
+"title": "premium blue bunkbed",
+"tokens": [
+"blue",
+"bunkbed",
+"premium"
+],
+"popularity": 1.361311
+},
+{
+"id": 596,
+"title": "deluxe grey bunkbed",
+"tokens": [
+"bunkbed",
+"deluxe",
+"grey"
+],
+"popularity": 0.152396
+},
+{
+"id": 597,
+"title": "eco navy bed bunkbed",
+"tokens": [
+"bed",
+"bunkbed",
+"eco",
+"navy"
+],
+"popularity": 1.348617
+},
+{
+"id": 598,
+"title": "essential beige bunkbed",
+"tokens": [
+"beige",
+"bunkbed",
+"essential"
+],
+"popularity": 0.365883
+},
+{
+"id": 599,
+"title": "modern brown bunkbed",
+"tokens": [
+"brown",
+"bunkbed",
+"modern"
+],
+"popularity": 0.447595
+},
+{
+"id": 600,
+"title": "classic brown bunkbed",
+"tokens": [
+"brown",
+"bunkbed",
+"classic"
+],
+"popularity": 0.66751
+},
+{
+"id": 601,
+"title": "essential pink bed bunkbed",
+"tokens": [
+"bed",
+"bunkbed",
+"essential",
+"pink"
+],
+"popularity": 1.688323
+},
+{
+"id": 602,
+"title": "premium brown bed bunkbed",
+"tokens": [
+"bed",
+"brown",
+"bunkbed",
+"premium"
+],
+"popularity": 2.885888
+},
+{
+"id": 603,
+"title": "vintage brown bunkbed",
+"tokens": [
+"brown",
+"bunkbed",
+"vintage"
+],
+"popularity": 4.888227
+},
+{
+"id": 604,
+"title": "vintage pink bunkbed",
+"tokens": [
+"bunkbed",
+"pink",
+"vintage"
+],
+"popularity": 0.293407
+},
+{
+"id": 605,
+"title": "classic white bed bunkbed",
+"tokens": [
+"bed",
+"bunkbed",
+"classic",
+"white"
+],
+"popularity": 5.511779
+},
+{
+"id": 606,
+"title": "premium beige bunkbed",
+"tokens": [
+"beige",
+"bunkbed",
+"premium"
+],
+"popularity": 1.880701
+},
+{
+"id": 607,
+"title": "slim red bunkbed",
+"tokens": [
+"bunkbed",
+"red",
+"slim"
+],
+"popularity": 0.379072
+},
+{
+"id": 608,
+"title": "soft black bed bunkbed",
+"tokens": [
+"bed",
+"black",
+"bunkbed",
+"soft"
+],
+"popularity": 0.345234
+},
+{
+"id": 609,
+"title": "premium black bag",
+"tokens": [
+"bag",
+"black",
+"premium"
+],
+"popularity": 0.33784
+},
+{
+"id": 610,
+"title": "compact black bag",
+"tokens": [
+"bag",
+"black",
+"compact"
+],
+"popularity": 2.12427
+},
+{
+"id": 611,
+"title": "soft white bag",
+"tokens": [
+"bag",
+"soft",
+"white"
+],
+"popularity": 0.855852
+},
+{
+"id": 612,
+"title": "essential navy bag",
+"tokens": [
+"bag",
+"essential",
+"navy"
+],
+"popularity": 1.967314
+},
+{
+"id": 613,
+"title": "soft pink bag",
+"tokens": [
+"bag",
+"pink",
+"soft"
+],
+"popularity": 1.69067
+},
+{
+"id": 614,
+"title": "everyday navy bag",
+"tokens": [
+"bag",
+"everyday",
+"navy"
+],
+"popularity": 0.929512
+},
+{
+"id": 615,
+"title": "classic red bag",
+"tokens": [
+"bag",
+"classic",
+"red"
+],
+"popularity": 2.435148
+},
+{
+"id": 616,
+"title": "everyday grey bag",
+"tokens": [
+"bag",
+"everyday",
+"grey"
+],
+"popularity": 1.143123
+},
+{
+"id": 617,
+"title": "classic blue bag",
+"tokens": [
+"bag",
+"blue",
+"classic"
+],
+"popularity": 0.693909
+},
+{
+"id": 618,
+"title": "compact navy bag",
+"tokens": [
+"bag",
+"compact",
+"navy"
+],
+"popularity": 0.880371
+},
+{
+"id": 619,
+"title": "eco blue bag",
+"tokens": [
+"bag",
+"blue",
+"eco"
+],
+"popularity": 2.595855
+},
+{
+"id": 620,
+"title": "slim brown bag",
+"tokens": [
+"bag",
+"brown",
+"slim"
+],
+"popularity": 0.360779
+},
+{
+"id": 621,
+"title": "slim brown bag",
+"tokens": [
+"bag",
+"brown",
+"slim"
+],
+"popularity": 2.108133
+},
+{
+"id": 622,
+"title": "deluxe green bag",
+"tokens": [
+"bag",
+"deluxe",
+"green"
+],
+"popularity": 3.209319
+},
+{
+"id": 623,
+"title": "essential blue satchel",
+"tokens": [
+"blue",
+"essential",
+"satchel"
+],
+"popularity": 0.281706
+},
+{
+"id": 624,
+"title": "mini red bag satchel",
+"tokens": [
+"bag",
+"mini",
+"red",
+"satchel"
+],
+"popularity": 1.643105
+},
+{
+"id": 625,
+"title": "compact green bag satchel",
+"tokens": [
+"bag",
+"compact",
+"green",
+"satchel"
+],
+"popularity": 2.018275
+},
+{
+"id": 626,
+"title": "deluxe pink bag satchel",
+"tokens": [
+"bag",
+"deluxe",
+"pink",
+"satchel"
+],
+"popularity": 0.961374
+},
+{
+"id": 627,
+"title": "mini brown satchel",
+"tokens": [
+"brown",
+"mini",
+"satchel"
+],
+"popularity": 6.050476
+},
+{
+"id": 628,
+"title": "everyday red bag satchel",
+"tokens": [
+"bag",
+"everyday",
+"red",
+"satchel"
+],
+"popularity": 1.436514
+},
+{
+"id": 629,
+"title": "mini blue bag satchel",
+"tokens": [
+"bag",
+"blue",
+"mini",
+"satchel"
+],
+"popularity": 0.485272
+},
+{
+"id": 630,
+"title": "classic pink satchel",
+"tokens": [
+"classic",
+"pink",
+"satchel"
+],
+"popularity": 1.45828
+},
+{
+"id": 631,
+"title": "mini grey satchel",
+"tokens": [
+"grey",
+"mini",
+"satchel"
+],
+"popularity": 0.789437
+},
+{
+"id": 632,
+"title": "modern navy bag satchel",
+"tokens": [
+"bag",
+"modern",
+"navy",
+"satchel"
+],
+"popularity": 1.459492
+},
+{
+"id": 633,
+"title": "modern grey satchel",
+"tokens": [
+"grey",
+"modern",
+"satchel"
+],
+"popularity": 0.98386
+},
+{
+"id": 634,
+"title": "classic grey satchel",
+"tokens": [
+"classic",
+"grey",
+"satchel"
+],
+"popularity": 10.389101
+},
+{
+"id": 635,
+"title": "everyday blue bag satchel",
+"tokens": [
+"bag",
+"blue",
+"everyday",
+"satchel"
+],
+"popularity": 3.385716
+},
+{
+"id": 636,
+"title": "classic blue satchel",
+"tokens": [
+"blue",
+"classic",
+"satchel"
+],
+"popularity": 1.846034
+},
+{
+"id": 637,
+"title": "premium grey satchel",
+"tokens": [
+"grey",
+"premium",
+"satchel"
+],
+"popularity": 0.451389
+},
+{
+"id": 638,
+"title": "classic grey bag satchel",
+"tokens": [
+"bag",
+"classic",
+"grey",
+"satchel"
+],
+"popularity": 0.113391
+},
+{
+"id": 639,
+"title": "soft green shoes",
+"tokens": [
+"green",
+"shoes",
+"soft"
+],
+"popularity": 1.605947
+},
+{
+"id": 640,
+"title": "essential brown shoes",
+"tokens": [
+"brown",
+"essential",
+"shoes"
+],
+"popularity": 3.439151
+},
+{
+"id": 641,
+"title": "classic beige shoes",
+"tokens": [
+"beige",
+"classic",
+"shoes"
+],
+"popularity": 0.95578
+},
+{
+"id": 642,
+"title": "compact blue shoes",
+"tokens": [
+"blue",
+"compact",
+"shoes"
+],
+"popularity": 0.384997
+},
+{
+"id": 643,
+"title": "eco pink shoes",
+"tokens": [
+"eco",
+"pink",
+"shoes"
+],
+"popularity": 0.755785
+},
+{
+"id": 644,
+"title": "eco green shoes",
+"tokens": [
+"eco",
+"green",
+"shoes"
+],
+"popularity": 5.009359
+},
+{
+"id": 645,
+"title": "premium navy shoes",
+"tokens": [
+"navy",
+"premium",
+"shoes"
+],
+"popularity": 0.698433
+},
+{
+"id": 646,
+"title": "compact beige shoes",
+"tokens": [
+"beige",
+"compact",
+"shoes"
+],
+"popularity": 0.159669
+},
+{
+"id": 647,
+"title": "deluxe grey shoes",
+"tokens": [
+"deluxe",
+"grey",
+"shoes"
+],
+"popularity": 0.594159
+},
+{
+"id": 648,
+"title": "premium white shoes",
+"tokens": [
+"premium",
+"shoes",
+"white"
+],
+"popularity": 0.182168
+},
+{
+"id": 649,
+"title": "soft blue shoes",
+"tokens": [
+"blue",
+"shoes",
+"soft"
+],
+"popularity": 6.316152
+},
+{
+"id": 650,
+"title": "everyday green shoes",
+"tokens": [
+"everyday",
+"green",
+"shoes"
+],
+"popularity": 0.851212
+},
+{
+"id": 651,
+"title": "vintage beige shoes",
+"tokens": [
+"beige",
+"shoes",
+"vintage"
+],
+"popularity": 1.612057
+},
+{
+"id": 652,
+"title": "classic white shoes",
+"tokens": [
+"classic",
+"shoes",
+"white"
+],
+"popularity": 5.920036
+},
+{
+"id": 653,
+"title": "soft grey shoes",
+"tokens": [
+"grey",
+"shoes",
+"soft"
+],
+"popularity": 0.142802
+},
+{
+"id": 654,
+"title": "eco pink shoes",
+"tokens": [
+"eco",
+"pink",
+"shoes"
+],
+"popularity": 0.103862
+},
+{
+"id": 655,
+"title": "deluxe green shoes",
+"tokens": [
+"deluxe",
+"green",
+"shoes"
+],
+"popularity": 1.306429
+},
+{
+"id": 656,
+"title": "essential grey shoes",
+"tokens": [
+"essential",
+"grey",
+"shoes"
+],
+"popularity": 2.641589
+},
+{
+"id": 657,
+"title": "modern pink shoes",
+"tokens": [
+"modern",
+"pink",
+"shoes"
+],
+"popularity": 1.274918
+},
+{
+"id": 658,
+"title": "compact pink shoes",
+"tokens": [
+"compact",
+"pink",
+"shoes"
+],
+"popularity": 0.13146
+},
+{
+"id": 659,
+"title": "vintage green shoes",
+"tokens": [
+"green",
+"shoes",
+"vintage"
+],
+"popularity": 0.779392
+},
+{
+"id": 660,
+"title": "vintage grey shoes",
+"tokens": [
+"grey",
+"shoes",
+"vintage"
+],
+"popularity": 1.081208
+},
+{
+"id": 661,
+"title": "modern grey shoes",
+"tokens": [
+"grey",
+"modern",
+"shoes"
+],
+"popularity": 0.933192
+},
+{
+"id": 662,
+"title": "everyday grey boots",
+"tokens": [
+"boots",
+"everyday",
+"grey"
+],
+"popularity": 0.648704
+},
+{
+"id": 663,
+"title": "deluxe brown boots",
+"tokens": [
+"boots",
+"brown",
+"deluxe"
+],
+"popularity": 1.766694
+},
+{
+"id": 664,
+"title": "mini blue boots",
+"tokens": [
+"blue",
+"boots",
+"mini"
+],
+"popularity": 3.540021
+},
+{
+"id": 665,
+"title": "deluxe blue boots",
+"tokens": [
+"blue",
+"boots",
+"deluxe"
+],
+"popularity": 1.355928
+},
+{
+"id": 666,
+"title": "everyday black boots",
+"tokens": [
+"black",
+"boots",
+"everyday"
+],
+"popularity": 1.100127
+},
+{
+"id": 667,
+"title": "mini beige boots",
+"tokens": [
+"beige",
+"boots",
+"mini"
+],
+"popularity": 0.480749
+},
+{
+"id": 668,
+"title": "mini grey shoes boots",
+"tokens": [
+"boots",
+"grey",
+"mini",
+"shoes"
+],
+"popularity": 0.793255
+},
+{
+"id": 669,
+"title": "eco beige boots",
+"tokens": [
+"beige",
+"boots",
+"eco"
+],
+"popularity": 0.467756
+},
+{
+"id": 670,
+"title": "mini brown boots",
+"tokens": [
+"boots",
+"brown",
+"mini"
+],
+"popularity": 0.558292
+},
+{
+"id": 671,
+"title": "essential pink boots",
+"tokens": [
+"boots",
+"essential",
+"pink"
+],
+"popularity": 1.679636
+},
+{
+"id": 672,
+"title": "soft black boots",
+"tokens": [
+"black",
+"boots",
+"soft"
+],
+"popularity": 0.541893
+},
+{
+"id": 673,
+"title": "premium pink boots",
+"tokens": [
+"boots",
+"pink",
+"premium"
+],
+"popularity": 0.510259
+},
+{
+"id": 674,
+"title": "mini red hat",
+"tokens": [
+"hat",
+"mini",
+"red"
+],
+"popularity": 0.922228
+},
+{
+"id": 675,
+"title": "deluxe green hat",
+"tokens": [
+"deluxe",
+"green",
+"hat"
+],
+"popularity": 3.170648
+},
+{
+"id": 676,
+"title": "soft grey hat",
+"tokens": [
+"grey",
+"hat",
+"soft"
+],
+"popularity": 0.306578
+},
+{
+"id": 677,
+"title": "compact red hat",
+"tokens": [
+"compact",
+"hat",
+"red"
+],
+"popularity": 0.863346
+},
+{
+"id": 678,
+"title": "classic green hat",
+"tokens": [
+"classic",
+"green",
+"hat"
+],
+"popularity": 0.806049
+},
+{
+"id": 679,
+"title": "eco navy hat",
+"tokens": [
+"eco",
+"hat",
+"navy"
+],
+"popularity": 2.353308
+},
+{
+"id": 680,
+"title": "mini grey hat",
+"tokens": [
+"grey",
+"hat",
+"mini"
+],
+"popularity": 0.316051
+},
+{
+"id": 681,
+"title": "compact navy hat",
+"tokens": [
+"compact",
+"hat",
+"navy"
+],
+"popularity": 2.073328
+},
+{
+"id": 682,
+"title": "everyday red hat",
+"tokens": [
+"everyday",
+"hat",
+"red"
+],
+"popularity": 2.238258
+},
+{
+"id": 683,
+"title": "essential white hat",
+"tokens": [
+"essential",
+"hat",
+"white"
+],
+"popularity": 1.129132
+},
+{
+"id": 684,
+"title": "everyday green hat",
+"tokens": [
+"everyday",
+"green",
+"hat"
+],
+"popularity": 0.781618
+},
+{
+"id": 685,
+"title": "essential pink hat",
+"tokens": [
+"essential",
+"hat",
+"pink"
+],
+"popularity": 1.119488
+},
+{
+"id": 686,
+"title": "eco beige hat",
+"tokens": [
+"beige",
+"eco",
+"hat"
+],
+"popularity": 0.190247
+},
+{
+"id": 687,
+"title": "soft green hat",
+"tokens": [
+"green",
+"hat",
+"soft"
+],
+"popularity": 1.614041
+},
+{
+"id": 688,
+"title": "vintage brown hat",
+"tokens": [
+"brown",
+"hat",
+"vintage"
+],
+"popularity": 0.144845
+},
+{
+"id": 689,
+"title": "eco white hat",
+"tokens": [
+"eco",
+"hat",
+"white"
+],
+"popularity": 0.544726
+},
+{
+"id": 690,
+"title": "deluxe navy hat",
+"tokens": [
+"deluxe",
+"hat",
+"navy"
+],
+"popularity": 3.003283
+},
+{
+"id": 691,
+"title": "essential navy hat",
+"tokens": [
+"essential",
+"hat",
+"navy"
+],
+"popularity": 1.895763
+},
+{
+"id": 692,
+"title": "vintage grey hat",
+"tokens": [
+"grey",
+"hat",
+"vintage"
+],
+"popularity": 0.468408
+},
+{
+"id": 693,
+"title": "vintage brown hat",
+"tokens": [
+"brown",
+"hat",
+"vintage"
+],
+"popularity": 2.43007
+},
+{
+"id": 694,
+"title": "slim beige hat",
+"tokens": [
+"beige",
+"hat",
+"slim"
+],
+"popularity": 0.303593
+},
+{
+"id": 695,
+"title": "eco brown hat",
+"tokens": [
+"brown",
+"eco",
+"hat"
+],
+"popularity": 0.968304
+},
+{
+"id": 696,
+"title": "everyday navy hat",
+"tokens": [
+"everyday",
+"hat",
+"navy"
+],
+"popularity": 4.957355
+},
+{
+"id": 697,
+"title": "deluxe blue hat",
+"tokens": [
+"blue",
+"deluxe",
+"hat"
+],
+"popularity": 0.26888
+},
+{
+"id": 698,
+"title": "vintage brown hat",
+"tokens": [
+"brown",
+"hat",
+"vintage"
+],
+"popularity": 0.522814
+},
+{
+"id": 699,
+"title": "classic grey hat",
+"tokens": [
+"classic",
+"grey",
+"hat"
+],
+"popularity": 0.501861
+},
+{
+"id": 700,
+"title": "essential black hat",
+"tokens": [
+"black",
+"essential",
+"hat"
+],
+"popularity": 1.102293
+},
+{
+"id": 701,
+"title": "modern black hat",
+"tokens": [
+"black",
+"hat",
+"modern"
+],
+"popularity": 0.967101
+},
+{
+"id": 702,
+"title": "modern navy cap",
+"tokens": [
+"cap",
+"modern",
+"navy"
+],
+"popularity": 13.603282
+},
+{
+"id": 703,
+"title": "everyday grey hat cap",
+"tokens": [
+"cap",
+"everyday",
+"grey",
+"hat"
+],
+"popularity": 12.720521
+},
+{
+"id": 704,
+"title": "deluxe black cap",
+"tokens": [
+"black",
+"cap",
+"deluxe"
+],
+"popularity": 0.163314
+},
+{
+"id": 705,
+"title": "slim red cap",
+"tokens": [
+"cap",
+"red",
+"slim"
+],
+"popularity": 1.541411
+},
+{
+"id": 706,
+"title": "mini white cap",
+"tokens": [
+"cap",
+"mini",
+"white"
+],
+"popularity": 1.332721
+},
+{
+"id": 707,
+"title": "vintage black cap",
+"tokens": [
+"black",
+"cap",
+"vintage"
+],
+"popularity": 0.791589
+},
+{
+"id": 708,
+"title": "modern blue cap",
+"tokens": [
+"blue",
+"cap",
+"modern"
+],
+"popularity": 2.183165
+},
+{
+"id": 709,
+"title": "mini brown hat cap",
+"tokens": [
+"brown",
+"cap",
+"hat",
+"mini"
+],
+"popularity": 1.170336
+},
+{
+"id": 710,
+"title": "compact black cap",
+"tokens": [
+"black",
+"cap",
+"compact"
+],
+"popularity": 0.66444
+},
+{
+"id": 711,
+"title": "vintage brown cap",
+"tokens": [
+"brown",
+"cap",
+"vintage"
+],
+"popularity": 0.580385
+},
+{
+"id": 712,
+"title": "mini black cap",
+"tokens": [
+"black",
+"cap",
+"mini"
+],
+"popularity": 1.256648
+},
+{
+"id": 713,
+"title": "mini pink hat cap",
+"tokens": [
+"cap",
+"hat",
+"mini",
+"pink"
+],
+"popularity": 2.100473
+},
+{
+"id": 714,
+"title": "compact grey cap",
+"tokens": [
+"cap",
+"compact",
+"grey"
+],
+"popularity": 0.777243
+},
+{
+"id": 715,
+"title": "eco green hat cap",
+"tokens": [
+"cap",
+"eco",
+"green",
+"hat"
+],
+"popularity": 0.462828
+},
+{
+"id": 716,
+"title": "slim blue cap",
+"tokens": [
+"blue",
+"cap",
+"slim"
+],
+"popularity": 1.300952
+},
+{
+"id": 717,
+"title": "soft black cap",
+"tokens": [
+"black",
+"cap",
+"soft"
+],
+"popularity": 0.502415
+},
+{
+"id": 718,
+"title": "compact blue cap",
+"tokens": [
+"blue",
+"cap",
+"compact"
+],
+"popularity": 4.267775
+},
+{
+"id": 719,
+"title": "classic green cap",
+"tokens": [
+"cap",
+"classic",
+"green"
+],
+"popularity": 4.887056
+},
+{
+"id": 720,
+"title": "slim navy cap",
+"tokens": [
+"cap",
+"navy",
+"slim"
+],
+"popularity": 0.695286
+},
+{
+"id": 721,
+"title": "mini pink cap",
+"tokens": [
+"cap",
+"mini",
+"pink"
+],
+"popularity": 0.178057
+},
+{
+"id": 722,
+"title": "slim grey cap",
+"tokens": [
+"cap",
+"grey",
+"slim"
+],
+"popularity": 0.407996
+},
+{
+"id": 723,
+"title": "essential beige cap",
+"tokens": [
+"beige",
+"cap",
+"essential"
+],
+"popularity": 0.33275
+},
+{
+"id": 724,
+"title": "eco black cap",
+"tokens": [
+"black",
+"cap",
+"eco"
+],
+"popularity": 0.648643
+},
+{
+"id": 725,
+"title": "compact green cap",
+"tokens": [
+"cap",
+"compact",
+"green"
+],
+"popularity": 1.645844
+},
+{
+"id": 726,
+"title": "modern blue hat cap",
+"tokens": [
+"blue",
+"cap",
+"hat",
+"modern"
+],
+"popularity": 3.348439
+},
+{
+"id": 727,
+"title": "mini green cap",
+"tokens": [
+"cap",
+"green",
+"mini"
+],
+"popularity": 2.79887
+},
+{
+"id": 728,
+"title": "deluxe red cap",
+"tokens": [
+"cap",
+"deluxe",
+"red"
+],
+"popularity": 1.039796
+},
+{
+"id": 729,
+"title": "premium white hat cap",
+"tokens": [
+"cap",
+"hat",
+"premium",
+"white"
+],
+"popularity": 1.084736
+},
+{
+"id": 730,
+"title": "classic pink cap",
+"tokens": [
+"cap",
+"classic",
+"pink"
+],
+"popularity": 0.722268
+},
+{
+"id": 731,
+"title": "eco navy top",
+"tokens": [
+"eco",
+"navy",
+"top"
+],
+"popularity": 2.053014
+},
+{
+"id": 732,
+"title": "soft white top",
+"tokens": [
+"soft",
+"top",
+"white"
+],
+"popularity": 1.589787
+},
+{
+"id": 733,
+"title": "compact blue top",
+"tokens": [
+"blue",
+"compact",
+"top"
+],
+"popularity": 3.121445
+},
+{
+"id": 734,
+"title": "soft white top",
+"tokens": [
+"soft",
+"top",
+"white"
+],
+"popularity": 3.494549
+},
+{
+"id": 735,
+"title": "eco grey top",
+"tokens": [
+"eco",
+"grey",
+"top"
+],
+"popularity": 0.923104
+},
+{
+"id": 736,
+"title": "essential green top",
+"tokens": [
+"essential",
+"green",
+"top"
+],
+"popularity": 0.215948
+},
+{
+"id": 737,
+"title": "essential navy top",
+"tokens": [
+"essential",
+"navy",
+"top"
+],
+"popularity": 0.47602
+},
+{
+"id": 738,
+"title": "modern black top",
+"tokens": [
+"black",
+"modern",
+"top"
+],
+"popularity": 0.218674
+},
+{
+"id": 739,
+"title": "mini pink top",
+"tokens": [
+"mini",
+"pink",
+"top"
+],
+"popularity": 4.435766
+},
+{
+"id": 740,
+"title": "eco grey top",
+"tokens": [
+"eco",
+"grey",
+"top"
+],
+"popularity": 2.48201
+},
+{
+"id": 741,
+"title": "eco navy top",
+"tokens": [
+"eco",
+"navy",
+"top"
+],
+"popularity": 0.700399
+},
+{
+"id": 742,
+"title": "eco red top",
+"tokens": [
+"eco",
+"red",
+"top"
+],
+"popularity": 1.122118
+},
+{
+"id": 743,
+"title": "classic white top",
+"tokens": [
+"classic",
+"top",
+"white"
+],
+"popularity": 0.089208
+},
+{
+"id": 744,
+"title": "slim green top",
+"tokens": [
+"green",
+"slim",
+"top"
+],
+"popularity": 2.158539
+},
+{
+"id": 745,
+"title": "vintage grey top",
+"tokens": [
+"grey",
+"top",
+"vintage"
+],
+"popularity": 2.407674
+},
+{
+"id": 746,
+"title": "mini blue top",
+"tokens": [
+"blue",
+"mini",
+"top"
+],
+"popularity": 1.464355
+},
+{
+"id": 747,
+"title": "slim brown top",
+"tokens": [
+"brown",
+"slim",
+"top"
+],
+"popularity": 1.467819
+},
+{
+"id": 748,
+"title": "premium black top",
+"tokens": [
+"black",
+"premium",
+"top"
+],
+"popularity": 0.771572
+},
+{
+"id": 749,
+"title": "compact green top",
+"tokens": [
+"compact",
+"green",
+"top"
+],
+"popularity": 1.948823
+},
+{
+"id": 750,
+"title": "compact brown top",
+"tokens": [
+"brown",
+"compact",
+"top"
+],
+"popularity": 15.654959
+},
+{
+"id": 751,
+"title": "eco white top",
+"tokens": [
+"eco",
+"top",
+"white"
+],
+"popularity": 2.698655
+},
+{
+"id": 752,
+"title": "everyday pink top",
+"tokens": [
+"everyday",
+"pink",
+"top"
+],
+"popularity": 0.324558
+},
+{
+"id": 753,
+"title": "vintage grey top",
+"tokens": [
+"grey",
+"top",
+"vintage"
+],
+"popularity": 0.507207
+},
+{
+"id": 754,
+"title": "soft red top",
+"tokens": [
+"red",
+"soft",
+"top"
+],
+"popularity": 0.630115
+},
+{
+"id": 755,
+"title": "essential red top",
+"tokens": [
+"essential",
+"red",
+"top"
+],
+"popularity": 1.187663
+},
+{
+"id": 756,
+"title": "modern pink top",
+"tokens": [
+"modern",
+"pink",
+"top"
+],
+"popularity": 0.846397
+},
+{
+"id": 757,
+"title": "soft navy top",
+"tokens": [
+"navy",
+"soft",
+"top"
+],
+"popularity": 4.443175
+},
+{
+"id": 758,
+"title": "vintage blue top",
+"tokens": [
+"blue",
+"top",
+"vintage"
+],
+"popularity": 0.202565
+},
+{
+"id": 759,
+"title": "deluxe beige blouse",
+"tokens": [
+"beige",
+"blouse",
+"deluxe"
+],
+"popularity": 0.376032
+},
+{
+"id": 760,
+"title": "everyday pink blouse",
+"tokens": [
+"blouse",
+"everyday",
+"pink"
+],
+"popularity": 3.220934
+},
+{
+"id": 761,
+"title": "classic brown top blouse",
+"tokens": [
+"blouse",
+"brown",
+"classic",
+"top"
+],
+"popularity": 0.079866
+},
+{
+"id": 762,
+"title": "everyday red blouse",
+"tokens": [
+"blouse",
+"everyday",
+"red"
+],
+"popularity": 2.812473
+},
+{
+"id": 763,
+"title": "compact beige top blouse",
+"tokens": [
+"beige",
+"blouse",
+"compact",
+"top"
+],
+"popularity": 3.944441
+},
+{
+"id": 764,
+"title": "compact pink blouse",
+"tokens": [
+"blouse",
+"compact",
+"pink"
+],
+"popularity": 0.562695
+},
+{
+"id": 765,
+"title": "everyday grey top blouse",
+"tokens": [
+"blouse",
+"everyday",
+"grey",
+"top"
+],
+"popularity": 0.691929
+},
+{
+"id": 766,
+"title": "soft blue blouse",
+"tokens": [
+"blouse",
+"blue",
+"soft"
+],
+"popularity": 0.235218
+},
+{
+"id": 767,
+"title": "essential black blouse",
+"tokens": [
+"black",
+"blouse",
+"essential"
+],
+"popularity": 3.08075
+},
+{
+"id": 768,
+"title": "essential beige blouse",
+"tokens": [
+"beige",
+"blouse",
+"essential"
+],
+"popularity": 1.09882
+},
+{
+"id": 769,
+"title": "soft grey blouse",
+"tokens": [
+"blouse",
+"grey",
+"soft"
+],
+"popularity": 0.837496
+},
+{
+"id": 770,
+"title": "soft pink top blouse",
+"tokens": [
+"blouse",
+"pink",
+"soft",
+"top"
+],
+"popularity": 0.603187
+},
+{
+"id": 771,
+"title": "modern brown blouse",
+"tokens": [
+"blouse",
+"brown",
+"modern"
+],
+"popularity": 1.65419
+},
+{
+"id": 772,
+"title": "premium green blouse",
+"tokens": [
+"blouse",
+"green",
+"premium"
+],
+"popularity": 1.453957
+},
+{
+"id": 773,
+"title": "compact white blouse",
+"tokens": [
+"blouse",
+"compact",
+"white"
+],
+"popularity": 0.619231
+},
+{
+"id": 774,
+"title": "eco red toy",
+"tokens": [
+"eco",
+"red",
+"toy"
+],
+"popularity": 0.417312
+},
+{
+"id": 775,
+"title": "mini beige toy",
+"tokens": [
+"beige",
+"mini",
+"toy"
+],
+"popularity": 0.470712
+},
+{
+"id": 776,
+"title": "soft brown toy",
+"tokens": [
+"brown",
+"soft",
+"toy"
+],
+"popularity": 1.570051
+},
+{
+"id": 777,
+"title": "deluxe beige toy",
+"tokens": [
+"beige",
+"deluxe",
+"toy"
+],
+"popularity": 0.59514
+},
+{
+"id": 778,
+"title": "compact navy toy",
+"tokens": [
+"compact",
+"navy",
+"toy"
+],
+"popularity": 0.531728
+},
+{
+"id": 779,
+"title": "slim black toy",
+"tokens": [
+"black",
+"slim",
+"toy"
+],
+"popularity": 0.922406
+},
+{
+"id": 780,
+"title": "premium brown toy",
+"tokens": [
+"brown",
+"premium",
+"toy"
+],
+"popularity": 0.086259
+},
+{
+"id": 781,
+"title": "deluxe red toy",
+"tokens": [
+"deluxe",
+"red",
+"toy"
+],
+"popularity": 0.682019
+},
+{
+"id": 782,
+"title": "classic grey toy",
+"tokens": [
+"classic",
+"grey",
+"toy"
+],
+"popularity": 0.436474
+},
+{
+"id": 783,
+"title": "premium red toy",
+"tokens": [
+"premium",
+"red",
+"toy"
+],
+"popularity": 1.262311
+},
+{
+"id": 784,
+"title": "modern beige toy",
+"tokens": [
+"beige",
+"modern",
+"toy"
+],
+"popularity": 0.801379
+},
+{
+"id": 785,
+"title": "vintage blue toy",
+"tokens": [
+"blue",
+"toy",
+"vintage"
+],
+"popularity": 4.665559
+},
+{
+"id": 786,
+"title": "essential navy toy",
+"tokens": [
+"essential",
+"navy",
+"toy"
+],
+"popularity": 0.760191
+},
+{
+"id": 787,
+"title": "vintage red toy",
+"tokens": [
+"red",
+"toy",
+"vintage"
+],
+"popularity": 0.807164
+},
+{
+"id": 788,
+"title": "eco red toy",
+"tokens": [
+"eco",
+"red",
+"toy"
+],
+"popularity": 8.342005
+},
+{
+"id": 789,
+"title": "soft red toy",
+"tokens": [
+"red",
+"soft",
+"toy"
+],
+"popularity": 1.248255
+},
+{
+"id": 790,
+"title": "slim black toy",
+"tokens": [
+"black",
+"slim",
+"toy"
+],
+"popularity": 0.815717
+},
+{
+"id": 791,
+"title": "slim beige toy",
+"tokens": [
+"beige",
+"slim",
+"toy"
+],
+"popularity": 1.598278
+},
+{
+"id": 792,
+"title": "premium brown toy",
+"tokens": [
+"brown",
+"premium",
+"toy"
+],
+"popularity": 1.741261
+},
+{
+"id": 793,
+"title": "soft white toy",
+"tokens": [
+"soft",
+"toy",
+"white"
+],
+"popularity": 0.164773
+},
+{
+"id": 794,
+"title": "vintage red toy",
+"tokens": [
+"red",
+"toy",
+"vintage"
+],
+"popularity": 0.874938
+},
+{
+"id": 795,
+"title": "vintage blue toy",
+"tokens": [
+"blue",
+"toy",
+"vintage"
+],
+"popularity": 8.929836
+},
+{
+"id": 796,
+"title": "deluxe white toy",
+"tokens": [
+"deluxe",
+"toy",
+"white"
+],
+"popularity": 0.282371
+},
+{
+"id": 797,
+"title": "premium beige toy",
+"tokens": [
+"beige",
+"premium",
+"toy"
+],
+"popularity": 0.177892
+},
+{
+"id": 798,
+"title": "premium grey toy",
+"tokens": [
+"grey",
+"premium",
+"toy"
+],
+"popularity": 0.479464
+},
+{
+"id": 799,
+"title": "vintage navy toy",
+"tokens": [
+"navy",
+"toy",
+"vintage"
+],
+"popularity": 0.930605
+},
+{
+"id": 800,
+"title": "essential navy toy",
+"tokens": [
+"essential",
+"navy",
+"toy"
+],
+"popularity": 0.467672
+},
+{
+"id": 801,
+"title": "soft blue toy",
+"tokens": [
+"blue",
+"soft",
+"toy"
+],
+"popularity": 0.212168
+},
+{
+"id": 802,
+"title": "slim blue toy",
+"tokens": [
+"blue",
+"slim",
+"toy"
+],
+"popularity": 0.452304
+},
+{
+"id": 803,
+"title": "soft beige toy",
+"tokens": [
+"beige",
+"soft",
+"toy"
+],
+"popularity": 0.346272
+},
+{
+"id": 804,
+"title": "premium black puzzle",
+"tokens": [
+"black",
+"premium",
+"puzzle"
+],
+"popularity": 0.170427
+},
+{
+"id": 805,
+"title": "vintage beige puzzle",
+"tokens": [
+"beige",
+"puzzle",
+"vintage"
+],
+"popularity": 0.144498
+},
+{
+"id": 806,
+"title": "essential black puzzle",
+"tokens": [
+"black",
+"essential",
+"puzzle"
+],
+"popularity": 0.695895
+},
+{
+"id": 807,
+"title": "eco white puzzle",
+"tokens": [
+"eco",
+"puzzle",
+"white"
+],
+"popularity": 2.129947
+},
+{
+"id": 808,
+"title": "vintage pink puzzle",
+"tokens": [
+"pink",
+"puzzle",
+"vintage"
+],
+"popularity": 0.618377
+},
+{
+"id": 809,
+"title": "slim grey puzzle",
+"tokens": [
+"grey",
+"puzzle",
+"slim"
+],
+"popularity": 1.471585
+},
+{
+"id": 810,
+"title": "essential white puzzle",
+"tokens": [
+"essential",
+"puzzle",
+"white"
+],
+"popularity": 2.895371
+},
+{
+"id": 811,
+"title": "deluxe green puzzle",
+"tokens": [
+"deluxe",
+"green",
+"puzzle"
+],
+"popularity": 0.36339
+},
+{
+"id": 812,
+"title": "deluxe white suede",
+"tokens": [
+"deluxe",
+"suede",
+"white"
+],
+"popularity": 0.730819
+},
+{
+"id": 813,
+"title": "essential grey suede",
+"tokens": [
+"essential",
+"grey",
+"suede"
+],
+"popularity": 0.202225
+},
+{
+"id": 814,
+"title": "everyday beige suede",
+"tokens": [
+"beige",
+"everyday",
+"suede"
+],
+"popularity": 3.21208
+},
+{
+"id": 815,
+"title": "vintage white suede",
+"tokens": [
+"suede",
+"vintage",
+"white"
+],
+"popularity": 0.369795
+},
+{
+"id": 816,
+"title": "soft blue suede",
+"tokens": [
+"blue",
+"soft",
+"suede"
+],
+"popularity": 1.987607
+},
+{
+"id": 817,
+"title": "everyday pink suede",
+"tokens": [
+"everyday",
+"pink",
+"suede"
+],
+"popularity": 1.525414
+},
+{
+"id": 818,
+"title": "mini red suede",
+"tokens": [
+"mini",
+"red",
+"suede"
+],
+"popularity": 0.346284
+},
+{
+"id": 819,
+"title": "vintage black suede",
+"tokens": [
+"black",
+"suede",
+"vintage"
+],
+"popularity": 1.586562
+},
+{
+"id": 820,
+"title": "everyday red suede",
+"tokens": [
+"everyday",
+"red",
+"suede"
+],
+"popularity": 4.890451
+},
+{
+"id": 821,
+"title": "soft red suede",
+"tokens": [
+"red",
+"soft",
+"suede"
+],
+"popularity": 1.609223
+},
+{
+"id": 822,
+"title": "everyday red suede",
+"tokens": [
+"everyday",
+"red",
+"suede"
+],
+"popularity": 0.995225
+},
+{
+"id": 823,
+"title": "compact green suede",
+"tokens": [
+"compact",
+"green",
+"suede"
+],
+"popularity": 0.582887
+},
+{
+"id": 824,
+"title": "compact beige suede",
+"tokens": [
+"beige",
+"compact",
+"suede"
+],
+"popularity": 0.483728
+},
+{
+"id": 825,
+"title": "everyday blue suede",
+"tokens": [
+"blue",
+"everyday",
+"suede"
+],
+"popularity": 0.978756
+},
+{
+"id": 826,
+"title": "deluxe beige suede",
+"tokens": [
+"beige",
+"deluxe",
+"suede"
+],
+"popularity": 3.989449
+},
+{
+"id": 827,
+"title": "essential beige suede",
+"tokens": [
+"beige",
+"essential",
+"suede"
+],
+"popularity": 0.924802
+},
+{
+"id": 828,
+"title": "eco grey suede",
+"tokens": [
+"eco",
+"grey",
+"suede"
+],
+"popularity": 1.611633
+},
+{
+"id": 829,
+"title": "soft beige suede",
+"tokens": [
+"beige",
+"soft",
+"suede"
+],
+"popularity": 0.781327
+},
+{
+"id": 830,
+"title": "compact brown suede",
+"tokens": [
+"brown",
+"compact",
+"suede"
+],
+"popularity": 2.849878
+},
+{
+"id": 831,
+"title": "deluxe pink suede",
+"tokens": [
+"deluxe",
+"pink",
+"suede"
+],
+"popularity": 4.877034
+},
+{
+"id": 832,
+"title": "compact grey suede",
+"tokens": [
+"compact",
+"grey",
+"suede"
+],
+"popularity": 0.686256
+},
+{
+"id": 833,
+"title": "compact white suede",
+"tokens": [
+"compact",
+"suede",
+"white"
+],
+"popularity": 1.033267
+},
+{
+"id": 834,
+"title": "modern green suede",
+"tokens": [
+"green",
+"modern",
+"suede"
+],
+"popularity": 0.449555
+},
+{
+"id": 835,
+"title": "modern pink suede",
+"tokens": [
+"modern",
+"pink",
+"suede"
+],
+"popularity": 3.512695
+},
+{
+"id": 836,
+"title": "premium grey suede",
+"tokens": [
+"grey",
+"premium",
+"suede"
+],
+"popularity": 0.587983
+},
+{
+"id": 837,
+"title": "essential red suede",
+"tokens": [
+"essential",
+"red",
+"suede"
+],
+"popularity": 1.409969
+},
+{
+"id": 838,
+"title": "premium white leather",
+"tokens": [
+"leather",
+"premium",
+"white"
+],
+"popularity": 0.892423
+},
+{
+"id": 839,
+"title": "deluxe red leather",
+"tokens": [
+"deluxe",
+"leather",
+"red"
+],
+"popularity": 0.732063
+},
+{
+"id": 840,
+"title": "premium grey leather",
+"tokens": [
+"grey",
+"leather",
+"premium"
+],
+"popularity": 0.575468
+},
+{
+"id": 841,
+"title": "deluxe brown leather",
+"tokens": [
+"brown",
+"deluxe",
+"leather"
+],
+"popularity": 0.774905
+},
+{
+"id": 842,
+"title": "deluxe green leather",
+"tokens": [
+"deluxe",
+"green",
+"leather"
+],
+"popularity": 2.552193
+},
+{
+"id": 843,
+"title": "vintage white leather",
+"tokens": [
+"leather",
+"vintage",
+"white"
+],
+"popularity": 1.962207
+},
+{
+"id": 844,
+"title": "classic navy leather",
+"tokens": [
+"classic",
+"leather",
+"navy"
+],
+"popularity": 3.035079
+},
+{
+"id": 845,
+"title": "deluxe green leather",
+"tokens": [
+"deluxe",
+"green",
+"leather"
+],
+"popularity": 0.596445
+},
+{
+"id": 846,
+"title": "eco green leather",
+"tokens": [
+"eco",
+"green",
+"leather"
+],
+"popularity": 3.606891
+},
+{
+"id": 847,
+"title": "mini grey leather",
+"tokens": [
+"grey",
+"leather",
+"mini"
+],
+"popularity": 2.559178
+},
+{
+"id": 848,
+"title": "modern navy leather",
+"tokens": [
+"leather",
+"modern",
+"navy"
+],
+"popularity": 0.144399
+},
+{
+"id": 849,
+"title": "deluxe white leather",
+"tokens": [
+"deluxe",
+"leather",
+"white"
+],
+"popularity": 2.01288
+},
+{
+"id": 850,
+"title": "everyday navy leather",
+"tokens": [
+"everyday",
+"leather",
+"navy"
+],
+"popularity": 2.201698
+},
+{
+"id": 851,
+"title": "everyday brown leather",
+"tokens": [
+"brown",
+"everyday",
+"leather"
+],
+"popularity": 9.788262
+},
+{
+"id": 852,
+"title": "modern beige leather",
+"tokens": [
+"beige",
+"leather",
+"modern"
+],
+"popularity": 1.578967
+},
+{
+"id": 853,
+"title": "essential green leather",
+"tokens": [
+"essential",
+"green",
+"leather"
+],
+"popularity": 1.045072
+},
+{
+"id": 854,
+"title": "premium beige leather",
+"tokens": [
+"beige",
+"leather",
+"premium"
+],
+"popularity": 1.413066
+},
+{
+"id": 855,
+"title": "premium beige leather",
+"tokens": [
+"beige",
+"leather",
+"premium"
+],
+"popularity": 3.636276
+},
+{
+"id": 856,
+"title": "slim blue leather",
+"tokens": [
+"blue",
+"leather",
+"slim"
+],
+"popularity": 0.84538
+},
+{
+"id": 857,
+"title": "essential green leather",
+"tokens": [
+"essential",
+"green",
+"leather"
+],
+"popularity": 4.320446
+},
+{
+"id": 858,
+"title": "everyday grey leather",
+"tokens": [
+"everyday",
+"grey",
+"leather"
+],
+"popularity": 2.860288
+},
+{
+"id": 859,
+"title": "classic grey adidas",
+"tokens": [
+"adidas",
+"classic",
+"grey"
+],
+"popularity": 0.258339
+},
+{
+"id": 860,
+"title": "classic green adidas",
+"tokens": [
+"adidas",
+"classic",
+"green"
+],
+"popularity": 0.950109
+},
+{
+"id": 861,
+"title": "compact navy adidas",
+"tokens": [
+"adidas",
+"compact",
+"navy"
+],
+"popularity": 0.775584
+},
+{
+"id": 862,
+"title": "mini white adidas",
+"tokens": [
+"adidas",
+"mini",
+"white"
+],
+"popularity": 0.738803
+},
+{
+"id": 863,
+"title": "classic white adidas",
+"tokens": [
+"adidas",
+"classic",
+"white"
+],
+"popularity": 2.062159
+},
+{
+"id": 864,
+"title": "essential beige adidas",
+"tokens": [
+"adidas",
+"beige",
+"essential"
+],
+"popularity": 2.020806
+},
+{
+"id": 865,
+"title": "mini blue adidas",
+"tokens": [
+"adidas",
+"blue",
+"mini"
+],
+"popularity": 1.203872
+},
+{
+"id": 866,
+"title": "compact white adidas",
+"tokens": [
+"adidas",
+"compact",
+"white"
+],
+"popularity": 0.400013
+},
+{
+"id": 867,
+"title": "premium pink adidas",
+"tokens": [
+"adidas",
+"pink",
+"premium"
+],
+"popularity": 0.169867
+},
+{
+"id": 868,
+"title": "modern beige adidas",
+"tokens": [
+"adidas",
+"beige",
+"modern"
+],
+"popularity": 3.764937
+},
+{
+"id": 869,
+"title": "everyday black adidas",
+"tokens": [
+"adidas",
+"black",
+"everyday"
+],
+"popularity": 0.469684
+},
+{
+"id": 870,
+"title": "modern brown adidas",
+"tokens": [
+"adidas",
+"brown",
+"modern"
+],
+"popularity": 0.60712
+},
+{
+"id": 871,
+"title": "modern black adidas",
+"tokens": [
+"adidas",
+"black",
+"modern"
+],
+"popularity": 1.241138
+},
+{
+"id": 872,
+"title": "compact pink nike",
+"tokens": [
+"compact",
+"nike",
+"pink"
+],
+"popularity": 0.336809
+},
+{
+"id": 873,
+"title": "soft beige nike",
+"tokens": [
+"beige",
+"nike",
+"soft"
+],
+"popularity": 0.082871
+},
+{
+"id": 874,
+"title": "modern white nike",
+"tokens": [
+"modern",
+"nike",
+"white"
+],
+"popularity": 0.383368
+},
+{
+"id": 875,
+"title": "slim green nike",
+"tokens": [
+"green",
+"nike",
+"slim"
+],
+"popularity": 2.051075
+},
+{
+"id": 876,
+"title": "classic grey nike",
+"tokens": [
+"classic",
+"grey",
+"nike"
+],
+"popularity": 3.281157
+},
+{
+"id": 877,
+"title": "deluxe black nike",
+"tokens": [
+"black",
+"deluxe",
+"nike"
+],
+"popularity": 2.520925
+},
+{
+"id": 878,
+"title": "compact blue nike",
+"tokens": [
+"blue",
+"compact",
+"nike"
+],
+"popularity": 0.713602
+},
+{
+"id": 879,
+"title": "premium pink nike",
+"tokens": [
+"nike",
+"pink",
+"premium"
+],
+"popularity": 2.784999
+},
+{
+"id": 880,
+"title": "vintage red nike",
+"tokens": [
+"nike",
+"red",
+"vintage"
+],
+"popularity": 0.29525
+},
+{
+"id": 881,
+"title": "mini white nike",
+"tokens": [
+"mini",
+"nike",
+"white"
+],
+"popularity": 1.616683
+},
+{
+"id": 882,
+"title": "compact pink nike",
+"tokens": [
+"compact",
+"nike",
+"pink"
+],
+"popularity": 0.638835
+},
+{
+"id": 883,
+"title": "slim black nike",
+"tokens": [
+"black",
+"nike",
+"slim"
+],
+"popularity": 0.282011
+},
+{
+"id": 884,
+"title": "essential grey nike",
+"tokens": [
+"essential",
+"grey",
+"nike"
+],
+"popularity": 0.233502
+},
+{
+"id": 885,
+"title": "eco green nike",
+"tokens": [
+"eco",
+"green",
+"nike"
+],
+"popularity": 0.459169
+},
+{
+"id": 886,
+"title": "slim black nike",
+"tokens": [
+"black",
+"nike",
+"slim"
+],
+"popularity": 0.254097
+},
+{
+"id": 887,
+"title": "essential white nike",
+"tokens": [
+"essential",
+"nike",
+"white"
+],
+"popularity": 0.557188
+},
+{
+"id": 888,
+"title": "compact pink nike",
+"tokens": [
+"compact",
+"nike",
+"pink"
+],
+"popularity": 3.789111
+},
+{
+"id": 889,
+"title": "essential blue nike",
+"tokens": [
+"blue",
+"essential",
+"nike"
+],
+"popularity": 6.396322
+},
+{
+"id": 890,
+"title": "everyday beige nike",
+"tokens": [
+"beige",
+"everyday",
+"nike"
+],
+"popularity": 0.639286
+},
+{
+"id": 891,
+"title": "eco green nike",
+"tokens": [
+"eco",
+"green",
+"nike"
+],
+"popularity": 1.641575
+},
+{
+"id": 892,
+"title": "essential red nike",
+"tokens": [
+"essential",
+"nike",
+"red"
+],
+"popularity": 0.410211
+},
+{
+"id": 893,
+"title": "deluxe green nike",
+"tokens": [
+"deluxe",
+"green",
+"nike"
+],
+"popularity": 1.88114
+},
+{
+"id": 894,
+"title": "mini blue playmobil",
+"tokens": [
+"blue",
+"mini",
+"playmobil"
+],
+"popularity": 0.489454
+},
+{
+"id": 895,
+"title": "premium navy playmobil",
+"tokens": [
+"navy",
+"playmobil",
+"premium"
+],
+"popularity": 2.072413
+},
+{
+"id": 896,
+"title": "essential red playmobil",
+"tokens": [
+"essential",
+"playmobil",
+"red"
+],
+"popularity": 0.585216
+},
+{
+"id": 897,
+"title": "essential red playmobil",
+"tokens": [
+"essential",
+"playmobil",
+"red"
+],
+"popularity": 2.056456
+},
+{
+"id": 898,
+"title": "classic red playmobil",
+"tokens": [
+"classic",
+"playmobil",
+"red"
+],
+"popularity": 0.888865
+},
+{
+"id": 899,
+"title": "soft blue playmobil",
+"tokens": [
+"blue",
+"playmobil",
+"soft"
+],
+"popularity": 1.377499
+},
+{
+"id": 900,
+"title": "premium brown playmobil",
+"tokens": [
+"brown",
+"playmobil",
+"premium"
+],
+"popularity": 0.192504
+},
+{
+"id": 901,
+"title": "eco navy playmobil",
+"tokens": [
+"eco",
+"navy",
+"playmobil"
+],
+"popularity": 1.094626
+},
+{
+"id": 902,
+"title": "essential grey playmobil",
+"tokens": [
+"essential",
+"grey",
+"playmobil"
+],
+"popularity": 0.954082
+},
+{
+"id": 903,
+"title": "vintage green playmobil",
+"tokens": [
+"green",
+"playmobil",
+"vintage"
+],
+"popularity": 1.138502
+},
+{
+"id": 904,
+"title": "soft brown playmobil",
+"tokens": [
+"brown",
+"playmobil",
+"soft"
+],
+"popularity": 3.89425
+},
+{
+"id": 905,
+"title": "modern green playmobil",
+"tokens": [
+"green",
+"modern",
+"playmobil"
+],
+"popularity": 0.912139
+},
+{
+"id": 906,
+"title": "essential blue playmobil",
+"tokens": [
+"blue",
+"essential",
+"playmobil"
+],
+"popularity": 2.53899
+},
+{
+"id": 907,
+"title": "eco green playmobil",
+"tokens": [
+"eco",
+"green",
+"playmobil"
+],
+"popularity": 0.885402
+},
+{
+"id": 908,
+"title": "mini brown playmobil",
+"tokens": [
+"brown",
+"mini",
+"playmobil"
+],
+"popularity": 0.224157
+},
+{
+"id": 909,
+"title": "mini black playmobil",
+"tokens": [
+"black",
+"mini",
+"playmobil"
+],
+"popularity": 0.74548
+},
+{
+"id": 910,
+"title": "classic red playmobil",
+"tokens": [
+"classic",
+"playmobil",
+"red"
+],
+"popularity": 0.138527
+},
+{
+"id": 911,
+"title": "vintage black playmobil",
+"tokens": [
+"black",
+"playmobil",
+"vintage"
+],
+"popularity": 0.354709
+},
+{
+"id": 912,
+"title": "slim blue playmobil",
+"tokens": [
+"blue",
+"playmobil",
+"slim"
+],
+"popularity": 0.73127
+},
+{
+"id": 913,
+"title": "slim black playmobil",
+"tokens": [
+"black",
+"playmobil",
+"slim"
+],
+"popularity": 0.955963
+},
+{
+"id": 914,
+"title": "premium green playmobil",
+"tokens": [
+"green",
+"playmobil",
+"premium"
+],
+"popularity": 0.716063
+},
+{
+"id": 915,
+"title": "classic blue playmobil",
+"tokens": [
+"blue",
+"classic",
+"playmobil"
+],
+"popularity": 2.727253
+},
+{
+"id": 916,
+"title": "compact beige playmobil",
+"tokens": [
+"beige",
+"compact",
+"playmobil"
+],
+"popularity": 3.087328
+},
+{
+"id": 917,
+"title": "essential pink playmobil",
+"tokens": [
+"essential",
+"pink",
+"playmobil"
+],
+"popularity": 2.443206
+},
+{
+"id": 918,
+"title": "deluxe green playmobil",
+"tokens": [
+"deluxe",
+"green",
+"playmobil"
+],
+"popularity": 0.478592
+},
+{
+"id": 919,
+"title": "mini green playmobil",
+"tokens": [
+"green",
+"mini",
+"playmobil"
+],
+"popularity": 0.463516
+},
+{
+"id": 920,
+"title": "essential navy lego",
+"tokens": [
+"essential",
+"lego",
+"navy"
+],
+"popularity": 0.49568
+},
+{
+"id": 921,
+"title": "premium beige lego",
+"tokens": [
+"beige",
+"lego",
+"premium"
+],
+"popularity": 0.454569
+},
+{
+"id": 922,
+"title": "essential black lego",
+"tokens": [
+"black",
+"essential",
+"lego"
+],
+"popularity": 1.439757
+},
+{
+"id": 923,
+"title": "classic brown lego",
+"tokens": [
+"brown",
+"classic",
+"lego"
+],
+"popularity": 1.639716
+},
+{
+"id": 924,
+"title": "vintage black lego",
+"tokens": [
+"black",
+"lego",
+"vintage"
+],
+"popularity": 1.051437
+},
+{
+"id": 925,
+"title": "vintage pink lego",
+"tokens": [
+"lego",
+"pink",
+"vintage"
+],
+"popularity": 0.558537
+},
+{
+"id": 926,
+"title": "vintage beige lego",
+"tokens": [
+"beige",
+"lego",
+"vintage"
+],
+"popularity": 2.370411
+},
+{
+"id": 927,
+"title": "premium white lego",
+"tokens": [
+"lego",
+"premium",
+"white"
+],
+"popularity": 0.746889
+},
+{
+"id": 928,
+"title": "premium beige lego",
+"tokens": [
+"beige",
+"lego",
+"premium"
+],
+"popularity": 2.330117
+},
+{
+"id": 929,
+"title": "classic green lego",
+"tokens": [
+"classic",
+"green",
+"lego"
+],
+"popularity": 0.600202
+},
+{
+"id": 930,
+"title": "essential red lego",
+"tokens": [
+"essential",
+"lego",
+"red"
+],
+"popularity": 0.632164
+},
+{
+"id": 931,
+"title": "soft brown lego",
+"tokens": [
+"brown",
+"lego",
+"soft"
+],
+"popularity": 1.340928
+},
+{
+"id": 932,
+"title": "classic pink lego",
+"tokens": [
+"classic",
+"lego",
+"pink"
+],
+"popularity": 0.314377
+},
+{
+"id": 933,
+"title": "essential pink lego",
+"tokens": [
+"essential",
+"lego",
+"pink"
+],
+"popularity": 0.103755
+},
+{
+"id": 934,
+"title": "premium navy lego",
+"tokens": [
+"lego",
+"navy",
+"premium"
+],
+"popularity": 0.307237
+},
+{
+"id": 935,
+"title": "eco red lego",
+"tokens": [
+"eco",
+"lego",
+"red"
+],
+"popularity": 0.330509
+},
+{
+"id": 936,
+"title": "premium grey lego",
+"tokens": [
+"grey",
+"lego",
+"premium"
+],
+"popularity": 1.250501
+},
+{
+"id": 937,
+"title": "slim navy xbox",
+"tokens": [
+"navy",
+"slim",
+"xbox"
+],
+"popularity": 0.329549
+},
+{
+"id": 938,
+"title": "deluxe white xbox",
+"tokens": [
+"deluxe",
+"white",
+"xbox"
+],
+"popularity": 1.092983
+},
+{
+"id": 939,
+"title": "everyday green xbox",
+"tokens": [
+"everyday",
+"green",
+"xbox"
+],
+"popularity": 1.330859
+},
+{
+"id": 940,
+"title": "premium red xbox",
+"tokens": [
+"premium",
+"red",
+"xbox"
+],
+"popularity": 4.663269
+},
+{
+"id": 941,
+"title": "deluxe pink xbox",
+"tokens": [
+"deluxe",
+"pink",
+"xbox"
+],
+"popularity": 2.210769
+},
+{
+"id": 942,
+"title": "slim beige xbox",
+"tokens": [
+"beige",
+"slim",
+"xbox"
+],
+"popularity": 0.359212
+},
+{
+"id": 943,
+"title": "vintage beige xbox",
+"tokens": [
+"beige",
+"vintage",
+"xbox"
+],
+"popularity": 1.358838
+},
+{
+"id": 944,
+"title": "modern green xbox",
+"tokens": [
+"green",
+"modern",
+"xbox"
+],
+"popularity": 0.946035
+},
+{
+"id": 945,
+"title": "deluxe grey xbox",
+"tokens": [
+"deluxe",
+"grey",
+"xbox"
+],
+"popularity": 0.424194
+},
+{
+"id": 946,
+"title": "essential black xbox",
+"tokens": [
+"black",
+"essential",
+"xbox"
+],
+"popularity": 5.741031
+},
+{
+"id": 947,
+"title": "soft red xbox",
+"tokens": [
+"red",
+"soft",
+"xbox"
+],
+"popularity": 1.155069
+},
+{
+"id": 948,
+"title": "slim blue xbox",
+"tokens": [
+"blue",
+"slim",
+"xbox"
+],
+"popularity": 0.708453
+},
+{
+"id": 949,
+"title": "modern grey xbox",
+"tokens": [
+"grey",
+"modern",
+"xbox"
+],
+"popularity": 0.745421
+},
+{
+"id": 950,
+"title": "modern pink xbox",
+"tokens": [
+"modern",
+"pink",
+"xbox"
+],
+"popularity": 0.915906
+},
+{
+"id": 951,
+"title": "classic blue xbox",
+"tokens": [
+"blue",
+"classic",
+"xbox"
+],
+"popularity": 0.388738
+},
+{
+"id": 952,
+"title": "slim white xbox",
+"tokens": [
+"slim",
+"white",
+"xbox"
+],
+"popularity": 4.203684
+},
+{
+"id": 953,
+"title": "everyday black playstation",
+"tokens": [
+"black",
+"everyday",
+"playstation"
+],
+"popularity": 3.333579
+},
+{
+"id": 954,
+"title": "classic red playstation",
+"tokens": [
+"classic",
+"playstation",
+"red"
+],
+"popularity": 0.604566
+},
+{
+"id": 955,
+"title": "deluxe black playstation",
+"tokens": [
+"black",
+"deluxe",
+"playstation"
+],
+"popularity": 1.146859
+},
+{
+"id": 956,
+"title": "eco brown playstation",
+"tokens": [
+"brown",
+"eco",
+"playstation"
+],
+"popularity": 3.385929
+},
+{
+"id": 957,
+"title": "classic black playstation",
+"tokens": [
+"black",
+"classic",
+"playstation"
+],
+"popularity": 4.386062
+},
+{
+"id": 958,
+"title": "essential black playstation",
+"tokens": [
+"black",
+"essential",
+"playstation"
+],
+"popularity": 0.843344
+},
+{
+"id": 959,
+"title": "compact green playstation",
+"tokens": [
+"compact",
+"green",
+"playstation"
+],
+"popularity": 0.643097
+},
+{
+"id": 960,
+"title": "classic red playstation",
+"tokens": [
+"classic",
+"playstation",
+"red"
+],
+"popularity": 3.419805
+},
+{
+"id": 961,
+"title": "vintage grey playstation",
+"tokens": [
+"grey",
+"playstation",
+"vintage"
+],
+"popularity": 1.648678
+},
+{
+"id": 962,
+"title": "mini white playstation",
+"tokens": [
+"mini",
+"playstation",
+"white"
+],
+"popularity": 0.799818
+},
+{
+"id": 963,
+"title": "classic red playstation",
+"tokens": [
+"classic",
+"playstation",
+"red"
+],
+"popularity": 0.308735
+},
+{
+"id": 964,
+"title": "classic red playstation",
+"tokens": [
+"classic",
+"playstation",
+"red"
+],
+"popularity": 0.420502
+},
+{
+"id": 965,
+"title": "mini green playstation",
+"tokens": [
+"green",
+"mini",
+"playstation"
+],
+"popularity": 0.787268
+},
+{
+"id": 966,
+"title": "compact pink playstation",
+"tokens": [
+"compact",
+"pink",
+"playstation"
+],
+"popularity": 1.827272
+},
+{
+"id": 967,
+"title": "eco white playstation",
+"tokens": [
+"eco",
+"playstation",
+"white"
+],
+"popularity": 0.359721
+},
+{
+"id": 968,
+"title": "vintage blue playstation",
+"tokens": [
+"blue",
+"playstation",
+"vintage"
+],
+"popularity": 0.098261
+},
+{
+"id": 969,
+"title": "soft blue playstation",
+"tokens": [
+"blue",
+"playstation",
+"soft"
+],
+"popularity": 0.21741
+},
+{
+"id": 970,
+"title": "soft pink playstation",
+"tokens": [
+"pink",
+"playstation",
+"soft"
+],
+"popularity": 3.566386
+},
+{
+"id": 971,
+"title": "deluxe red playstation",
+"tokens": [
+"deluxe",
+"playstation",
+"red"
+],
+"popularity": 3.80838
+},
+{
+"id": 972,
+"title": "eco brown playstation",
+"tokens": [
+"brown",
+"eco",
+"playstation"
+],
+"popularity": 2.327922
+},
+{
+"id": 973,
+"title": "classic navy playstation",
+"tokens": [
+"classic",
+"navy",
+"playstation"
+],
+"popularity": 1.150905
+},
+{
+"id": 974,
+"title": "compact blue playstation",
+"tokens": [
+"blue",
+"compact",
+"playstation"
+],
+"popularity": 0.208685
+},
+{
+"id": 975,
+"title": "compact navy playstation",
+"tokens": [
+"compact",
+"navy",
+"playstation"
+],
+"popularity": 0.355631
+},
+{
+"id": 976,
+"title": "eco navy playstation",
+"tokens": [
+"eco",
+"navy",
+"playstation"
+],
+"popularity": 0.729216
+},
+{
+"id": 977,
+"title": "eco black playstation",
+"tokens": [
+"black",
+"eco",
+"playstation"
+],
+"popularity": 0.622849
+},
+{
+"id": 978,
+"title": "vintage blue playstation",
+"tokens": [
+"blue",
+"playstation",
+"vintage"
+],
+"popularity": 1.534547
+},
+{
+"id": 979,
+"title": "modern blue playstation",
+"tokens": [
+"blue",
+"modern",
+"playstation"
+],
+"popularity": 0.845626
+},
+{
+"id": 980,
+"title": "classic navy playstation",
+"tokens": [
+"classic",
+"navy",
+"playstation"
+],
+"popularity": 0.582951
+},
+{
+"id": 981,
+"title": "mini red playstation",
+"tokens": [
+"mini",
+"playstation",
+"red"
+],
+"popularity": 6.10434
+},
+{
+"id": 982,
+"title": "compact navy queen",
+"tokens": [
+"compact",
+"navy",
+"queen"
+],
+"popularity": 0.824427
+},
+{
+"id": 983,
+"title": "vintage green queen",
+"tokens": [
+"green",
+"queen",
+"vintage"
+],
+"popularity": 0.763167
+},
+{
+"id": 984,
+"title": "everyday beige queen",
+"tokens": [
+"beige",
+"everyday",
+"queen"
+],
+"popularity": 1.876638
+},
+{
+"id": 985,
+"title": "mini black queen",
+"tokens": [
+"black",
+"mini",
+"queen"
+],
+"popularity": 0.499265
+},
+{
+"id": 986,
+"title": "compact blue queen",
+"tokens": [
+"blue",
+"compact",
+"queen"
+],
+"popularity": 0.826663
+},
+{
+"id": 987,
+"title": "compact white queen",
+"tokens": [
+"compact",
+"queen",
+"white"
+],
+"popularity": 2.177474
+},
+{
+"id": 988,
+"title": "classic blue queen",
+"tokens": [
+"blue",
+"classic",
+"queen"
+],
+"popularity": 4.598862
+},
+{
+"id": 989,
+"title": "soft black queen",
+"tokens": [
+"black",
+"queen",
+"soft"
+],
+"popularity": 0.804473
+},
+{
+"id": 990,
+"title": "vintage brown queen",
+"tokens": [
+"brown",
+"queen",
+"vintage"
+],
+"popularity": 0.535582
+},
+{
+"id": 991,
+"title": "essential blue queen",
+"tokens": [
+"blue",
+"essential",
+"queen"
+],
+"popularity": 2.356696
+},
+{
+"id": 992,
+"title": "everyday brown king",
+"tokens": [
+"brown",
+"everyday",
+"king"
+],
+"popularity": 1.04999
+},
+{
+"id": 993,
+"title": "vintage blue king",
+"tokens": [
+"blue",
+"king",
+"vintage"
+],
+"popularity": 0.7953
+},
+{
+"id": 994,
+"title": "classic black king",
+"tokens": [
+"black",
+"classic",
+"king"
+],
+"popularity": 0.310819
+},
+{
+"id": 995,
+"title": "essential blue king",
+"tokens": [
+"blue",
+"essential",
+"king"
+],
+"popularity": 10.966935
+},
+{
+"id": 996,
+"title": "modern brown king",
+"tokens": [
+"brown",
+"king",
+"modern"
+],
+"popularity": 0.270383
+},
+{
+"id": 997,
+"title": "classic navy king",
+"tokens": [
+"classic",
+"king",
+"navy"
+],
+"popularity": 1.584206
+},
+{
+"id": 998,
+"title": "compact black king",
+"tokens": [
+"black",
+"compact",
+"king"
+],
+"popularity": 0.681872
+},
+{
+"id": 999,
+"title": "deluxe navy king",
+"tokens": [
+"deluxe",
+"king",
+"navy"
+],
+"popularity": 5.019187
+},
+{
+"id": 1000,
+"title": "classic green king",
+"tokens": [
+"classic",
+"green",
+"king"
+],
+"popularity": 0.421734
+},
+{
+"id": 1001,
+"title": "deluxe black king",
+"tokens": [
+"black",
+"deluxe",
+"king"
+],
+"popularity": 0.100814
+},
+{
+"id": 1002,
+"title": "deluxe navy king",
+"tokens": [
+"deluxe",
+"king",
+"navy"
+],
+"popularity": 11.835219
+},
+{
+"id": 1003,
+"title": "essential black king",
+"tokens": [
+"black",
+"essential",
+"king"
+],
+"popularity": 1.63656
+},
+{
+"id": 1004,
+"title": "mini blue king",
+"tokens": [
+"blue",
+"king",
+"mini"
+],
+"popularity": 0.26849
+},
+{
+"id": 1005,
+"title": "slim black king",
+"tokens": [
+"black",
+"king",
+"slim"
+],
+"popularity": 2.692403
+},
+{
+"id": 1006,
+"title": "everyday black king",
+"tokens": [
+"black",
+"everyday",
+"king"
+],
+"popularity": 0.238519
+},
+{
+"id": 1007,
+"title": "vintage beige king",
+"tokens": [
+"beige",
+"king",
+"vintage"
+],
+"popularity": 1.247677
+},
+{
+"id": 1008,
+"title": "modern red king",
+"tokens": [
+"king",
+"modern",
+"red"
+],
+"popularity": 1.203007
+},
+{
+"id": 1009,
+"title": "compact brown king",
+"tokens": [
+"brown",
+"compact",
+"king"
+],
+"popularity": 2.736
+},
+{
+"id": 1010,
+"title": "deluxe green dyson",
+"tokens": [
+"deluxe",
+"dyson",
+"green"
+],
+"popularity": 0.529636
+},
+{
+"id": 1011,
+"title": "eco green dyson",
+"tokens": [
+"dyson",
+"eco",
+"green"
+],
+"popularity": 0.155302
+},
+{
+"id": 1012,
+"title": "premium white dyson",
+"tokens": [
+"dyson",
+"premium",
+"white"
+],
+"popularity": 0.971126
+},
+{
+"id": 1013,
+"title": "vintage red dyson",
+"tokens": [
+"dyson",
+"red",
+"vintage"
+],
+"popularity": 0.102083
+},
+{
+"id": 1014,
+"title": "essential blue dyson",
+"tokens": [
+"blue",
+"dyson",
+"essential"
+],
+"popularity": 1.849835
+},
+{
+"id": 1015,
+"title": "everyday black dyson",
+"tokens": [
+"black",
+"dyson",
+"everyday"
+],
+"popularity": 1.92093
+},
+{
+"id": 1016,
+"title": "essential white dyson",
+"tokens": [
+"dyson",
+"essential",
+"white"
+],
+"popularity": 2.040195
+},
+{
+"id": 1017,
+"title": "classic grey dyson",
+"tokens": [
+"classic",
+"dyson",
+"grey"
+],
+"popularity": 3.178812
+},
+{
+"id": 1018,
+"title": "everyday navy dyson",
+"tokens": [
+"dyson",
+"everyday",
+"navy"
+],
+"popularity": 2.312934
+},
+{
+"id": 1019,
+"title": "modern black dyson",
+"tokens": [
+"black",
+"dyson",
+"modern"
+],
+"popularity": 4.604117
+},
+{
+"id": 1020,
+"title": "mini pink dyson",
+"tokens": [
+"dyson",
+"mini",
+"pink"
+],
+"popularity": 2.21832
+},
+{
+"id": 1021,
+"title": "slim black dyson",
+"tokens": [
+"black",
+"dyson",
+"slim"
+],
+"popularity": 1.041907
+},
+{
+"id": 1022,
+"title": "vintage navy dyson",
+"tokens": [
+"dyson",
+"navy",
+"vintage"
+],
+"popularity": 0.250084
+},
+{
+"id": 1023,
+"title": "soft brown dyson",
+"tokens": [
+"brown",
+"dyson",
+"soft"
+],
+"popularity": 3.683869
+},
+{
+"id": 1024,
+"title": "vintage brown dyson",
+"tokens": [
+"brown",
+"dyson",
+"vintage"
+],
+"popularity": 0.382995
+},
+{
+"id": 1025,
+"title": "vintage grey dyson",
+"tokens": [
+"dyson",
+"grey",
+"vintage"
+],
+"popularity": 1.206672
+},
+{
+"id": 1026,
+"title": "vintage brown dyson",
+"tokens": [
+"brown",
+"dyson",
+"vintage"
+],
+"popularity": 0.152807
+},
+{
+"id": 1027,
+"title": "mini green dyson",
+"tokens": [
+"dyson",
+"green",
+"mini"
+],
+"popularity": 0.228094
+},
+{
+"id": 1028,
+"title": "eco grey dyson",
+"tokens": [
+"dyson",
+"eco",
+"grey"
+],
+"popularity": 0.411241
+},
+{
+"id": 1029,
+"title": "compact white dyson",
+"tokens": [
+"compact",
+"dyson",
+"white"
+],
+"popularity": 2.782397
+},
+{
+"id": 1030,
+"title": "compact beige dyson",
+"tokens": [
+"beige",
+"compact",
+"dyson"
+],
+"popularity": 1.722804
+},
+{
+"id": 1031,
+"title": "mini green dyson",
+"tokens": [
+"dyson",
+"green",
+"mini"
+],
+"popularity": 1.325161
+},
+{
+"id": 1032,
+"title": "vintage blue shark",
+"tokens": [
+"blue",
+"shark",
+"vintage"
+],
+"popularity": 0.872973
+},
+{
+"id": 1033,
+"title": "essential white shark",
+"tokens": [
+"essential",
+"shark",
+"white"
+],
+"popularity": 0.817867
+},
+{
+"id": 1034,
+"title": "vintage pink shark",
+"tokens": [
+"pink",
+"shark",
+"vintage"
+],
+"popularity": 3.976032
+},
+{
+"id": 1035,
+"title": "compact green shark",
+"tokens": [
+"compact",
+"green",
+"shark"
+],
+"popularity": 1.659493
+},
+{
+"id": 1036,
+"title": "slim blue shark",
+"tokens": [
+"blue",
+"shark",
+"slim"
+],
+"popularity": 0.771908
+},
+{
+"id": 1037,
+"title": "classic black shark",
+"tokens": [
+"black",
+"classic",
+"shark"
+],
+"popularity": 0.66166
+},
+{
+"id": 1038,
+"title": "modern black shark",
+"tokens": [
+"black",
+"modern",
+"shark"
+],
+"popularity": 0.906503
+},
+{
+"id": 1039,
+"title": "deluxe red shark",
+"tokens": [
+"deluxe",
+"red",
+"shark"
+],
+"popularity": 0.0663
+},
+{
+"id": 1040,
+"title": "deluxe green shark",
+"tokens": [
+"deluxe",
+"green",
+"shark"
+],
+"popularity": 1.907594
+},
+{
+"id": 1041,
+"title": "mini black shark",
+"tokens": [
+"black",
+"mini",
+"shark"
+],
+"popularity": 1.772992
+},
+{
+"id": 1042,
+"title": "classic white shark",
+"tokens": [
+"classic",
+"shark",
+"white"
+],
+"popularity": 0.644707
+},
+{
+"id": 1043,
+"title": "compact brown shark",
+"tokens": [
+"brown",
+"compact",
+"shark"
+],
+"popularity": 0.282552
+},
+{
+"id": 1044,
+"title": "vintage navy shark",
+"tokens": [
+"navy",
+"shark",
+"vintage"
+],
+"popularity": 0.445149
+},
+{
+"id": 1045,
+"title": "essential white shark",
+"tokens": [
+"essential",
+"shark",
+"white"
+],
+"popularity": 1.869685
+},
+{
+"id": 1046,
+"title": "modern red shark",
+"tokens": [
+"modern",
+"red",
+"shark"
+],
+"popularity": 0.135016
+},
+{
+"id": 1047,
+"title": "eco blue shark",
+"tokens": [
+"blue",
+"eco",
+"shark"
+],
+"popularity": 0.937695
+},
+{
+"id": 1048,
+"title": "mini green shark",
+"tokens": [
+"green",
+"mini",
+"shark"
+],
+"popularity": 0.48181
+},
+{
+"id": 1049,
+"title": "classic red shark",
+"tokens": [
+"classic",
+"red",
+"shark"
+],
+"popularity": 0.248169
+},
+{
+"id": 1050,
+"title": "premium grey shark",
+"tokens": [
+"grey",
+"premium",
+"shark"
+],
+"popularity": 1.154701
+},
+{
+"id": 1051,
+"title": "slim pink shark",
+"tokens": [
+"pink",
+"shark",
+"slim"
+],
+"popularity": 2.940021
+},
+{
+"id": 1052,
+"title": "soft green shark",
+"tokens": [
+"green",
+"shark",
+"soft"
+],
+"popularity": 4.438814
+},
+{
+"id": 1053,
+"title": "eco white shark",
+"tokens": [
+"eco",
+"shark",
+"white"
+],
+"popularity": 3.066476
+},
+{
+"id": 1054,
+"title": "modern beige shark",
+"tokens": [
+"beige",
+"modern",
+"shark"
+],
+"popularity": 4.616474
+},
+{
+"id": 1055,
+"title": "soft navy shark",
+"tokens": [
+"navy",
+"shark",
+"soft"
+],
+"popularity": 0.646971
+},
+{
+"id": 1056,
+"title": "modern brown shark",
+"tokens": [
+"brown",
+"modern",
+"shark"
+],
+"popularity": 0.687923
+},
+{
+"id": 1057,
+"title": "everyday grey shark",
+"tokens": [
+"everyday",
+"grey",
+"shark"
+],
+"popularity": 0.810439
+},
+{
+"id": 1058,
+"title": "compact beige shark",
+"tokens": [
+"beige",
+"compact",
+"shark"
+],
+"popularity": 1.24618
+},
+{
+"id": 1059,
+"title": "premium blue wrangler",
+"tokens": [
+"blue",
+"premium",
+"wrangler"
+],
+"popularity": 0.466355
+},
+{
+"id": 1060,
+"title": "everyday navy wrangler",
+"tokens": [
+"everyday",
+"navy",
+"wrangler"
+],
+"popularity": 4.82501
+},
+{
+"id": 1061,
+"title": "modern red wrangler",
+"tokens": [
+"modern",
+"red",
+"wrangler"
+],
+"popularity": 0.803958
+},
+{
+"id": 1062,
+"title": "modern beige wrangler",
+"tokens": [
+"beige",
+"modern",
+"wrangler"
+],
+"popularity": 3.442631
+},
+{
+"id": 1063,
+"title": "everyday brown wrangler",
+"tokens": [
+"brown",
+"everyday",
+"wrangler"
+],
+"popularity": 2.284561
+},
+{
+"id": 1064,
+"title": "modern red wrangler",
+"tokens": [
+"modern",
+"red",
+"wrangler"
+],
+"popularity": 0.22952
+},
+{
+"id": 1065,
+"title": "soft white wrangler",
+"tokens": [
+"soft",
+"white",
+"wrangler"
+],
+"popularity": 15.847805
+},
+{
+"id": 1066,
+"title": "deluxe white wrangler",
+"tokens": [
+"deluxe",
+"white",
+"wrangler"
+],
+"popularity": 0.469425
+},
+{
+"id": 1067,
+"title": "slim pink wrangler",
+"tokens": [
+"pink",
+"slim",
+"wrangler"
+],
+"popularity": 1.652222
+},
+{
+"id": 1068,
+"title": "eco red wrangler",
+"tokens": [
+"eco",
+"red",
+"wrangler"
+],
+"popularity": 3.0182
+},
+{
+"id": 1069,
+"title": "modern blue wrangler",
+"tokens": [
+"blue",
+"modern",
+"wrangler"
+],
+"popularity": 1.54072
+},
+{
+"id": 1070,
+"title": "vintage white levis",
+"tokens": [
+"levis",
+"vintage",
+"white"
+],
+"popularity": 0.577279
+},
+{
+"id": 1071,
+"title": "slim green levis",
+"tokens": [
+"green",
+"levis",
+"slim"
+],
+"popularity": 0.440357
+},
+{
+"id": 1072,
+"title": "compact pink levis",
+"tokens": [
+"compact",
+"levis",
+"pink"
+],
+"popularity": 0.895917
+},
+{
+"id": 1073,
+"title": "compact beige levis",
+"tokens": [
+"beige",
+"compact",
+"levis"
+],
+"popularity": 3.464531
+},
+{
+"id": 1074,
+"title": "essential white levis",
+"tokens": [
+"essential",
+"levis",
+"white"
+],
+"popularity": 1.052951
+},
+{
+"id": 1075,
+"title": "vintage black levis",
+"tokens": [
+"black",
+"levis",
+"vintage"
+],
+"popularity": 6.19303
+},
+{
+"id": 1076,
+"title": "modern pink levis",
+"tokens": [
+"levis",
+"modern",
+"pink"
+],
+"popularity": 6.514576
+},
+{
+"id": 1077,
+"title": "everyday blue levis",
+"tokens": [
+"blue",
+"everyday",
+"levis"
+],
+"popularity": 0.651121
+},
+{
+"id": 1078,
+"title": "deluxe beige levis",
+"tokens": [
+"beige",
+"deluxe",
+"levis"
+],
+"popularity": 1.125276
+},
+{
+"id": 1079,
+"title": "compact navy levis",
+"tokens": [
+"compact",
+"levis",
+"navy"
+],
+"popularity": 3.246483
+},
+{
+"id": 1080,
+"title": "everyday beige levis",
+"tokens": [
+"beige",
+"everyday",
+"levis"
+],
+"popularity": 1.253444
+},
+{
+"id": 1081,
+"title": "premium beige levis",
+"tokens": [
+"beige",
+"levis",
+"premium"
+],
+"popularity": 0.858957
+},
+{
+"id": 1082,
+"title": "slim red levis",
+"tokens": [
+"levis",
+"red",
+"slim"
+],
+"popularity": 2.674509
+},
+{
+"id": 1083,
+"title": "slim green levis",
+"tokens": [
+"green",
+"levis",
+"slim"
+],
+"popularity": 0.246861
+},
+{
+"id": 1084,
+"title": "deluxe blue levis",
+"tokens": [
+"blue",
+"deluxe",
+"levis"
+],
+"popularity": 0.728922
+},
+{
+"id": 1085,
+"title": "essential navy sony",
+"tokens": [
+"essential",
+"navy",
+"sony"
+],
+"popularity": 0.551339
+},
+{
+"id": 1086,
+"title": "vintage grey sony",
+"tokens": [
+"grey",
+"sony",
+"vintage"
+],
+"popularity": 4.005719
+},
+{
+"id": 1087,
+"title": "modern navy sony",
+"tokens": [
+"modern",
+"navy",
+"sony"
+],
+"popularity": 3.278107
+},
+{
+"id": 1088,
+"title": "eco grey sony",
+"tokens": [
+"eco",
+"grey",
+"sony"
+],
+"popularity": 1.134233
+},
+{
+"id": 1089,
+"title": "premium beige sony",
+"tokens": [
+"beige",
+"premium",
+"sony"
+],
+"popularity": 0.213815
+},
+{
+"id": 1090,
+"title": "essential black sony",
+"tokens": [
+"black",
+"essential",
+"sony"
+],
+"popularity": 0.470407
+},
+{
+"id": 1091,
+"title": "vintage beige sony",
+"tokens": [
+"beige",
+"sony",
+"vintage"
+],
+"popularity": 0.868302
+},
+{
+"id": 1092,
+"title": "slim pink sony",
+"tokens": [
+"pink",
+"slim",
+"sony"
+],
+"popularity": 0.791455
+},
+{
+"id": 1093,
+"title": "deluxe blue sony",
+"tokens": [
+"blue",
+"deluxe",
+"sony"
+],
+"popularity": 0.8382
+},
+{
+"id": 1094,
+"title": "compact black sony",
+"tokens": [
+"black",
+"compact",
+"sony"
+],
+"popularity": 0.403666
+},
+{
+"id": 1095,
+"title": "deluxe black sony",
+"tokens": [
+"black",
+"deluxe",
+"sony"
+],
+"popularity": 0.171838
+},
+{
+"id": 1096,
+"title": "soft red sony",
+"tokens": [
+"red",
+"soft",
+"sony"
+],
+"popularity": 0.501603
+},
+{
+"id": 1097,
+"title": "soft blue sony",
+"tokens": [
+"blue",
+"soft",
+"sony"
+],
+"popularity": 2.7706
+},
+{
+"id": 1098,
+"title": "soft beige sony",
+"tokens": [
+"beige",
+"soft",
+"sony"
+],
+"popularity": 0.471599
+},
+{
+"id": 1099,
+"title": "compact navy sony",
+"tokens": [
+"compact",
+"navy",
+"sony"
+],
+"popularity": 1.501205
+},
+{
+"id": 1100,
+"title": "eco white samsung",
+"tokens": [
+"eco",
+"samsung",
+"white"
+],
+"popularity": 0.319074
+},
+{
+"id": 1101,
+"title": "soft beige samsung",
+"tokens": [
+"beige",
+"samsung",
+"soft"
+],
+"popularity": 2.726993
+},
+{
+"id": 1102,
+"title": "soft black samsung",
+"tokens": [
+"black",
+"samsung",
+"soft"
+],
+"popularity": 2.800052
+},
+{
+"id": 1103,
+"title": "vintage red samsung",
+"tokens": [
+"red",
+"samsung",
+"vintage"
+],
+"popularity": 0.283133
+},
+{
+"id": 1104,
+"title": "essential pink samsung",
+"tokens": [
+"essential",
+"pink",
+"samsung"
+],
+"popularity": 3.685601
+},
+{
+"id": 1105,
+"title": "slim navy samsung",
+"tokens": [
+"navy",
+"samsung",
+"slim"
+],
+"popularity": 0.105262
+},
+{
+"id": 1106,
+"title": "soft grey samsung",
+"tokens": [
+"grey",
+"samsung",
+"soft"
+],
+"popularity": 0.617044
+},
+{
+"id": 1107,
+"title": "everyday red samsung",
+"tokens": [
+"everyday",
+"red",
+"samsung"
+],
+"popularity": 5.708002
+},
+{
+"id": 1108,
+"title": "eco pink samsung",
+"tokens": [
+"eco",
+"pink",
+"samsung"
+],
+"popularity": 0.778718
+},
+{
+"id": 1109,
+"title": "mini white samsung",
+"tokens": [
+"mini",
+"samsung",
+"white"
+],
+"popularity": 0.253723
+},
+{
+"id": 1110,
+"title": "essential green samsung",
+"tokens": [
+"essential",
+"green",
+"samsung"
+],
+"popularity": 0.63042
+},
+{
+"id": 1111,
+"title": "everyday green samsung",
+"tokens": [
+"everyday",
+"green",
+"samsung"
+],
+"popularity": 0.769634
+},
+{
+"id": 1112,
+"title": "eco pink samsung",
+"tokens": [
+"eco",
+"pink",
+"samsung"
+],
+"popularity": 1.779169
+},
+{
+"id": 1113,
+"title": "compact beige samsung",
+"tokens": [
+"beige",
+"compact",
+"samsung"
+],
+"popularity": 1.8329
+},
+{
+"id": 1114,
+"title": "premium white samsung",
+"tokens": [
+"premium",
+"samsung",
+"white"
+],
+"popularity": 1.524271
+},
+{
+"id": 1115,
+"title": "essential green samsung",
+"tokens": [
+"essential",
+"green",
+"samsung"
+],
+"popularity": 0.140643
+},
+{
+"id": 1116,
+"title": "classic navy samsung",
+"tokens": [
+"classic",
+"navy",
+"samsung"
+],
+"popularity": 0.316475
+},
+{
+"id": 1117,
+"title": "slim red samsung",
+"tokens": [
+"red",
+"samsung",
+"slim"
+],
+"popularity": 0.569915
+},
+{
+"id": 1118,
+"title": "vintage black samsung",
+"tokens": [
+"black",
+"samsung",
+"vintage"
+],
+"popularity": 5.527628
+},
+{
+"id": 1119,
+"title": "premium red samsung",
+"tokens": [
+"premium",
+"red",
+"samsung"
+],
+"popularity": 3.495249
+},
+{
+"id": 1120,
+"title": "everyday beige samsung",
+"tokens": [
+"beige",
+"everyday",
+"samsung"
+],
+"popularity": 0.397725
+},
+{
+"id": 1121,
+"title": "soft grey samsung",
+"tokens": [
+"grey",
+"samsung",
+"soft"
+],
+"popularity": 0.857545
+},
+{
+"id": 1122,
+"title": "soft white samsung",
+"tokens": [
+"samsung",
+"soft",
+"white"
+],
+"popularity": 1.691033
+},
+{
+"id": 1123,
+"title": "slim green kindle",
+"tokens": [
+"green",
+"kindle",
+"slim"
+],
+"popularity": 0.131426
+},
+{
+"id": 1124,
+"title": "everyday blue kindle",
+"tokens": [
+"blue",
+"everyday",
+"kindle"
+],
+"popularity": 1.075231
+},
+{
+"id": 1125,
+"title": "deluxe blue kindle",
+"tokens": [
+"blue",
+"deluxe",
+"kindle"
+],
+"popularity": 0.741913
+},
+{
+"id": 1126,
+"title": "eco grey kindle",
+"tokens": [
+"eco",
+"grey",
+"kindle"
+],
+"popularity": 0.127504
+},
+{
+"id": 1127,
+"title": "mini beige kindle",
+"tokens": [
+"beige",
+"kindle",
+"mini"
+],
+"popularity": 1.634359
+},
+{
+"id": 1128,
+"title": "eco green kindle",
+"tokens": [
+"eco",
+"green",
+"kindle"
+],
+"popularity": 3.168583
+},
+{
+"id": 1129,
+"title": "classic beige kindle",
+"tokens": [
+"beige",
+"classic",
+"kindle"
+],
+"popularity": 0.885816
+},
+{
+"id": 1130,
+"title": "eco grey kindle",
+"tokens": [
+"eco",
+"grey",
+"kindle"
+],
+"popularity": 0.352483
+},
+{
+"id": 1131,
+"title": "essential grey kindle",
+"tokens": [
+"essential",
+"grey",
+"kindle"
+],
+"popularity": 0.849276
+},
+{
+"id": 1132,
+"title": "mini pink kindle",
+"tokens": [
+"kindle",
+"mini",
+"pink"
+],
+"popularity": 0.962008
+},
+{
+"id": 1133,
+"title": "premium blue kindle",
+"tokens": [
+"blue",
+"kindle",
+"premium"
+],
+"popularity": 0.887282
+},
+{
+"id": 1134,
+"title": "compact white kindle",
+"tokens": [
+"compact",
+"kindle",
+"white"
+],
+"popularity": 0.973222
+},
+{
+"id": 1135,
+"title": "vintage navy kindle",
+"tokens": [
+"kindle",
+"navy",
+"vintage"
+],
+"popularity": 0.421599
+},
+{
+"id": 1136,
+"title": "eco grey kobo",
+"tokens": [
+"eco",
+"grey",
+"kobo"
+],
+"popularity": 0.370714
+},
+{
+"id": 1137,
+"title": "eco navy kobo",
+"tokens": [
+"eco",
+"kobo",
+"navy"
+],
+"popularity": 0.340683
+},
+{
+"id": 1138,
+"title": "eco brown kobo",
+"tokens": [
+"brown",
+"eco",
+"kobo"
+],
+"popularity": 2.997709
+},
+{
+"id": 1139,
+"title": "eco green kobo",
+"tokens": [
+"eco",
+"green",
+"kobo"
+],
+"popularity": 2.928112
+},
+{
+"id": 1140,
+"title": "compact blue kobo",
+"tokens": [
+"blue",
+"compact",
+"kobo"
+],
+"popularity": 0.705557
+},
+{
+"id": 1141,
+"title": "compact pink kobo",
+"tokens": [
+"compact",
+"kobo",
+"pink"
+],
+"popularity": 0.41815
+},
+{
+"id": 1142,
+"title": "eco blue kobo",
+"tokens": [
+"blue",
+"eco",
+"kobo"
+],
+"popularity": 1.979302
+},
+{
+"id": 1143,
+"title": "premium white kobo",
+"tokens": [
+"kobo",
+"premium",
+"white"
+],
+"popularity": 0.67763
+},
+{
+"id": 1144,
+"title": "classic navy kobo",
+"tokens": [
+"classic",
+"kobo",
+"navy"
+],
+"popularity": 5.96677
+},
+{
+"id": 1145,
+"title": "everyday red kobo",
+"tokens": [
+"everyday",
+"kobo",
+"red"
+],
+"popularity": 1.394855
+},
+{
+"id": 1146,
+"title": "vintage blue kobo",
+"tokens": [
+"blue",
+"kobo",
+"vintage"
+],
+"popularity": 0.47017
+},
+{
+"id": 1147,
+"title": "mini red kobo",
+"tokens": [
+"kobo",
+"mini",
+"red"
+],
+"popularity": 3.273849
+},
+{
+"id": 1148,
+"title": "soft blue kobo",
+"tokens": [
+"blue",
+"kobo",
+"soft"
+],
+"popularity": 0.804493
+},
+{
+"id": 1149,
+"title": "eco black kobo",
+"tokens": [
+"black",
+"eco",
+"kobo"
+],
+"popularity": 0.470962
+},
+{
+"id": 1150,
+"title": "deluxe black kobo",
+"tokens": [
+"black",
+"deluxe",
+"kobo"
+],
+"popularity": 1.508697
+},
+{
+"id": 1151,
+"title": "mini brown kobo",
+"tokens": [
+"brown",
+"kobo",
+"mini"
+],
+"popularity": 1.605728
+},
+{
+"id": 1152,
+"title": "deluxe black kobo",
+"tokens": [
+"black",
+"deluxe",
+"kobo"
+],
+"popularity": 0.354411
+},
+{
+"id": 1153,
+"title": "soft white kobo",
+"tokens": [
+"kobo",
+"soft",
+"white"
+],
+"popularity": 5.60946
+},
+{
+"id": 1154,
+"title": "deluxe pink kobo",
+"tokens": [
+"deluxe",
+"kobo",
+"pink"
+],
+"popularity": 0.352567
+},
+{
+"id": 1155,
+"title": "deluxe black kobo",
+"tokens": [
+"black",
+"deluxe",
+"kobo"
+],
+"popularity": 0.181872
+},
+{
+"id": 1156,
+"title": "premium grey kobo",
+"tokens": [
+"grey",
+"kobo",
+"premium"
+],
+"popularity": 0.20145
+},
+{
+"id": 1157,
+"title": "vintage blue kobo",
+"tokens": [
+"blue",
+"kobo",
+"vintage"
+],
+"popularity": 3.897575
+},
+{
+"id": 1158,
+"title": "classic black iphone",
+"tokens": [
+"black",
+"classic",
+"iphone"
+],
+"popularity": 0.097643
+},
+{
+"id": 1159,
+"title": "essential navy iphone",
+"tokens": [
+"essential",
+"iphone",
+"navy"
+],
+"popularity": 2.413046
+},
+{
+"id": 1160,
+"title": "premium pink iphone",
+"tokens": [
+"iphone",
+"pink",
+"premium"
+],
+"popularity": 1.579474
+},
+{
+"id": 1161,
+"title": "soft green iphone",
+"tokens": [
+"green",
+"iphone",
+"soft"
+],
+"popularity": 0.713684
+},
+{
+"id": 1162,
+"title": "slim beige iphone",
+"tokens": [
+"beige",
+"iphone",
+"slim"
+],
+"popularity": 2.437276
+},
+{
+"id": 1163,
+"title": "premium grey iphone",
+"tokens": [
+"grey",
+"iphone",
+"premium"
+],
+"popularity": 0.69741
+},
+{
+"id": 1164,
+"title": "mini beige iphone",
+"tokens": [
+"beige",
+"iphone",
+"mini"
+],
+"popularity": 0.589693
+},
+{
+"id": 1165,
+"title": "slim navy iphone",
+"tokens": [
+"iphone",
+"navy",
+"slim"
+],
+"popularity": 12.21841
+},
+{
+"id": 1166,
+"title": "deluxe black iphone",
+"tokens": [
+"black",
+"deluxe",
+"iphone"
+],
+"popularity": 3.309777
+},
+{
+"id": 1167,
+"title": "eco green iphone",
+"tokens": [
+"eco",
+"green",
+"iphone"
+],
+"popularity": 0.709551
+},
+{
+"id": 1168,
+"title": "classic black iphone",
+"tokens": [
+"black",
+"classic",
+"iphone"
+],
+"popularity": 1.057684
+},
+{
+"id": 1169,
+"title": "vintage beige iphone",
+"tokens": [
+"beige",
+"iphone",
+"vintage"
+],
+"popularity": 1.335327
+},
+{
+"id": 1170,
+"title": "compact grey iphone",
+"tokens": [
+"compact",
+"grey",
+"iphone"
+],
+"popularity": 2.465246
+},
+{
+"id": 1171,
+"title": "premium white pixel",
+"tokens": [
+"pixel",
+"premium",
+"white"
+],
+"popularity": 1.139438
+},
+{
+"id": 1172,
+"title": "everyday green pixel",
+"tokens": [
+"everyday",
+"green",
+"pixel"
+],
+"popularity": 1.634875
+},
+{
+"id": 1173,
+"title": "classic beige pixel",
+"tokens": [
+"beige",
+"classic",
+"pixel"
+],
+"popularity": 9.307981
+},
+{
+"id": 1174,
+"title": "slim pink pixel",
+"tokens": [
+"pink",
+"pixel",
+"slim"
+],
+"popularity": 6.79475
+},
+{
+"id": 1175,
+"title": "classic beige pixel",
+"tokens": [
+"beige",
+"classic",
+"pixel"
+],
+"popularity": 0.124383
+},
+{
+"id": 1176,
+"title": "compact black pixel",
+"tokens": [
+"black",
+"compact",
+"pixel"
+],
+"popularity": 1.54014
+},
+{
+"id": 1177,
+"title": "eco grey pixel",
+"tokens": [
+"eco",
+"grey",
+"pixel"
+],
+"popularity": 0.931028
+},
+{
+"id": 1178,
+"title": "everyday white pixel",
+"tokens": [
+"everyday",
+"pixel",
+"white"
+],
+"popularity": 1.280142
+},
+{
+"id": 1179,
+"title": "essential blue pixel",
+"tokens": [
+"blue",
+"essential",
+"pixel"
+],
+"popularity": 3.716572
+},
+{
+"id": 1180,
+"title": "soft blue pixel",
+"tokens": [
+"blue",
+"pixel",
+"soft"
+],
+"popularity": 0.794252
+},
+{
+"id": 1181,
+"title": "modern grey pixel",
+"tokens": [
+"grey",
+"modern",
+"pixel"
+],
+"popularity": 0.1993
+},
+{
+"id": 1182,
+"title": "eco beige pixel",
+"tokens": [
+"beige",
+"eco",
+"pixel"
+],
+"popularity": 2.06029
+},
+{
+"id": 1183,
+"title": "classic grey pixel",
+"tokens": [
+"classic",
+"grey",
+"pixel"
+],
+"popularity": 0.701515
+},
+{
+"id": 1184,
+"title": "deluxe red pixel",
+"tokens": [
+"deluxe",
+"pixel",
+"red"
+],
+"popularity": 0.045613
+},
+{
+"id": 1185,
+"title": "premium navy pixel",
+"tokens": [
+"navy",
+"pixel",
+"premium"
+],
+"popularity": 1.149034
+},
+{
+"id": 1186,
+"title": "essential white pixel",
+"tokens": [
+"essential",
+"pixel",
+"white"
+],
+"popularity": 0.55312
+},
+{
+"id": 1187,
+"title": "soft white pixel",
+"tokens": [
+"pixel",
+"soft",
+"white"
+],
+"popularity": 1.052521
+},
+{
+"id": 1188,
+"title": "deluxe green pixel",
+"tokens": [
+"deluxe",
+"green",
+"pixel"
+],
+"popularity": 1.148811
+},
+{
+"id": 1189,
+"title": "soft black pixel",
+"tokens": [
+"black",
+"pixel",
+"soft"
+],
+"popularity": 0.801679
+},
+{
+"id": 1190,
+"title": "mini brown pixel",
+"tokens": [
+"brown",
+"mini",
+"pixel"
+],
+"popularity": 1.543916
+},
+{
+"id": 1191,
+"title": "slim beige pixel",
+"tokens": [
+"beige",
+"pixel",
+"slim"
+],
+"popularity": 1.08788
+},
+{
+"id": 1192,
+"title": "deluxe green pixel",
+"tokens": [
+"deluxe",
+"green",
+"pixel"
+],
+"popularity": 1.864027
+},
+{
+"id": 1193,
+"title": "classic red pixel",
+"tokens": [
+"classic",
+"pixel",
+"red"
+],
+"popularity": 0.14039
+},
+{
+"id": 1194,
+"title": "classic red pixel",
+"tokens": [
+"classic",
+"pixel",
+"red"
+],
+"popularity": 6.346877
+},
+{
+"id": 1195,
+"title": "eco pink pixel",
+"tokens": [
+"eco",
+"pink",
+"pixel"
+],
+"popularity": 1.650366
+}
+]
+}

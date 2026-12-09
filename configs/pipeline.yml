@@ -1,0 +1,51 @@
+# How the pipeline finds, types and gates synonym suggestions, and the designs it is compared with.
+
+mining:
+  session_gap_seconds: 60        # a second query within this gap is a rewrite of the first
+  min_rewrites: 4                # a pair needs at least this many rewrites to be a candidate
+  min_users: 3
+  max_edit_similarity: 0.8       # near-identical spellings are typos, left to typo tolerance
+
+confidence:                       # the score a merchant sees today (rewrite share, smoothed)
+  prior: 20
+
+classifier:
+  model: {max_iter: 200, learning_rate: 0.08, max_leaf_nodes: 15, min_samples_leaf: 10, l2_regularization: 1.0}
+  label_noise: 0.1                # historical merchant decisions used as labels are sometimes wrong
+  min_probability: 0.55           # below this the typed design ships nothing for the pair
+  veto_none: 0.8                  # the replayed design does not spend a replay on a pair this sure to be nothing
+  second_choice: 0.15             # another exact type is replayed too if the classifier gives it at least this
+
+replay:
+  examine_decay: 0.75             # position bias, measured once with a randomised-ranking experiment
+  prior_attractiveness: [1.0, 9.0]  # Beta prior for a (query, product) pair with no evidence
+  transfer:                       # a product the rule brings in, never shown for this query
+    prior: 0.3                    # how much of its attractiveness under the other word carries over, before evidence
+    prior_weight: 5               # pseudo-impressions behind that prior
+    min_overlap: 3                # exam-weighted impressions shared by both words before their ratio is trusted
+    max_strength: 30              # cap on impressions a transferred estimate counts as
+  bootstrap: 400
+  alpha: 0.1                      # ship only if the lower end of the 90% interval on clicks gained is above zero
+  min_gain_per_1k: 0.5            # and the expected gain is worth having
+
+review:                           # today's process: a merchant reviews the top suggestions by hand
+  per_month: 15
+  minutes_each: 1.5
+  accept:                         # what a merchant does, by true relation
+    two_way: {two_way: 0.9, decline: 0.1}
+    one_way: {two_way: 0.6, one_way: 0.3, decline: 0.1}
+    substitute: {two_way: 0.25, decline: 0.75}
+    unrelated: {two_way: 0.1, decline: 0.9}
+
+designs:
+  no_synonyms:      {label: "No synonyms"}
+  manual_review:    {label: "Merchant reviews suggestions (status quo)", source: confidence, decide: merchant}
+  auto_confidence:  {label: "Auto-accept by confidence, two-way", source: confidence, decide: threshold, threshold: 0.07}   # best of 0.01-0.15 on dev
+  typed:            {label: "Typed by classifier, no replay", source: classifier, decide: classifier}
+  replay_two_way:   {label: "Replay gate, always two-way", source: classifier, decide: replay, types: [two_way]}
+  platform:         {label: "Pipeline: typed, replay-gated", source: classifier, decide: replay,
+                     types: [two_way, one_way_ab, one_way_ba, alt_correction]}
+  oracle:           {label: "Oracle (true relations)", decide: oracle}
+
+baseline: manual_review
+proposed: platform

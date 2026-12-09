@@ -1,0 +1,10 @@
+.tip-anchor { position: relative; outline-offset: -2px; }
+.tip {
+  position: absolute; z-index: 5; left: var(--space-4); top: calc(100% - 4px);
+  min-width: 240px; max-width: 360px; padding: var(--space-3) var(--space-4);
+  background: var(--ink); color: var(--surface); border-radius: var(--radius-s);
+  font-size: var(--size-1); line-height: 1.45; pointer-events: none;
+  box-shadow: 0 6px 20px rgb(27 29 43 / 0.18);
+}
+.tip strong { font-weight: 600; }
+.tip .tip-row { display: flex; justify-content: space-between; gap: var(--space-4); }
